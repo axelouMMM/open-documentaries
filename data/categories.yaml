@@ -2250,6 +2250,23 @@
           label: { fr: Traditions & minorités d'Europe }
         - slug: rencontres-chez-l-habitant
           label: { fr: Rencontres chez l'habitant }
+          children:
+            - slug: j-irai-dormir-chez-vous
+              label: { fr: J'irai dormir chez vous (Antoine de Maximy) }
+            - slug: rendez-vous-en-terre-inconnue
+              label: { fr: Rendez-vous en terre inconnue }
+            - slug: nos-terres-inconnues
+              label: { fr: Nos terres inconnues }
+            - slug: quelque-part-sur-terre
+              label: { fr: Quelque part sur terre }
+            - slug: d-comme-debrouille
+              label: { fr: D comme Débrouille }
+            - slug: rendez-vous-chez-moi
+              label: { fr: Rendez-vous chez moi }
+            - slug: l-exploration-inversee
+              label: { fr: L'exploration inversée }
+            - slug: les-chemins-du-possible
+              label: { fr: Les chemins du possible }
     - slug: artisanat-savoir-faire
       label: { fr: Artisanat & savoir-faire }
       children:
