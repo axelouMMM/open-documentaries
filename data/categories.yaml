@@ -159,6 +159,17 @@
           children:
             - slug: nazisme
               label: { fr: Nazisme & IIIe Reich }
+              children:
+                - slug: montee-du-nazisme
+                  label: { fr: Montée du nazisme (1920-1939) }
+                - slug: hitler-l-homme
+                  label: { fr: "Hitler, l'homme" }
+                - slug: dignitaires-et-appareil-nazi
+                  label: { fr: "Dignitaires & appareil nazi : SS, Gestapo" }
+                - slug: alliances-et-rivaux-du-reich
+                  label: { fr: Alliances & rivaux du Reich }
+                - slug: nazis-apres-la-guerre
+                  label: { fr: Les nazis après la guerre }
             - slug: fascisme-italien
               label: { fr: Fascisme italien }
             - slug: stalinisme-urss
@@ -619,6 +630,15 @@
       children:
         - slug: extreme-droite
           label: { fr: Extrême droite }
+          children:
+            - slug: rn-fn-famille-le-pen
+              label: { fr: "RN, FN & la famille Le Pen" }
+            - slug: zemmour-et-droite-radicale-francaise
+              label: { fr: Zemmour & droite radicale française }
+            - slug: extreme-droite-americaine
+              label: { fr: "Extrême droite américaine : MAGA, KKK" }
+            - slug: extreme-droite-en-europe
+              label: { fr: Extrême droite en Europe }
         - slug: lobbying
           label: { fr: Lobbying & conflits d'intérêts }
         - slug: corruption
@@ -1179,6 +1199,17 @@
           label: { fr: Grands patrons & milliardaires }
         - slug: histoires-de-marques
           label: { fr: Histoires de marques & d'entreprises }
+          children:
+            - slug: marques-alimentaires
+              label: { fr: "Marques alimentaires : Coca, Nutella, McDo…" }
+            - slug: marques-de-mode-beaute-luxe
+              label: { fr: "Mode, beauté & luxe : LVMH, Vuitton, Zara…" }
+            - slug: marques-de-jouets-et-loisirs
+              label: { fr: "Jouets, jeux & loisirs : LEGO, Disney, Barbie…" }
+            - slug: marques-automobiles-et-industrielles
+              label: { fr: "Automobile, aviation & industrie" }
+            - slug: marques-de-distribution-et-ameublement
+              label: { fr: "Distribution & ameublement : IKEA, Lidl, La Redoute…" }
         - slug: industrie-du-luxe
           label: { fr: Industrie du luxe }
         - slug: geants-du-numerique
@@ -1222,6 +1253,19 @@
               label: { fr: Slow food & alternatives à l'industrie }
         - slug: peche
           label: { fr: Pêche }
+          children:
+            - slug: marins-pecheurs-peche-en-mer
+              label: { fr: Marins-pêcheurs & pêche en mer }
+            - slug: peche-industrielle-surpeche
+              label: { fr: Pêche industrielle & surpêche }
+            - slug: aquaculture-poissons-d-elevage
+              label: { fr: Aquaculture & poissons d'élevage }
+            - slug: peches-traditionnelles-du-monde
+              label: { fr: Pêches traditionnelles du monde }
+            - slug: peche-de-loisir
+              label: { fr: Pêche de loisir & sportive }
+            - slug: poisson-dans-l-assiette
+              label: { fr: "Le poisson dans l'assiette : qualité & fraudes" }
         - slug: vin-viticulture
           label: { fr: Vin et viticulture }
         - slug: agriculture-biologique
@@ -1751,6 +1795,17 @@
           label: { fr: Données personnelles & surveillance }
         - slug: reseaux-sociaux
           label: { fr: Réseaux sociaux }
+          children:
+            - slug: influenceurs-createurs
+              label: { fr: Influenceurs & créateurs de contenu }
+            - slug: cyberharcelement-haine-en-ligne
+              label: { fr: Cyberharcèlement & haine en ligne }
+            - slug: fake-news-desinformation
+              label: { fr: Fake news & désinformation }
+            - slug: enfants-ados-et-ecrans
+              label: { fr: "Enfants, ados & écrans" }
+            - slug: plateformes-geants-du-web
+              label: { fr: "Plateformes & géants du web : Meta, TikTok, X" }
         - slug: realite-virtuelle
           label: { fr: Réalité virtuelle & métavers }
     - slug: ingenierie
