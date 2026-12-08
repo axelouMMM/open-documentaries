@@ -1,0 +1,19 @@
+title: "Futuroscope : l'addition peut être très salée"
+description: Avec 2 millions de visiteurs par an, c’est l’un des parcs de loisir les plus fréquentés de France. Mais le Futuroscope doit constamment se réinventer pour résister à la concurrence.
+format: unitaire
+approaches: [ immersion ]
+categories: [ loisirs-tourisme, entreprises ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCOob6xi3mAEdYFXuWPx5dtA
+    language: VF
+    videos:
+      - { id: vLrAZYH2Xqs, durationSec: 2694 }
+    uploadedAt: 2026-08-30
+    views: 17945
+    likes: 131
+    status: disponible
+    checkedAt: 2026-12-08
