@@ -1,0 +1,19 @@
+title: Enfants sans-abri
+description: "En France, des milliers d'enfants grandissent sans domicile stable : nuits dans la rue, fuite, école comme refuge, et séquelles une fois qu'un toit est enfin trouvé."
+format: unitaire
+approaches: [ immersion ]
+categories: [ logement, inegalites ]
+tags: [ sans-abri, enfants, hebergement d'urgence ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: J5CP9LsrlV0, durationSec: 2931 }
+    uploadedAt: 2026-10-31
+    views: 48748
+    likes: 376
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Grand Paris Express : le chantier qui transforme l'Île-de-France"
+description: "200 km de métro, 35 milliards d'euros, 2 millions de voyageurs attendus : les machines géantes, la construction à la chaîne, les risques d'effondrement et l'architecture des gares."
+format: unitaire
+approaches: [ immersion ]
+categories: [ ferroviaire, ingenierie ]
+tags: [ grand paris express, metro, chantier ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: 44ZKWfZaVCU, durationSec: 3000 }
+    uploadedAt: 2025-12-09
+    views: 396520
+    likes: 2943
+    status: disponible
+    checkedAt: 2026-12-08

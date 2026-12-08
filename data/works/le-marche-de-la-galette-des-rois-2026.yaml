@@ -1,0 +1,19 @@
+title: Le marché de la galette des rois
+description: "La galette des rois, un gâteau très rentable : artisans, secrets de feuilletage, part d'ombre de la galette industrielle et origine des amandes."
+format: unitaire
+approaches: [ enquete ]
+categories: [ gastronomie, consommation ]
+tags: [ galette des rois, boulangerie, epiphanie ]
+countries: []
+zones: []
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: IxhG-K6qrkM, durationSec: 2999 }
+    uploadedAt: 2026-01-03
+    views: 64842
+    likes: 513
+    status: disponible
+    checkedAt: 2026-12-08

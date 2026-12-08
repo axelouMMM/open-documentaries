@@ -1,0 +1,22 @@
+title: "Apocalypse 2012 : enquête sur une rumeur"
+description: "Ils annonçaient la fin du monde pour le 21 décembre 2012 : ère du Verseau, bunkers à vendre, techniques de survie, extraterrestres, Bugarach et crânes de cristal. Enquête sur une croyance de masse."
+format: unitaire
+approaches: [ enquete ]
+categories: [ esoterisme ]
+tags: [ fin du monde, 2012, bugarach, survivalisme ]
+countries: []
+period:
+  start: 2012
+  end: 2012
+zones: []
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: DRNMMzI4D44, durationSec: 3140 }
+    uploadedAt: 2025-12-15
+    views: 3657
+    likes: 40
+    status: disponible
+    checkedAt: 2026-12-08

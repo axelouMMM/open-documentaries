@@ -258,6 +258,8 @@
           label: { fr: Violences faites aux enfants }
         - slug: tueurs-en-serie
           label: { fr: Tueurs en série }
+        - slug: escroqueries
+          label: { fr: Escroqueries et fraudes }
     - slug: politique
       label: { fr: Politique }
       children:
@@ -352,6 +354,12 @@
           label: { fr: Traite des êtres humains }
     - slug: chasse
       label: { fr: Chasse }
+    - slug: racisme-discriminations
+      label: { fr: Racisme et discriminations }
+    - slug: monde-rural
+      label: { fr: Monde rural }
+    - slug: amour-couple
+      label: { fr: Amour et couple }
 
 - slug: economie
   label: { fr: Économie }
@@ -377,6 +385,8 @@
       label: { fr: Marketing & publicité }
     - slug: banques-assurances
       label: { fr: Banques & assurances }
+    - slug: consommation
+      label: { fr: Consommation }
 
 - slug: arts-culture
   label: { fr: Arts & culture }
@@ -396,6 +406,8 @@
           label: { fr: Classique & opéra }
         - slug: chanson-francaise
           label: { fr: Chanson française }
+        - slug: comedies-musicales
+          label: { fr: Comédies musicales }
     - slug: peinture-arts-visuels
       label: { fr: Peinture & arts visuels }
       children:
@@ -421,6 +433,8 @@
       label: { fr: Gastronomie }
     - slug: tatouage
       label: { fr: Tatouage }
+    - slug: danse
+      label: { fr: Danse }
 
 - slug: nature-environnement
   label: { fr: Nature & environnement }
@@ -546,6 +560,8 @@
           label: { fr: Cancer }
         - slug: maladies-neurodegeneratives
           label: { fr: Maladies neurodégénératives }
+        - slug: medecine-esthetique
+          label: { fr: Médecine esthétique }
     - slug: epidemies
       label: { fr: Épidémies }
       children:
@@ -563,6 +579,8 @@
       label: { fr: Grossesse & naissance }
     - slug: histoire-de-la-medecine
       label: { fr: Histoire de la médecine }
+    - slug: sommeil
+      label: { fr: Sommeil }
 
 - slug: religions-croyances
   label: { fr: Religions & croyances }

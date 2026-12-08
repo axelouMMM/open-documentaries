@@ -1,0 +1,19 @@
+title: "Pompiers de Paris : une formation d'élite"
+description: Ils rêvent de porter le casque des pompiers de Paris, mais doivent d'abord affronter une formation militaire parmi les plus exigeantes de France.
+format: unitaire
+approaches: [ immersion ]
+categories: [ services-publics, armees-defense ]
+tags: [ pompiers de paris, bspp, formation ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: JQW-f-K_MUM, durationSec: 6386 }
+    uploadedAt: 2026-06-23
+    views: 204610
+    likes: 2705
+    status: disponible
+    checkedAt: 2026-12-08
