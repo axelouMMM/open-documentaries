@@ -3,6 +3,7 @@ import { evaluate, type VideoDetails } from '../../scanner/lib/criteria';
 import { titleSkipReason, type TitleRules } from '../../scanner/lib/titles';
 import { isBlocked, cooldownRemainingMs, blockedUntil, pauseMs } from '../../scanner/lib/throttle';
 import { pickCandidates, type ListedVideo } from '../../scanner/lib/queue';
+import { countRequests } from '../../scanner/lib/ytdlp-log';
 
 const base: VideoDetails = {
   id: 'AAAAAAAAAAA', channelId: 'UCwI-JbGNsojunnHbFAc0M4Q', title: 'Un documentaire', duration: 3000,
@@ -21,8 +22,16 @@ describe('evaluate (critères objectifs)', () => {
     expect(evaluate({ ...base, maxHeight: 718 }, 'fr').ok).toBe(true);
     expect(evaluate({ ...base, maxHeight: 480 }, 'fr')).toEqual({ ok: false, reason: '480p' });
   });
-  test('rejette les directs et rediffusions de live', () => {
-    expect(evaluate({ ...base, liveStatus: 'was_live' }, 'fr')).toEqual({ ok: false, reason: 'live (was_live)' });
+  test('rejette les directs en cours et à venir', () => {
+    expect(evaluate({ ...base, liveStatus: 'is_live' }, 'fr')).toEqual({ ok: false, reason: 'live (is_live)' });
+    expect(evaluate({ ...base, liveStatus: 'is_upcoming' }, 'fr')).toEqual({ ok: false, reason: 'live (is_upcoming)' });
+  });
+  test('ancien direct (ou première) : gardé mais signalé, jamais écarté en silence', () => {
+    expect(evaluate({ ...base, liveStatus: 'was_live' }, 'fr')).toEqual({ ok: true, language: 'VF', flags: ['ancien-direct-ou-premiere'] });
+    expect(evaluate({ ...base, liveStatus: 'post_live' }, 'fr')).toMatchObject({ flags: ['ancien-direct-ou-premiere'] });
+  });
+  test('vidéo non intégrable : rejetée, le site la lit dans un lecteur intégré', () => {
+    expect(evaluate({ ...base, embeddable: false }, 'fr')).toEqual({ ok: false, reason: 'non intégrable' });
   });
   test('rejette une vidéo non publique', () => {
     expect(evaluate({ ...base, availability: 'unlisted' }, 'fr')).toEqual({ ok: false, reason: 'unlisted' });
@@ -106,23 +115,19 @@ describe('pickCandidates (file de récupération)', () => {
   });
 });
 
-describe('evaluate (champs issus de l’API officielle)', () => {
-  test('vidéo non intégrable : rejetée, le site l’intègre en iframe', () => {
-    expect(evaluate({ ...base, embeddable: false }, 'fr')).toEqual({ ok: false, reason: 'non intégrable' });
-  });
-  test('bloquée en France : rejetée', () => {
-    expect(evaluate({ ...base, blockedInFrance: true }, 'fr')).toEqual({ ok: false, reason: 'bloquée en France' });
-  });
-  test('hauteur inconnue : « hd » passe, « sd » est rejeté', () => {
-    expect(evaluate({ ...base, maxHeight: null, definition: 'hd' }, 'fr').ok).toBe(true);
-    expect(evaluate({ ...base, maxHeight: null, definition: 'sd' }, 'fr')).toEqual({ ok: false, reason: 'SD (< 720p)' });
-  });
-  test('ancien direct ou première : gardé mais signalé', () => {
-    expect(evaluate({ ...base, liveStatus: 'was_live_or_premiere' }, 'fr'))
-      .toEqual({ ok: true, language: 'VF', flags: ['ancien-direct-ou-premiere'] });
-  });
-  test('audio étranger, sous-titres inconnus : VOSTFR à vérifier', () => {
-    expect(evaluate({ ...base, language: 'en', audioLanguages: ['en'], manualSubtitles: null }, 'fr'))
-      .toEqual({ ok: true, language: 'VOSTFR', flags: ['sous-titres-a-verifier'] });
+
+describe('countRequests (journal verbeux de yt-dlp)', () => {
+  test('compte chaque téléchargement réseau, ignore le reste', () => {
+    const log = [
+      '[debug] Command-line config: [...]',
+      '[youtube] Extracting URL: https://www.youtube.com/watch?v=leTEsIg2Yf4',
+      '[youtube] leTEsIg2Yf4: Downloading webpage',
+      '[youtube] leTEsIg2Yf4: Downloading tv client config',
+      '[youtube] leTEsIg2Yf4: Downloading tv player API JSON',
+      '[youtube] leTEsIg2Yf4: Downloading m3u8 information',
+      '[info] leTEsIg2Yf4: Downloading 1 format(s): 137+140',
+      'WARNING: [youtube] No supported JavaScript runtime could be found.',
+    ].join('\n');
+    expect(countRequests(log)).toBe(4);
   });
 });
