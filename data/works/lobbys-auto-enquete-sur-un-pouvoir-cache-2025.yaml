@@ -1,0 +1,19 @@
+title: "Lobbys auto : enquête sur un pouvoir caché"
+description: Chaque année, plus de 3 000 personnes meurent sur les routes françaises. Et pourtant, certaines mesures de sécurité, simples et efficaces, ne sont jamais appliquées. Pourquoi ? À cause du lobbying automobile.
+format: unitaire
+approaches: [ enquete ]
+categories: [ automobile, lobbying, routes-autoroutes ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCvhgQhppAXQ3gvQS5vfnh0g
+    language: VF
+    videos:
+      - { id: DLPVCKEvmSQ, durationSec: 3306 }
+    uploadedAt: 2025-08-08
+    views: 7537
+    likes: 115
+    status: disponible
+    checkedAt: 2026-12-08

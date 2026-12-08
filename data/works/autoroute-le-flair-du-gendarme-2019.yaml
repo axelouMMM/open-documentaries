@@ -1,0 +1,19 @@
+title: "Autoroute : le flair du gendarme"
+description: Chaque jours, 1.5 millions de véhicules empruntent les autoroutes française. Un réseau de 9.000 Km qui est protégé 24h/24 par l'escadron de sécurité des gendarmes.
+format: unitaire
+approaches: [ immersion ]
+categories: [ routes-autoroutes, police-maintien-de-l-ordre ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCvhgQhppAXQ3gvQS5vfnh0g
+    language: VF
+    videos:
+      - { id: J-YYr4kEuxA, durationSec: 3052 }
+    uploadedAt: 2019-05-31
+    views: 812026
+    likes: 6763
+    status: disponible
+    checkedAt: 2026-12-08

@@ -8,6 +8,15 @@ countries: []
 zones: [ afrique, asie ]
 addedAt: 2026-12-08
 versions:
+  - channel: UCvhgQhppAXQ3gvQS5vfnh0g
+    language: VF
+    videos:
+      - { id: NaiZQfPVE7I, durationSec: 3182 }
+    uploadedAt: 2024-01-06
+    views: 59323
+    likes: 463
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UC6cv9H4UkMmZuSF7xhozUxw
     language: VF
     videos:

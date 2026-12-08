@@ -1,0 +1,22 @@
+title: L'autoroute des vacances
+description: "Série en quatre épisodes sur l'autoroute des vacances en plein été : accidents, contrôles, chauffards et interventions des forces de l'ordre entre mer et montagne."
+format: serie
+approaches: [ immersion ]
+categories: [ routes-autoroutes, police-maintien-de-l-ordre ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCvhgQhppAXQ3gvQS5vfnh0g
+    language: VF
+    videos:
+      - { id: cFUFzKe0ZG4, title: "L'AUTOROUTE DES VACANCES - EP01: LE DRAME - reportage complet - FULL HD", durationSec: 2703 }
+      - { id: BrHPXDpSyLI, title: "L'AUTOROUTE DES VACANCES - EP02: SUR TOUS LES FRONTS - reportage complet - FULL HD", durationSec: 2739 }
+      - { id: XsKS0Fg4TR8, title: "L'AUTOROUTE DES VACANCES - EP03: LES NERFS À VIF - Reportage complet - FULL HD", durationSec: 2772 }
+      - { id: A8cNZaHLTBg, title: "L'AUTOROUTE DES VACANCES - EP04: TOLÉRANCE ZERO - Reportage complet - FULL HD", durationSec: 2633 }
+    uploadedAt: 2020-02-07
+    views: 11684048
+    likes: 102677
+    status: disponible
+    checkedAt: 2026-12-08

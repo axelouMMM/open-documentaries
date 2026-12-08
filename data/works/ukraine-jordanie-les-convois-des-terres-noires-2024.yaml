@@ -8,6 +8,15 @@ countries: []
 zones: [ moyen-orient ]
 addedAt: 2026-12-08
 versions:
+  - channel: UCvhgQhppAXQ3gvQS5vfnh0g
+    language: VF
+    videos:
+      - { id: s5M__XoBhBs, durationSec: 3109 }
+    uploadedAt: 2023-12-28
+    views: 59676
+    likes: 495
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UC6cv9H4UkMmZuSF7xhozUxw
     language: VF
     videos:
