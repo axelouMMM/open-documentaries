@@ -1,0 +1,20 @@
+title: Enquête sur le scandale d'Airbus
+description: Enquête en deux parties sur Airbus, de l'après-guerre au « méga jumbo » A380, et sur le scandale qui l'a rattrapé.
+format: serie
+approaches: [ enquete ]
+categories: [ aviation, entreprises ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: -oOKMQW_fSU, title: Enquête sur le scandale d’Airbus - (1/2), durationSec: 2708 }
+      - { id: djp8c0jQ_84, title: Enquête sur le scandale d’Airbus - (2/2), durationSec: 2702 }
+    uploadedAt: 2024-05-20
+    views: 70372
+    likes: 551
+    status: disponible
+    checkedAt: 2026-12-08

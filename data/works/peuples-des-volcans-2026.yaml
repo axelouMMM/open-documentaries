@@ -1,0 +1,24 @@
+title: Peuples des volcans
+description: Série documentaire en six épisodes sur les hommes et les animaux qui vivent au pied des volcans, de l'Islande à l'Alaska en passant par la Papouasie et le Nicaragua.
+format: serie
+approaches: [ immersion ]
+categories: [ volcans-seismes, peuples-traditions ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: 8etoaw66nHc, title: Peuples des volcans, durationSec: 3039 }
+      - { id: 2dbxlxQ0-Mg, title: Peuples des volcans, durationSec: 3076 }
+      - { id: 4kJMRv1sUmA, title: Peuples des volcans, durationSec: 2968 }
+      - { id: SwYWJKz2WM4, title: Peuples des volcans, durationSec: 2987 }
+      - { id: F9-A2UhFFpM, title: Peuples des volcans, durationSec: 3026 }
+      - { id: w1V7QVPebSQ, title: Peuples des volcans, durationSec: 3120 }
+    uploadedAt: 2026-01-05
+    views: 89907
+    likes: 662
+    status: disponible
+    checkedAt: 2026-12-08

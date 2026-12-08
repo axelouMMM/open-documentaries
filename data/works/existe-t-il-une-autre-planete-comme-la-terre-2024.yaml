@@ -1,0 +1,20 @@
+title: Existe-t-il une autre planète comme la Terre ?
+description: Documentaire en deux parties sur les chances de découvrir un jour, ailleurs dans l'univers, un écosystème semblable au nôtre.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ espace ]
+tags: []
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: uxtSBgdpvb4, title: Existe-t-il une autre planète comme la Terre ? - (1/2), durationSec: 2725 }
+      - { id: pp4QXTd89GA, title: Existe-t-il une autre planète comme la Terre ? - (2/2), durationSec: 2558 }
+    uploadedAt: 2024-10-12
+    views: 14347
+    likes: 184
+    status: disponible
+    checkedAt: 2026-12-08

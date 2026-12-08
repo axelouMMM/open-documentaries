@@ -1,0 +1,19 @@
+title: Mission au plus près du Soleil
+description: "Depuis plus de soixante ans, les scientifiques et explorateurs de l’espace poursuivent un rêve audacieux : s’approcher du Soleil pour percer ses mystères."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ systeme-solaire, conquete-spatiale ]
+tags: []
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: dNLNMZ_pv90, durationSec: 2976 }
+    uploadedAt: 2026-03-14
+    views: 21246
+    likes: 194
+    status: disponible
+    checkedAt: 2026-12-08

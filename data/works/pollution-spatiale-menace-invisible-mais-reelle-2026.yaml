@@ -1,0 +1,19 @@
+title: "Pollution spatiale : menace invisible mais réelle"
+description: Depuis plus de soixante ans, l’orbite terrestre s’encombre dangereusement. Fragments de satellites, restes de missiles et débris invisibles se multiplient à un rythme incontrôlable. Chaque collision engendre de nouveaux projectiles, transformant l’espace proche de la Terre en un champ de mines permanent.
+format: unitaire
+approaches: [ enquete ]
+categories: [ conquete-spatiale, pollutions ]
+tags: []
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: BAFPfKeRwHw, durationSec: 3277 }
+    uploadedAt: 2026-01-14
+    views: 74842
+    likes: 595
+    status: disponible
+    checkedAt: 2026-12-08

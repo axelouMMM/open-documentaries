@@ -1,0 +1,22 @@
+title: Bio-invasion
+description: "Série documentaire en quatre épisodes sur les espèces invasives : poisson-lion, crabe royal, chenilles processionnaires et fourmis de feu."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ biodiversite, ecologie ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: N7Ob7DRaaiU, title: Bio-invasion, durationSec: 2983 }
+      - { id: V2T-tiMUv8k, title: Bio-invasion, durationSec: 2971 }
+      - { id: p4ZkVRI4F-Q, title: Bio-invasion, durationSec: 3007 }
+      - { id: ISnwTmeqXRE, title: Bio-invasion, durationSec: 2965 }
+    uploadedAt: 2026-09-19
+    views: 283422
+    likes: 1162
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,20 @@
+title: En chasse
+description: "Documentaire en deux épisodes sur les grands prédateurs : dauphins et requins dans les océans, puis les maîtres des pôles."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ comportement-animal ]
+tags: []
+countries: []
+zones: [ monde, poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: 92vKxSs3AIs, title: En chasse, durationSec: 3052 }
+      - { id: KF-bg4dFY9c, title: En chasse, durationSec: 2910 }
+    uploadedAt: 2026-01-24
+    views: 8207
+    likes: 73
+    status: disponible
+    checkedAt: 2026-12-08

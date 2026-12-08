@@ -1,0 +1,24 @@
+title: Pompiers en première ligne
+description: Série documentaire en six épisodes auprès des pompiers des Bouches-du-Rhône, au fil d'un été de lutte contre les feux de forêt.
+format: serie
+approaches: [ immersion ]
+categories: [ catastrophes-naturelles, forets ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: 8fJJbSNuU0A, title: Pompiers en première ligne, durationSec: 2993 }
+      - { id: 7B4EzN3Ux6U, title: Pompiers en première ligne, durationSec: 2522 }
+      - { id: l9RkIRJcmEw, title: Pompiers en première ligne, durationSec: 2775 }
+      - { id: yp_1MvTx7Sc, title: Pompiers en première ligne, durationSec: 3022 }
+      - { id: JeuCmIzdkjE, title: Pompiers en première ligne, durationSec: 3029 }
+      - { id: IS_XvlnHmqo, title: Pompiers en première ligne, durationSec: 3019 }
+    uploadedAt: 2026-07-04
+    views: 68648
+    likes: 954
+    status: disponible
+    checkedAt: 2026-12-08

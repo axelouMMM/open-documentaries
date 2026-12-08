@@ -1,0 +1,21 @@
+title: Les sentinelles de l'Afrique
+description: "Collection documentaire à la rencontre de celles et ceux qui préservent le patrimoine naturel et culturel de leur pays : au Bénin, au Gabon et au Sénégal."
+format: serie
+approaches: [ immersion ]
+categories: [ peuples-traditions, ecologie ]
+tags: []
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCQv64BhRo8Rit_3mz66-Fcg
+    language: VF
+    videos:
+      - { id: W5PrbWy0ZrQ, title: "Benin : Les Gardiens des Esprits", durationSec: 3050 }
+      - { id: Tnt7xMbJTBw, title: "Gabon : Les Sentinelles de la Forêt", durationSec: 3096 }
+      - { id: AEPbjjEOv1Q, title: Le Sénégal face au Dérèglement Climatique, durationSec: 3062 }
+    uploadedAt: 2023-11-02
+    views: 791310
+    likes: 5084
+    status: disponible
+    checkedAt: 2026-12-08

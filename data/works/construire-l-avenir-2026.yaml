@@ -1,0 +1,22 @@
+title: Construire l'avenir
+description: "Série documentaire en quatre épisodes sur des projets qui préparent l'avenir : la cité écologique de Masdar, la géothermie, la fusion nucléaire et les tours de demain."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ energie, ingenierie ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: v6G7CYAuqnc, title: Construire l'avenir, durationSec: 2856 }
+      - { id: fB4JYzVD9CI, title: Construire l'avenir, durationSec: 3110 }
+      - { id: HbLFr-TBJz8, title: Construire l'avenir, durationSec: 3051 }
+      - { id: a9s_LLOjnnA, title: Construire l'avenir, durationSec: 3011 }
+    uploadedAt: 2026-04-06
+    views: 38776
+    likes: 324
+    status: disponible
+    checkedAt: 2026-12-08

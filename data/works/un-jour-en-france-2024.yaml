@@ -1,0 +1,19 @@
+title: Un jour en France
+description: De l'aube à la nuit, ce documentaire nourri d'impressionnantes images aériennes prend de la hauteur et révèle les multiples facettes du territoire français. Une extraordinaire vue d'ensemble du pays et de ses mutations enrichie par les récits de ceux et celles qui la peuplent. Depuis 20 ans le pays a beaucoup changé.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ voyages ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: unO7P91LnNI, durationSec: 5482 }
+    uploadedAt: 2024-07-24
+    views: 14265
+    likes: 175
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: Les voyages du pape Jean-Paul II
+description: Série documentaire sur les voyages de Jean-Paul II, de la lutte contre le communisme derrière le rideau de fer aux missions en terres lointaines (épisodes 1 à 4 sur 5).
+format: serie
+approaches: [ archives ]
+categories: [ papaute, guerre-froide ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: b-LrjkiSXN8, title: "Voyages du Pape Jean Paul II : Sermon aux Riches - (1/5)", durationSec: 3040 }
+      - { id: idjkS2N0KGI, title: "Voyages du Pape Jean Paul II : Sermon aux Riches - (2/5)", durationSec: 2930 }
+      - { id: 6HiWk1i7VQQ, title: "Voyages du Pape Jean Paul II : Derrière le Rideau de Fer - (3/5)", durationSec: 3009 }
+      - { id: AU743k7l6HQ, title: "Voyages du Pape Jean Paul II : Mission en Terre Lointaine - (4/5)", durationSec: 2935 }
+    uploadedAt: 2024-09-02
+    views: 30965
+    likes: 346
+    status: disponible
+    checkedAt: 2026-12-08

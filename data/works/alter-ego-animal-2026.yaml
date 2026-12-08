@@ -1,0 +1,23 @@
+title: Alter Ego Animal
+description: "Série documentaire sur les comportements animaux qui font écho aux nôtres : adoption, langage, automédication, vie politique et entraide entre espèces."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ comportement-animal ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: ur37vsgwuUA, title: Alter Ego Animal, durationSec: 3007 }
+      - { id: Sg5Hju0g1Z0, title: Alter Ego Animal, durationSec: 3052 }
+      - { id: saU4pO8k6NE, title: Alter Ego Animal, durationSec: 3047 }
+      - { id: 88m5WZ8QjiE, title: Alter Ego Animal, durationSec: 2952 }
+      - { id: 7idd4A3SXvM, title: Alter Ego Animal, durationSec: 3145 }
+    uploadedAt: 2026-06-01
+    views: 8073
+    likes: 122
+    status: disponible
+    checkedAt: 2026-12-08

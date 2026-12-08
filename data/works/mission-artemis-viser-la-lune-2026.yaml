@@ -1,0 +1,19 @@
+title: "Mission Artemis : viser la Lune"
+description: En 2022, la NASA a fait décoller la fusée SLS, le plus puissant lanceur jamais conçu. Monumentale, spectaculaire, elle est la pierre angulaire du programme Artémis, qui vise à ramener l’être humain sur la Lune. Mais ce géant d’acier et de feu incarne aussi une transition.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale ]
+tags: []
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: aXZpbYHxbKk, durationSec: 2986 }
+    uploadedAt: 2026-02-23
+    views: 74051
+    likes: 500
+    status: disponible
+    checkedAt: 2026-12-08

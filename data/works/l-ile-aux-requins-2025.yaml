@@ -1,0 +1,19 @@
+title: L'île aux requins
+description: "Entre 2011 et 2014, l’île de La Réunion vécut au rythme de la peur : dix attaques de requins, cinq morts, et une île en plein doute: Pourquoi les squales s’approchent-ils désormais des côtes ? Que se passe-t-il dans ce périmètre restreint devenu zone de danger ?"
+format: unitaire
+approaches: [ enquete ]
+categories: [ requins, littoraux-iles ]
+tags: []
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: sseW5QnRkS4, durationSec: 5795 }
+    uploadedAt: 2025-11-05
+    views: 15993
+    likes: 135
+    status: disponible
+    checkedAt: 2026-12-08

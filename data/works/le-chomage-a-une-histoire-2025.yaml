@@ -1,0 +1,20 @@
+title: Le chômage a une histoire
+description: Documentaire en deux épisodes sur l'histoire du chômage en France, de 3 % de la population active en 1967 à plus de 12 % en 1997.
+format: serie
+approaches: [ archives ]
+categories: [ travail, pensee-economique ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: -_qLAZ3zdv8, title: La chômage a une histoire - Episode 1/2, durationSec: 3170 }
+      - { id: wDl53nERp64, title: La chômage a une histoire - Episode 2/2, durationSec: 3148 }
+    uploadedAt: 2025-04-05
+    views: 18023
+    likes: 286
+    status: disponible
+    checkedAt: 2026-12-08

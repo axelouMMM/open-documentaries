@@ -1,0 +1,20 @@
+title: La Chine, à la conquête du temps
+description: Documentaire en deux parties sur les jésuites en Chine, de Matteo Ricci à la Cité interdite jusqu'à leur procès, et sur la maîtrise du temps dans la Chine impériale.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ epoque-moderne, christianisme ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: qvD3hCOrZq8, title: "La Chine, à la conquête du Temps (1/2) - Les Jésuites à la conquête de la Cité interdite", durationSec: 2911 }
+      - { id: -d9hUuwV23E, title: "La Chine, à la conquête du Temps (2/2) - Le Procès des Jésuites", durationSec: 2927 }
+    uploadedAt: 2024-06-12
+    views: 12091
+    likes: 197
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,28 @@
+title: "Vivre entre deux mondes : récit d'un Kabyle en France"
+description: Dans une France traversée par une profonde crise de confiance, les populations immigrées vivent plus durement encore les tensions du quotidien.
+format: unitaire
+approaches: [ portrait ]
+categories: [ migrations ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: Y5Mm1-aZSsA, durationSec: 3122 }
+    uploadedAt: 2026-08-10
+    views: 5402
+    likes: 30
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCQv64BhRo8Rit_3mz66-Fcg
+    language: VF
+    videos:
+      - { id: ALPmKwPKIwM, durationSec: 3144 }
+    uploadedAt: 2026-08-16
+    views: 11599
+    likes: 136
+    status: disponible
+    checkedAt: 2026-12-08

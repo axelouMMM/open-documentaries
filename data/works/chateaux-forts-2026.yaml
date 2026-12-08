@@ -1,0 +1,20 @@
+title: Châteaux forts
+description: Documentaire en deux épisodes sur les châteaux forts, des premières forteresses de bois du IXe siècle à leur déclin face à l'artillerie.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ chateaux-forteresses, moyen-age ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: tFgZQqnF14k, title: Châteaux forts, durationSec: 3173 }
+      - { id: k3bJYUZlQc0, title: Châteaux forts, durationSec: 3255 }
+    uploadedAt: 2026-03-28
+    views: 83237
+    likes: 1087
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Le Louvre : six siècles d'histoire racontés en musiques"
+description: Avant de devenir l’un des musées les plus célèbres au monde, le Louvre fut un palais royal, un centre de pouvoir, de fêtes et de création artistique.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ patrimoine-musees, musique ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: vGoYpIisgnk, durationSec: 2542 }
+    uploadedAt: 2026-08-24
+    views: 514
+    likes: 8
+    status: disponible
+    checkedAt: 2026-12-08

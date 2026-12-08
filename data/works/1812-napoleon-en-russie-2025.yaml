@@ -1,0 +1,20 @@
+title: "1812 : Napoléon en Russie"
+description: Documentaire en deux épisodes sur la campagne de Russie de 1812, du franchissement du Niémen à l'incendie de Moscou et à la retraite de la Bérézina.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ empire-napoleonien ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: hws7icb49DI, title: "1812: Napoléon en Russie", durationSec: 3081 }
+      - { id: _0VRlWBGE78, title: "1812 : de Moscou à la Bérézina, la descente aux enfers", durationSec: 3016 }
+    uploadedAt: 2025-11-19
+    views: 30654
+    likes: 268
+    status: disponible
+    checkedAt: 2026-12-08

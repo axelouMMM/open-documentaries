@@ -1,0 +1,20 @@
+title: "Corée : la guerre oubliée"
+description: Documentaire en deux épisodes sur la guerre de Corée (1950-1953), l'un des conflits les plus tragiques et les plus méconnus du XXe siècle.
+format: serie
+approaches: [ archives ]
+categories: [ guerre-froide ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: x72HpmlS0jk, title: "Corée : la guerre oubliée - épisode 1", durationSec: 3134 }
+      - { id: APHTvI0OP4c, title: "Corée : la guerre oubliée - épisode 2", durationSec: 3004 }
+    uploadedAt: 2025-10-04
+    views: 46805
+    likes: 505
+    status: disponible
+    checkedAt: 2026-12-08

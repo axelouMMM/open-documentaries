@@ -1,0 +1,22 @@
+title: À travers l'Égypte
+description: "Série documentaire en quatre épisodes sur les traces d'Hérodote à travers l'Égypte : le Nil, le culte des morts, l'héritage des siècles et le désert."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ egypte-antique ]
+tags: []
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: Yl0I3w3hIPI, title: A travers l'Egypte, durationSec: 3068 }
+      - { id: WUg1tEbYaWk, title: A travers l'Egypte, durationSec: 3031 }
+      - { id: iykgG9r-KaI, title: A travers l'Egypte, durationSec: 3094 }
+      - { id: -ld4EVlbur8, title: A travers l'Egypte, durationSec: 3043 }
+    uploadedAt: 2026-02-07
+    views: 63762
+    likes: 532
+    status: disponible
+    checkedAt: 2026-12-08

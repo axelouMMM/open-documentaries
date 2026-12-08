@@ -1,0 +1,20 @@
+title: Aliens d'Amazonie
+description: Documentaire en deux épisodes sur les membracides, insectes aux formes extravagantes des forêts tropicales d'Amérique, et sur leur langage secret.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ insectes, biodiversite ]
+tags: []
+countries: []
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: 3Nz6C1Kw9B4, title: Aliens d'Amazonie, durationSec: 3004 }
+      - { id: 4tprEgjmjyY, title: Aliens d'Amazonie, durationSec: 3079 }
+    uploadedAt: 2026-11-21
+    views: 20191
+    likes: 124
+    status: disponible
+    checkedAt: 2026-12-08

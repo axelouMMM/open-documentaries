@@ -1,0 +1,21 @@
+title: Au cœur des tempêtes
+description: "Série documentaire en trois épisodes sur les ouragans : les prévoir, mesurer leur impact sur les écosystèmes et se préparer à l'avenir."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ meteorologie, catastrophes-naturelles ]
+tags: []
+countries: []
+zones: [ amerique-du-nord, amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: XswLM94s-38, title: Au cœur des tempêtes, durationSec: 2968 }
+      - { id: EPfkEzN2p_c, title: Au cœur des tempêtes, durationSec: 2921 }
+      - { id: ikbz-FuDXpQ, title: Au cœur des tempêtes, durationSec: 2938 }
+    uploadedAt: 2026-01-03
+    views: 139370
+    likes: 981
+    status: disponible
+    checkedAt: 2026-12-08

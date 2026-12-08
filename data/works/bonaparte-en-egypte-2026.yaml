@@ -1,0 +1,20 @@
+title: Bonaparte en Égypte
+description: Documentaire en deux épisodes sur l'expédition d'Égypte de 1798 et les savants qui l'accompagnaient, jusqu'à l'exploration de Karnak.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ empire-napoleonien, archeologie ]
+tags: []
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: qC-LQiZ13Ek, title: Bonaparte en Égypte, durationSec: 3028 }
+      - { id: -CrGxinp-OM, title: Bonaparte en Égypte, durationSec: 3065 }
+    uploadedAt: 2026-07-20
+    views: 33027
+    likes: 437
+    status: disponible
+    checkedAt: 2026-12-08

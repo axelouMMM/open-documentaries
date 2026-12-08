@@ -1,0 +1,20 @@
+title: Deux Chines, un siècle
+description: Documentaire de 1997 en deux parties sur l'histoire de la Chine au XXe siècle, de la fin de l'empire à la République populaire.
+format: serie
+approaches: [ archives ]
+categories: [ xxe-siecle, asie ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: e3GTPbiZTJI, title: "Deux Chines, Un Siècle : L'Évolution de l'Empire au XXe Siècle - (1/2)", durationSec: 3311 }
+      - { id: ID6PYO8eyHo, title: "Deux Chines, Un Siècle : L'Évolution de l'Empire au XXe Siècle - (2/2)", durationSec: 3193 }
+    uploadedAt: 2024-08-09
+    views: 11886
+    likes: 184
+    status: disponible
+    checkedAt: 2026-12-08
