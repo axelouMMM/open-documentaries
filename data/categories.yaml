@@ -289,6 +289,26 @@
           label: { fr: Prisons }
         - slug: crime-organise
           label: { fr: Crime organisé & trafics }
+          children:
+            - slug: mafias
+              label: { fr: Mafias }
+              children:
+                - slug: mafias-italiennes
+                  label: { fr: "Mafias italiennes (Cosa Nostra, 'Ndrangheta, Camorra)" }
+            - slug: narcotrafic
+              label: { fr: Narcotrafic & cartels }
+            - slug: gangs
+              label: { fr: Gangs & violences urbaines }
+            - slug: grand-banditisme
+              label: { fr: Grand banditisme & milieu français }
+            - slug: trafic-d-armes
+              label: { fr: Trafic d'armes }
+            - slug: contrefacons-contrebande
+              label: { fr: "Contrefaçons, contrebande & trafics divers" }
+            - slug: blanchiment-argent-sale
+              label: { fr: Blanchiment & argent sale }
+            - slug: passeurs-trafic-de-migrants
+              label: { fr: Passeurs & trafic de migrants }
         - slug: justice-tribunaux
           label: { fr: Justice & tribunaux }
           children:
@@ -310,6 +330,21 @@
               label: { fr: "Justice civile & familiale (divorces, voisinage, héritages)" }
         - slug: police-maintien-de-l-ordre
           label: { fr: Police & maintien de l'ordre }
+          children:
+            - slug: police-au-quotidien
+              label: { fr: "Police au quotidien : patrouilles & commissariats" }
+            - slug: police-de-la-route
+              label: { fr: Police de la route & sécurité routière }
+            - slug: police-judiciaire-enquete
+              label: { fr: Police judiciaire & police scientifique }
+            - slug: unites-d-elite
+              label: { fr: "Unités d'élite (RAID, GIGN, BRI)" }
+            - slug: frontieres-douanes
+              label: { fr: Frontières & douanes }
+            - slug: maintien-de-l-ordre-manifestations
+              label: { fr: Maintien de l'ordre & manifestations }
+            - slug: violences-policieres
+              label: { fr: Violences & dérives policières }
         - slug: violences-faites-aux-enfants
           label: { fr: Violences faites aux enfants }
         - slug: escroqueries
