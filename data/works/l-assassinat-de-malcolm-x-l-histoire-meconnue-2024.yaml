@@ -17,3 +17,12 @@ versions:
     likes: 26471
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 175hoxVE_aQ, durationSec: 3095 }
+    uploadedAt: 2025-03-09
+    views: 237202
+    likes: 3028
+    status: disponible
+    checkedAt: 2026-12-08
