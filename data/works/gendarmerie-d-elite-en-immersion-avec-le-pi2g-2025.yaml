@@ -1,0 +1,19 @@
+title: "Gendarmerie d'élite : en immersion avec le PI2G"
+description: Plongée exclusive avec l’unité d’élite de la gendarmerie ! Le PI2G est une section d’intervention spécialisée dans les opérations à haut risque. Entre arrestations musclées, prises d’otage et transferts de détenus dangereux, ces gendarmes sont en première ligne face au grand banditisme et aux forcenés armés.
+format: unitaire
+approaches: [ immersion ]
+categories: [ police-maintien-de-l-ordre ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: AMv5wx-nuEE, durationSec: 3226 }
+    uploadedAt: 2025-03-06
+    views: 15071
+    likes: 223
+    status: disponible
+    checkedAt: 2026-12-08
