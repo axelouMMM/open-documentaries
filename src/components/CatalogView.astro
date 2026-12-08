@@ -1,0 +1,64 @@
+---
+import { t, type I18nKey } from '../i18n/fr';
+import { renderCard } from '../lib/card-html';
+import { ancestorsOf, urlPathOf } from '../lib/categories';
+import { SORT_KEYS, VIEW_KEYS, sortItems } from '../lib/filters';
+import type { SiteData } from '../lib/site';
+
+interface Props {
+  data: SiteData;
+  cat: string | null;
+}
+
+const { data, cat } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const items = sortItems(cat ? data.index.filter((i) => i.categories.includes(cat)) : data.index, 'recent');
+const crumbs = cat ? ancestorsOf(cat, data.flat).map((s) => ({ slug: s, label: data.flat.get(s)!.label })) : [];
+const SSR_COUNT = 48;
+---
+<section id="catalog" data-base={base} data-cat={cat ?? ''}>
+  <h1 class="panel-t">
+    <span class="crumbs">
+      {cat ? (
+        <>
+          <span class="up">
+            {crumbs.map((c) => (
+              <><a href={`${base}c/${urlPathOf(c.slug, data.flat)}/`}>{c.label}</a> › </>
+            ))}
+          </span>
+          {data.flat.get(cat)?.label}
+        </>
+      ) : (
+        t('catalog.all')
+      )}
+    </span>
+    <span id="count" style="font-weight: 400">{items.length} {items.length === 1 ? t('catalog.count.one') : t('catalog.count.many')}</span>
+  </h1>
+  <div class="toolbar">
+    <div id="chips" style="display: contents"></div>
+    <div id="facets" style="display: contents"></div>
+    <div class="right">
+      <label class="label" for="sort">{t('catalog.sort')}</label>
+      <select id="sort" class="btn bevel">
+        {SORT_KEYS.map((k) => <option value={k}>{t(`sort.${k}` as I18nKey)}</option>)}
+      </select>
+      <span class="seg" role="group">
+        {VIEW_KEYS.map((v) => (
+          <button type="button" class="btn bevel" data-view={v} aria-pressed={v === 'grille' ? 'true' : 'false'} aria-label={t(`catalog.view.${v}` as I18nKey)} title={t(`catalog.view.${v}` as I18nKey)}>
+            {v === 'grille' ? '▦' : '☰'}
+          </button>
+        ))}
+      </span>
+    </div>
+  </div>
+  <div id="status" aria-live="polite">
+    {items.length === 0 && <div class="empty-state"><p>{t('empty.catalog')}</p></div>}
+  </div>
+  <div id="results" class="grid view-grille" set:html={items.slice(0, SSR_COUNT).map((i) => renderCard(i, 'grille', base)).join('')} />
+  <div class="more-wrap"><button id="more" type="button" class="btn bevel" hidden={items.length <= SSR_COUNT}>{t('catalog.more')}</button></div>
+</section>
+<script>
+  import { initCatalogBrowser } from '../scripts/catalog-browser';
+  const root = document.getElementById('catalog');
+  if (root) void initCatalogBrowser(root);
+</script>

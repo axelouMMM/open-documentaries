@@ -1,0 +1,20 @@
+---
+import CatalogView from '../../components/CatalogView.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import Base from '../../layouts/Base.astro';
+import { urlPathOf } from '../../lib/categories';
+import { siteData } from '../../lib/site';
+
+export function getStaticPaths() {
+  const { flat } = siteData();
+  return [...flat.keys()].map((slug) => ({ params: { path: urlPathOf(slug, flat) }, props: { slug } }));
+}
+
+const { slug } = Astro.props;
+const data = siteData();
+const node = data.flat.get(slug)!;
+---
+<Base title={node.label} description={`Documentaires : ${node.path.map((s) => data.flat.get(s)?.label).join(' › ')}`}>
+  <Sidebar slot="sidebar" data={data} current={slug} />
+  <CatalogView data={data} cat={slug} />
+</Base>

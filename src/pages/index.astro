@@ -1,9 +1,12 @@
 ---
+import CatalogView from '../components/CatalogView.astro';
 import Sidebar from '../components/Sidebar.astro';
 import Base from '../layouts/Base.astro';
 import { siteData } from '../lib/site';
+
+const data = siteData();
 ---
 <Base>
-  <Sidebar slot="sidebar" data={siteData()} />
-  <div class="content"><h1>Catalogue (temporaire)</h1></div>
+  <Sidebar slot="sidebar" data={data} />
+  <CatalogView data={data} cat={null} />
 </Base>
