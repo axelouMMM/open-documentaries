@@ -214,6 +214,19 @@
           label: { fr: Espionnage }
     - slug: archeologie
       label: { fr: Archéologie }
+      children:
+        - slug: archeologie-sous-marine
+          label: { fr: Archéologie sous-marine & épaves }
+        - slug: chasseurs-de-tresors
+          label: { fr: Chasseurs de trésors }
+        - slug: momies-tombes-necropoles
+          label: { fr: "Momies, tombes & nécropoles" }
+        - slug: cites-perdues-civilisations-disparues
+          label: { fr: Cités perdues & civilisations disparues }
+        - slug: archeologie-biblique
+          label: { fr: Archéologie biblique & Terre sainte }
+        - slug: methodes-de-l-archeologie
+          label: { fr: Méthodes & coulisses de l'archéologie }
     - slug: amerique-precolombienne
       label: { fr: Amérique précolombienne }
     - slug: esclavage-traites
@@ -262,6 +275,23 @@
       label: { fr: Russie & ex-URSS }
     - slug: etats-unis
       label: { fr: États-Unis }
+      children:
+        - slug: donald-trump
+          label: { fr: Donald Trump & le trumpisme }
+        - slug: presidents-americains
+          label: { fr: Présidents américains & Maison-Blanche }
+        - slug: armes-a-feu-aux-etats-unis
+          label: { fr: Armes à feu aux États-Unis }
+        - slug: fractures-raciales-sociales
+          label: { fr: "Fractures raciales, sociales & politiques" }
+        - slug: prisons-justice-americaine
+          label: { fr: "Prisons, police & justice américaines" }
+        - slug: onze-septembre
+          label: { fr: 11 Septembre 2001 }
+        - slug: histoire-des-etats-unis
+          label: { fr: Histoire des États-Unis }
+        - slug: societe-americaine
+          label: { fr: Société & mode de vie américains }
     - slug: europe
       label: { fr: Europe }
     - slug: amerique-latine
@@ -1174,6 +1204,19 @@
           label: { fr: Automobile }
         - slug: ferroviaire
           label: { fr: Trains & ferroviaire }
+          children:
+            - slug: voyages-en-train
+              label: { fr: Voyages en train à travers le monde }
+            - slug: sncf-tgv
+              label: { fr: "SNCF, TGV & trains du quotidien en France" }
+            - slug: gares
+              label: { fr: Gares & leurs coulisses }
+            - slug: tunnels-grands-chantiers-ferroviaires
+              label: { fr: Tunnels & grands chantiers ferroviaires }
+            - slug: accidents-ferroviaires
+              label: { fr: Accidents ferroviaires }
+            - slug: histoire-du-train
+              label: { fr: Histoire du chemin de fer }
         - slug: maritime
           label: { fr: Transport maritime }
         - slug: routes-autoroutes
