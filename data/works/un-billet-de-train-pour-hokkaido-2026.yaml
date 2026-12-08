@@ -1,0 +1,19 @@
+title: Un billet de train pour Hokkaido
+description: Escapade ferroviaire sur Hokkaido, principale île du nord du Japon, de la ville portuaire de Hakodate aux confins de l'île.
+format: unitaire
+approaches: [ immersion ]
+categories: [ voyages, ferroviaire ]
+tags: [ hokkaido, japon ]
+countries: [ JP ]
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: Tvt-23eKOWw, durationSec: 2618 }
+    uploadedAt: 2026-09-24
+    views: 237497
+    likes: 1360
+    status: disponible
+    checkedAt: 2026-12-08

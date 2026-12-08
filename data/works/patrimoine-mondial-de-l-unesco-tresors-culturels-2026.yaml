@@ -1,0 +1,22 @@
+title: "Patrimoine mondial de l'Unesco : trésors culturels"
+description: "Quatre sites inscrits au patrimoine mondial : Porto sur les rives du Douro, la Via Appia, La Valette, cité des chevaliers de Malte, et Cracovie, ancienne capitale polonaise. Quatre épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ patrimoine-musees, portraits-de-villes ]
+tags: [ unesco, porto, via appia, la valette, cracovie ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: ARWbbBFDpOc, title: Porto, durationSec: 3147 }
+      - { id: ns2yUQxlqDk, title: Via Appia, durationSec: 3172 }
+      - { id: b5lACnV0zr4, title: La Valette, durationSec: 3168 }
+      - { id: cAwXNI5dF-o, title: Cracovie, durationSec: 3127 }
+    uploadedAt: 2026-09-30
+    views: 96141
+    likes: 548
+    status: disponible
+    checkedAt: 2026-12-08

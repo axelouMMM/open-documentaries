@@ -1,0 +1,22 @@
+title: Les détroits
+description: "Gibraltar, Magellan, Pas-de-Calais, Malacca : un périple dans les détroits, carrefours d'une biodiversité que des scientifiques s'attachent à préserver. Quatre épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ oceans-vie-marine, biodiversite ]
+tags: [ detroits, gibraltar, magellan, malacca, pas-de-calais ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: VWSqMvocZTE, title: "Gibraltar, un refuge aux portes de la Méditerranée", durationSec: 2618 }
+      - { id: z9Z5ErBDyFg, title: "Détroit de Magellan, une oasis en terre extrême", durationSec: 2615 }
+      - { id: tc6QDyhO12o, title: "Pas-de-Calais, un passage en perpétuel mouvement", durationSec: 2594 }
+      - { id: d9YjE9lMQDo, title: "Malacca, un Havre généreux", durationSec: 2604 }
+    uploadedAt: 2026-03-25
+    views: 123526
+    likes: 971
+    status: disponible
+    checkedAt: 2026-12-08

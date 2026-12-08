@@ -1,0 +1,21 @@
+title: La Méditerranée révélée
+description: "Trois territoires marins remarquables de Méditerranée : le parc national de Port-Cros, le détroit de Messine et ses courants, et le sanctuaire Pelagos des grands cétacés. Trois épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ oceans-vie-marine, biodiversite ]
+tags: [ mediterranee, port-cros, messine, pelagos ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: -fPo1KCVxCM, title: Le miracle de Port-Cros, durationSec: 3135 }
+      - { id: TtfqM9DhyFE, title: Au coeur du détroit de Messine, durationSec: 3153 }
+      - { id: e-MuDuZD_Pw, title: Le jour des baleines, durationSec: 3158 }
+    uploadedAt: 2026-07-06
+    views: 238017
+    likes: 1527
+    status: disponible
+    checkedAt: 2026-12-08

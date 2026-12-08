@@ -1,0 +1,22 @@
+title: Le petit peuple des rivages
+description: "Crabes, mollusques et autres petites créatures des estrans face aux marées, aux vagues et au soleil : mer des Salish, mer des Wadden, baie de Chwaka et côtes du Kimberley. Quatre épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ littoraux-iles, oceans-vie-marine ]
+tags: [ estran, marees, crabes ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: OewJhXyXzJg, title: "La mer des Salish, Canada", durationSec: 2591 }
+      - { id: cp9GpMzJiVk, title: "La mer des Wadden, Europe", durationSec: 2578 }
+      - { id: GRVsRL3uKtA, title: "La baie de Chwaka, Zanzibar", durationSec: 2609 }
+      - { id: 0JOgQdCBilk, title: "Les côtes de Kimberley, Australie", durationSec: 2609 }
+    uploadedAt: 2024-01-16
+    views: 268699
+    likes: 1025
+    status: disponible
+    checkedAt: 2026-12-08

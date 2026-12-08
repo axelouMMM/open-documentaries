@@ -1,0 +1,22 @@
+title: Océanie, les éclaireurs des îles
+description: Face aux bouleversements climatiques, des communautés des Fidji, des Salomon, de Polynésie française et d'Hawaï renouent avec leurs savoirs traditionnels pour protéger la nature. Quatre épisodes.
+format: serie
+approaches: [ immersion ]
+categories: [ peuples-traditions, climat, littoraux-iles ]
+tags: [ fidji, salomon, polynesie, hawai ]
+countries: []
+zones: [ oceanie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: eisK9zCmWMQ, title: Les Fidji, durationSec: 3089 }
+      - { id: Rj4_eotwP1k, title: Les Salomon, durationSec: 3140 }
+      - { id: bHaMaGcyVak, title: La Polynésie française, durationSec: 3100 }
+      - { id: kZgo73Nq7jE, title: Hawaï, durationSec: 3127 }
+    uploadedAt: 2026-09-28
+    views: 108267
+    likes: 536
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: Les rails de minuit
+description: "Voyage en train de nuit à travers l'Europe : de Berlin à Stockholm, de Budapest à Zurich, de Villach à Edirne et d'Oslo à Trondheim, au fil des paysages et des histoires locales. Quatre épisodes."
+format: serie
+approaches: [ immersion ]
+categories: [ voyages, ferroviaire ]
+tags: [ trains de nuit, europe ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: R_cjDGZbJX0, title: De Berlin à Stockholm, durationSec: 2592 }
+      - { id: mo7h9gqLZow, title: De Budapest à Zurich, durationSec: 2601 }
+      - { id: B3iUCGjyPDM, title: De Villach à Edirne, durationSec: 2601 }
+      - { id: VJOmUpoXpaM, title: D'Oslo à Trondheim, durationSec: 2616 }
+    uploadedAt: 2026-01-30
+    views: 11053
+    likes: 234
+    status: disponible
+    checkedAt: 2026-12-08

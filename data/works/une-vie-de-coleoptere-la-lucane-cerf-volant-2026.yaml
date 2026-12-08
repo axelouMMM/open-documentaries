@@ -1,0 +1,19 @@
+title: "Une vie de coléoptère : le lucane cerf-volant"
+description: Sur les rives de l'Oder, en Pologne, le cycle de vie du lucane cerf-volant, plus grand coléoptère d'Europe.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ insectes ]
+tags: [ lucane, coleopteres ]
+countries: [ PL ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: CmR1A5zuWU4, durationSec: 2618 }
+    uploadedAt: 2026-09-29
+    views: 24388
+    likes: 178
+    status: disponible
+    checkedAt: 2026-12-08

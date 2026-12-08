@@ -1,0 +1,19 @@
+title: Un billet de train pour l'Afrique du Sud
+description: Un voyage printanier sur les rails de l'Afrique du Sud, des jacarandas en fleur de Pretoria jusqu'à la côte.
+format: unitaire
+approaches: [ immersion ]
+categories: [ voyages, ferroviaire ]
+tags: [ afrique du sud, pretoria ]
+countries: [ ZA ]
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 7DtHomWQ9qQ, durationSec: 2616 }
+    uploadedAt: 2026-09-22
+    views: 36423
+    likes: 221
+    status: disponible
+    checkedAt: 2026-12-08

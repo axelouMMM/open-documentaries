@@ -1,0 +1,22 @@
+title: "Kenya : au rythme des pluies"
+description: Dans les plaines arides du nord du Kenya, le quotidien de trois femelles, éléphant, lycaon et guépard, face à la plus grande sécheresse depuis vingt ans, puis le retour des pluies. Le dernier épisode montre les coulisses du tournage. Quatre épisodes.
+format: serie
+approaches: [ immersion ]
+categories: [ mammiferes, climat ]
+tags: [ secheresse, elephants, guepards, lycaons ]
+countries: [ KE ]
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: aYrMWYF-usI, title: Après le déluge, durationSec: 2604 }
+      - { id: 63obE3z33xc, title: Terre et poussière, durationSec: 2604 }
+      - { id: _sH9hYtLaE4, title: Délivrance, durationSec: 2604 }
+      - { id: VZxDdo9J-Xo, title: Les coulisses d'un tournage, durationSec: 2604 }
+    uploadedAt: 2026-07-30
+    views: 253370
+    likes: 1259
+    status: disponible
+    checkedAt: 2026-12-08

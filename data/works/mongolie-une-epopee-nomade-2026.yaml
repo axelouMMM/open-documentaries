@@ -1,0 +1,21 @@
+title: Mongolie, une épopée nomade
+description: "Dans les pas de trois familles nomades : éleveurs de chameaux du désert de Gobi, Tsaatan éleveurs de rennes de la taïga et Kazakhs dresseurs d'aigles de l'Altaï. Trois épisodes."
+format: serie
+approaches: [ immersion ]
+categories: [ peuples-traditions, elevage ]
+tags: [ nomades, mongolie, tsaatan, aigliers ]
+countries: [ MN ]
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: O7rZ5gAndI8, title: Le peuple Chameaux, durationSec: 3132 }
+      - { id: u-53a_h47Ms, title: Le peuple rennes, durationSec: 3203 }
+      - { id: 13neCaL7EgQ, title: Le peuple aigles, durationSec: 3204 }
+    uploadedAt: 2026-08-07
+    views: 31119
+    likes: 362
+    status: disponible
+    checkedAt: 2026-12-08

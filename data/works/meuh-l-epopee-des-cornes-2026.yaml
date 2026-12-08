@@ -1,0 +1,22 @@
+title: Meuh ! L'épopée des cornes
+description: "Bœuf, zébu, buffle et yak : un voyage à travers les continents dans les pas des bovidés, qui accompagnent l'humanité depuis le Néolithique. Quatre épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ elevage, mammiferes ]
+tags: [ bovides, domestication, yak, zebu, buffle ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 3L0ilPombFY, title: Le bœuf à la conquête des prairies, durationSec: 2596 }
+      - { id: 9riuBzae1Q4, title: Le Zébu à la conquête des terres arides, durationSec: 2623 }
+      - { id: re3m4eiFDZo, title: Le buffle à la conquête des terres humides, durationSec: 2619 }
+      - { id: P4typdItaiI, title: Le yak à la conquête des sommets, durationSec: 2595 }
+    uploadedAt: 2026-03-11
+    views: 50029
+    likes: 640
+    status: disponible
+    checkedAt: 2026-12-08

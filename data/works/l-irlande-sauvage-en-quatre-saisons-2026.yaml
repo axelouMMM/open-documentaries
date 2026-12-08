@@ -1,0 +1,22 @@
+title: L'Irlande sauvage en quatre saisons
+description: "Du printemps à l'hiver, la faune et la flore d'Irlande au fil des saisons : nidification, métamorphoses de l'automne et survie au froid. Quatre épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ biodiversite, comportement-animal ]
+tags: [ irlande, saisons, faune sauvage ]
+countries: [ IE ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: evjAlZ5z9ME, title: Printemps, durationSec: 2603 }
+      - { id: noP-WRs2cS8, title: Été, durationSec: 2603 }
+      - { id: YsBy7EF7K20, title: Automne, durationSec: 2601 }
+      - { id: eYxaJ1LjR5Q, title: Hiver, durationSec: 2601 }
+    uploadedAt: 2026-03-28
+    views: 150061
+    likes: 983
+    status: disponible
+    checkedAt: 2026-12-08

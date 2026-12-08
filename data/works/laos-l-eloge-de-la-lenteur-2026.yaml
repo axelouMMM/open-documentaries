@@ -1,0 +1,20 @@
+title: Laos, l'éloge de la lenteur
+description: Du nord montagneux au sud et ses îles du Mékong, le Laos s'efforce de vivre au rythme de la nature malgré la pression du développement. Deux épisodes.
+format: serie
+approaches: [ immersion ]
+categories: [ voyages, peuples-traditions ]
+tags: [ laos, mekong ]
+countries: [ LA ]
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 0qawzBF1TzM, title: Le nord, durationSec: 2619 }
+      - { id: aghwi1U3C8E, title: Le Sud, durationSec: 2589 }
+    uploadedAt: 2026-09-15
+    views: 96712
+    likes: 576
+    status: disponible
+    checkedAt: 2026-12-08

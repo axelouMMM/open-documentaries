@@ -1,0 +1,21 @@
+title: Les joyaux du Pacifique Sud
+description: "Épargnées par le surtourisme, des îles isolées des mers du Sud ont gardé intacts leurs espaces naturels : Kiribati, Niue et Wallis-et-Futuna. Trois épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ littoraux-iles, biodiversite ]
+tags: [ kiribati, niue, wallis-et-futuna ]
+countries: []
+zones: [ oceanie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: SYy3Jr-b7mI, title: Kiribati, durationSec: 2619 }
+      - { id: IKC1Ka3SGxM, title: Niue, durationSec: 2610 }
+      - { id: QQ1An1gt8-k, title: Wallis-et-Futuna, durationSec: 2619 }
+    uploadedAt: 2026-07-24
+    views: 199596
+    likes: 1639
+    status: disponible
+    checkedAt: 2026-12-08

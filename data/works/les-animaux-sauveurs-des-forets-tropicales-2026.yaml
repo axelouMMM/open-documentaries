@@ -1,0 +1,21 @@
+title: Les animaux, sauveurs des forêts tropicales
+description: "Immersion dans la forêt tropicale d'Amérique centrale, dont la faune contribue à la régénération : disperseurs de graines, pollinisateurs et autres alliés du vivant. Trois épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ forets, biodiversite ]
+tags: [ foret tropicale, regeneration, costa rica ]
+countries: []
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: hetWm7OKWD0, title: Au cœur de la forêt, durationSec: 2562 }
+      - { id: dy6C3toDkFw, title: À la lisière de la forêt, durationSec: 2595 }
+      - { id: n-ENJigib1E, title: Les alliés de la forêt, durationSec: 2619 }
+    uploadedAt: 2026-08-18
+    views: 366243
+    likes: 1406
+    status: disponible
+    checkedAt: 2026-12-08

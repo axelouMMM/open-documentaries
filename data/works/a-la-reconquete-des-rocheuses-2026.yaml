@@ -1,0 +1,22 @@
+title: À la reconquête des Rocheuses
+description: Défenseurs de l'environnement, scientifiques et communautés locales se mobilisent pour le retour des bisons, des grizzlis, des caribous et des loups dans les Rocheuses. Quatre épisodes.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ renaturation, mammiferes, montagnes ]
+tags: [ rocheuses, bisons, grizzlis, caribous, loups ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: zB8M0SnmMt0, title: Des terres d'accueil pour les bisons, durationSec: 2617 }
+      - { id: bu0xmxmQOVI, title: Des corridors pour les Grizzlis, durationSec: 2617 }
+      - { id: m69YrSUs87o, title: Une maternité pour caribous, durationSec: 2604 }
+      - { id: coiWI_TVxdo, title: Un pacte pour les loups, durationSec: 2619 }
+    uploadedAt: 2026-08-12
+    views: 54325
+    likes: 568
+    status: disponible
+    checkedAt: 2026-12-08

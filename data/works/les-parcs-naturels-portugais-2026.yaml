@@ -1,0 +1,34 @@
+title: Les parcs naturels portugais
+description: "Tour d'horizon des parcs naturels du Portugal : Sintra-Cascais, les Serras de Aire et Candeeiros, le Douro international et la vallée du Guadiana. Quatre épisodes, en deux montages."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ biodiversite, paysages-milieux ]
+tags: [ portugal, parcs naturels ]
+countries: [ PT ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: lrEnd0UEbpw, title: Le parc naturel de Sintra-Cascais, durationSec: 3143 }
+      - { id: NKgHgT_Z-0A, title: Le parc naturel de Serras de Aire et Candeeiros, durationSec: 3143 }
+      - { id: up0HWwhoLXw, title: Le parc naturel international du Douro, durationSec: 3127 }
+      - { id: HBjm1F708KQ, title: Le parc naturel de la vallée du Guadiana, durationSec: 3152 }
+    uploadedAt: 2026-08-29
+    views: 116500
+    likes: 658
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: GewP8c2TD1Q, title: Le parc naturel de Sintra-Cascais, durationSec: 2614 }
+      - { id: q8fZfOu0_tw, title: Le parc naturel de Serras de Aire et Candeeiros, durationSec: 2613 }
+      - { id: LxfL7b3Ntu4, title: Le parc naturel international du Douro, durationSec: 2597 }
+      - { id: Y4RvkPwzv4U, title: Le parc naturel de la vallée du Guadiana, durationSec: 2618 }
+    uploadedAt: 2026-06-21
+    views: 25500
+    likes: 309
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,21 @@
+title: Kimberley, le Grand Ouest sauvage australien
+description: Dans le nord-ouest de l'Australie, la région du Kimberley abrite une biodiversité unique, rythmée par les fleuves, les marées géantes et le feu. Trois épisodes.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ biodiversite, paysages-milieux ]
+tags: [ kimberley, australie, marees ]
+countries: [ AU ]
+zones: [ oceanie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 3bKJ8L9Z_q4, title: Fleuve source de vie, durationSec: 2597 }
+      - { id: bzjJNv0l6hE, title: Puissance des marées, durationSec: 2604 }
+      - { id: 0_dytqQiSKA, title: Danse avec le feu, durationSec: 2604 }
+    uploadedAt: 2026-05-25
+    views: 307754
+    likes: 1867
+    status: disponible
+    checkedAt: 2026-12-08

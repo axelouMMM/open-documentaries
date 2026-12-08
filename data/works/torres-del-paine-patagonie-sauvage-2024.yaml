@@ -1,0 +1,19 @@
+title: Torres del Paine, Patagonie sauvage
+description: À l'extrémité sud du Chili, le parc national Torres del Paine offre certains des plus beaux paysages et des plus riches écosystèmes de Patagonie.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ montagnes, biodiversite ]
+tags: [ patagonie, torres del paine, merveilles de la nature ]
+countries: [ CL ]
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: UUrXlo537Qs, durationSec: 2619 }
+    uploadedAt: 2024-07-11
+    views: 90366
+    likes: 366
+    status: disponible
+    checkedAt: 2026-12-08

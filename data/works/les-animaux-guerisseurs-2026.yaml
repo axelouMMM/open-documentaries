@@ -1,0 +1,22 @@
+title: Les animaux guérisseurs
+description: "Plantes médicinales, psychotropes, gestion de la fertilité ou du stress : les animaux sauvages font preuve d'extraordinaires capacités à prendre soin d'eux-mêmes. Quatre épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ comportement-animal ]
+tags: [ automedication, zoopharmacognosie ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: bl-j0VyGX5E, title: L’automédication, durationSec: 2614 }
+      - { id: xmgz9Lbvkyc, title: Contrôler sa fertilité, durationSec: 2615 }
+      - { id: GddpKpmY0WA, title: La recherche de l’ivresse, durationSec: 2602 }
+      - { id: M8q0j5aE5Uw, title: Gérer le stress, durationSec: 2602 }
+    uploadedAt: 2026-08-24
+    views: 54203
+    likes: 495
+    status: disponible
+    checkedAt: 2026-12-08

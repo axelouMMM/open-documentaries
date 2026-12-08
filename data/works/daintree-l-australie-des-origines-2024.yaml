@@ -1,0 +1,28 @@
+title: Daintree, l'Australie des origines
+description: La forêt tropicale de Daintree, entre océan et montagnes, est l'un des sanctuaires naturels les plus anciens et les plus variés de la planète.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ forets, biodiversite ]
+tags: [ daintree, queensland, merveilles de la nature ]
+countries: [ AU ]
+zones: [ oceanie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: BX43H6RzTpg, durationSec: 3150 }
+    uploadedAt: 2026-06-05
+    views: 23251
+    likes: 140
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: ZP82o0RJCBk, durationSec: 2585 }
+    uploadedAt: 2024-02-27
+    views: 115603
+    likes: 420
+    status: disponible
+    checkedAt: 2026-12-08

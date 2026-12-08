@@ -1,0 +1,21 @@
+title: "Destination nature : la Floride"
+description: Loin des plages et des parcs d'attractions, la Floride regorge de paysages naturels où la vie sauvage cohabite avec les humains, du nord au sud. Trois épisodes.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ biodiversite, zones-humides ]
+tags: [ floride, everglades, faune sauvage ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: PUUC89cXsEg, title: "Destination nature : la Floride", durationSec: 2618 }
+      - { id: qVWwIchSLfY, title: "Destination nature: la Floride", durationSec: 2617 }
+      - { id: wgaqmLsBeCA, title: "Destination nature : la Floride", durationSec: 2613 }
+    uploadedAt: 2026-08-27
+    views: 63633
+    likes: 373
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Un billet de train pour la côte est de l'Irlande
+description: Au sud-est de l'Irlande, une croisière ferroviaire entre collines verdoyantes et villes côtières.
+format: unitaire
+approaches: [ immersion ]
+categories: [ voyages, ferroviaire ]
+tags: [ irlande, croisiere ferroviaire ]
+countries: [ IE ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: RbGUqFLXssM, durationSec: 2617 }
+    uploadedAt: 2026-09-21
+    views: 77089
+    likes: 525
+    status: disponible
+    checkedAt: 2026-12-08

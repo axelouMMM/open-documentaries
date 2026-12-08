@@ -433,6 +433,8 @@
           label: { fr: Vin et viticulture }
         - slug: agriculture-biologique
           label: { fr: Agriculture biologique & agroécologie }
+        - slug: elevage
+          label: { fr: Élevage }
     - slug: fiscalite
       label: { fr: Fiscalité & évasion fiscale }
     - slug: pensee-economique
