@@ -17,3 +17,12 @@ versions:
     likes: 7377
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: cbHZi_rmKKs, durationSec: 2592 }
+    uploadedAt: 2024-11-27
+    views: 123179
+    likes: 1156
+    status: disponible
+    checkedAt: 2026-12-08
