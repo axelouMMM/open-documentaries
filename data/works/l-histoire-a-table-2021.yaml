@@ -1,0 +1,22 @@
+title: L'histoire à table
+description: "Série culinaire et historique : un chef reconstitue les repas d'une époque, des banquets romains à la cuisine de la Révolution française, en les replaçant dans leur contexte."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ gastronomie, histoire ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCeLnsoEsuM4rWzzCU9RIlPQ
+    language: VF
+    videos:
+      - { id: XvpNOvJQN7Q, title: "L'histoire à table : Banquets Romains (épisode 1) - Documentaire complet - JV", durationSec: 2974 }
+      - { id: AnKUUlrI1UY, title: L'histoire à table - Délices Renaissance (épisode 3) - documentaire complet - JV, durationSec: 2855 }
+      - { id: bLVCdqQRqGc, title: L'histoire à table - Saveurs des lumières (épisode 4) - Documentaire complet - JV, durationSec: 2934 }
+      - { id: GhqAAwSCQ44, title: "L'histoire à table : La Révolution en cuisine (épisode 5) - Documentaire complet - JV", durationSec: 2992 }
+    uploadedAt: 2021-11-21
+    views: 467835
+    likes: 5161
+    status: disponible
+    checkedAt: 2026-12-08
