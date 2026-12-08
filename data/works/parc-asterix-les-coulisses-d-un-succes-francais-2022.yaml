@@ -17,3 +17,12 @@ versions:
     likes: 3714
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: DJDRneDMITI, durationSec: 5087 }
+    uploadedAt: 2022-04-28
+    views: 232296
+    likes: 2272
+    status: disponible
+    checkedAt: 2026-12-08

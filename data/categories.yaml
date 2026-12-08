@@ -306,6 +306,9 @@
       label: { fr: Éducation }
     - slug: migrations
       label: { fr: Migrations }
+      children:
+        - slug: expatriation
+          label: { fr: Expatriation }
     - slug: sous-cultures
       label: { fr: Sous-cultures & communautés }
     - slug: drogues-addictions
@@ -391,6 +394,9 @@
       label: { fr: Jeunesse }
     - slug: inegalites
       label: { fr: Inégalités & pauvreté }
+      children:
+        - slug: pauvrete
+          label: { fr: Pauvreté et précarité }
     - slug: vieillesse
       label: { fr: Vieillesse & dépendance }
     - slug: services-publics
@@ -447,8 +453,13 @@
       label: { fr: Banques & assurances }
     - slug: consommation
       label: { fr: Consommation }
+      children:
+        - slug: seconde-main
+          label: { fr: Occasion et seconde main }
     - slug: grande-distribution
       label: { fr: Grande distribution }
+    - slug: salons-foires
+      label: { fr: Salons et foires }
 
 - slug: arts-culture
   label: { fr: Arts & culture }
@@ -510,6 +521,10 @@
       label: { fr: Tatouage }
     - slug: danse
       label: { fr: Danse }
+    - slug: cirque-cabaret
+      label: { fr: Cirque et cabaret }
+    - slug: humour
+      label: { fr: Humour }
 
 - slug: nature-environnement
   label: { fr: Nature & environnement }
