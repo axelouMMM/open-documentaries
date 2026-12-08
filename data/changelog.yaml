@@ -1,5 +1,46 @@
 - date: 2026-12-08
   type: scan
+  text: Rendez-vous en terre inconnue (29) et Nos terres inconnues (8)
+  works:
+    - rendez-vous-en-terre-inconnue-adriana-karembeu-chez-les-2025
+    - rendez-vous-en-terre-inconnue-oli-chez-les-vezo-2025
+    - rendez-vous-en-terre-inconnue-bruno-solo-chez-les-2007
+    - rendez-vous-en-terre-inconnue-charlotte-de-turckheim-chez-2007
+    - rendez-vous-en-terre-inconnue-clovis-cornillac-chez-les-2016
+    - rendez-vous-en-terre-inconnue-cristiana-reali-chez-les-2017
+    - rendez-vous-en-terre-inconnue-edouard-baer-chez-les-2025
+    - rendez-vous-en-terre-inconnue-emmanuelle-beart-a-socotra-2005
+    - rendez-vous-en-terre-inconnue-estelle-lefebure-chez-les-2026
+    - rendez-vous-en-terre-inconnue-franck-gastambide-chez-les-2019
+    - rendez-vous-en-terre-inconnue-gerard-jugnot-en-bolivie-2010
+    - rendez-vous-en-terre-inconnue-gilbert-montagne-au-zanskar-2009
+    - rendez-vous-en-terre-inconnue-jarry-chez-les-inughuit-2023
+    - rendez-vous-en-terre-inconnue-kev-adams-chez-les-2017
+    - rendez-vous-en-terre-inconnue-marianne-james-chez-les-2010
+    - rendez-vous-en-terre-inconnue-melanie-doutey-chez-les-2016
+    - rendez-vous-en-terre-inconnue-muriel-robin-au-cameroun-2005
+    - rendez-vous-en-terre-inconnue-nawell-madani-chez-les-2020
+    - rendez-vous-en-terre-inconnue-patrick-timsit-chez-les-2025
+    - rendez-vous-en-terre-inconnue-pierre-palmade-au-niger-2005
+    - rendez-vous-en-terre-inconnue-arthur-chez-les-quechuas-2014
+    - rendez-vous-en-terre-inconnue-frederic-michalak-au-vietnam-2011
+    - rendez-vous-en-terre-inconnue-melissa-theuriau-en-tanzanie-2014
+    - rendez-vous-en-terre-inconnue-sylvie-testud-au-tchad-2012
+    - rendez-vous-en-terre-inconnue-thierry-lhermitte-a-madagascar-2004
+    - rendez-vous-en-terre-inconnue-vianney-chez-les-afars-2021
+    - rendez-vous-en-terre-inconnue-virginie-efira-chez-les-2010
+    - rendez-vous-en-terre-inconnue-zabou-breitman-en-ethiopie-2012
+    - rendez-vous-en-terre-inconnue-zazie-en-papouasie-occidentale-2009
+    - nos-terres-inconnues-ahmed-sylla-dans-les-pyrenees-2021
+    - nos-terres-inconnues-amir-dans-le-jura-2021
+    - nos-terres-inconnues-nicole-ferroni-sur-l-ile-d-2020
+    - nos-terres-inconnues-barbara-pravi-en-corse-2025
+    - nos-terres-inconnues-cecile-bois-et-raphael-lenglet-dans-2019
+    - nos-terres-inconnues-claudio-capeo-dans-le-vercors-2022
+    - nos-terres-inconnues-malik-bentalha-dans-les-cevennes-2018
+    - nos-terres-inconnues-sabrina-ouazani-en-guyane-2023
+- date: 2026-12-08
+  type: scan
   text: "J'irai dormir chez vous : 73 épisodes et 3 séries (Maharadjahs, Gaulois, Amérique)"
   works:
     - j-irai-dormir-chez-vous-birmanie-2024
