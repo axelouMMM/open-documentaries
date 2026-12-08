@@ -1,0 +1,19 @@
+title: Love Circus aux Folies Bergère
+description: Découvrez les coulisses de la comédie musicale Love Circus aux Folies Bergères ! Un spectacle encensé par la presse, qui met en scène des chansons d'amour contemporaine et des numéros de haute voltige. Un spectacle unique en son genre.
+format: unitaire
+approaches: [ immersion ]
+categories: [ comedies-musicales ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: AwfIC3BsJPA, durationSec: 2456 }
+    uploadedAt: 2022-08-09
+    views: 7591
+    likes: 112
+    status: disponible
+    checkedAt: 2026-12-08

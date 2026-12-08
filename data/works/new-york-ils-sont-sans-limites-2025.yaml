@@ -1,0 +1,19 @@
+title: "New York : ils sont sans limites"
+description: "Bienvenue à New York ! Cette ville, entre Hudson et East River, déploie ses cinq boroughs, ses ponts et ses gratte-ciel sur un damier unique. Météo extrême, 170 langues, siège de l’ONU : capitale financière et touristique."
+format: unitaire
+approaches: [ immersion ]
+categories: [ portraits-de-villes ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: hN3834mdFiw, durationSec: 3100 }
+    uploadedAt: 2025-11-16
+    views: 23708
+    likes: 218
+    status: disponible
+    checkedAt: 2026-12-08
