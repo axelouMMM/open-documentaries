@@ -780,6 +780,17 @@
               label: { fr: Abstention & comportement électoral }
         - slug: partis-politiques
           label: { fr: Partis politiques }
+          children:
+            - slug: rassemblement-national-fn
+              label: { fr: Rassemblement national (ex-FN) }
+            - slug: partis-de-gauche
+              label: { fr: "Partis de gauche : PS, PCF, LFI" }
+            - slug: partis-de-droite-et-du-centre
+              label: { fr: "Droite & centre : LR, Renaissance" }
+            - slug: vie-parlementaire-et-campagnes
+              label: { fr: Vie parlementaire & campagnes }
+            - slug: partis-a-l-etranger
+              label: { fr: Partis politiques à l'étranger }
         - slug: politique-locale
           label: { fr: Politique locale }
         - slug: emmanuel-macron
@@ -1443,6 +1454,15 @@
               label: { fr: "Le poisson dans l'assiette : qualité & fraudes" }
         - slug: vin-viticulture
           label: { fr: Vin et viticulture }
+          children:
+            - slug: vignobles-francais
+              label: { fr: Vignobles français }
+            - slug: routes-des-vins-du-monde
+              label: { fr: Routes des vins du monde }
+            - slug: vins-naturels-et-bio
+              label: { fr: Vins naturels & bio }
+            - slug: marche-du-vin-et-fraudes
+              label: { fr: "Marché du vin, crises & fraudes" }
         - slug: agriculture-biologique
           label: { fr: Agriculture biologique & agroécologie }
         - slug: elevage
@@ -1482,6 +1502,15 @@
           label: { fr: Histoire de l'agriculture }
     - slug: fiscalite
       label: { fr: Fiscalité & évasion fiscale }
+      children:
+        - slug: evasion-fiscale-et-paradis-fiscaux
+          label: { fr: Évasion fiscale & paradis fiscaux }
+        - slug: travail-au-noir-et-argent-liquide
+          label: { fr: Travail au noir & argent liquide }
+        - slug: impots-et-contribuables
+          label: { fr: Impôts & contribuables }
+        - slug: fraude-sociale
+          label: { fr: Fraude sociale }
     - slug: pensee-economique
       label: { fr: Pensée économique }
     - slug: marketing-publicite
@@ -1881,6 +1910,17 @@
           children:
             - slug: cotes-de-france
               label: { fr: Côtes de France }
+              children:
+                - slug: cotes-bretonnes-et-normandes
+                  label: { fr: Côtes bretonnes & normandes }
+                - slug: cote-atlantique
+                  label: { fr: "Côte atlantique : Vendée, Gironde, Pays basque" }
+                - slug: mediterranee-francaise
+                  label: { fr: Côte méditerranéenne }
+                - slug: cotes-du-nord-et-picardie
+                  label: { fr: Côtes du Nord & de Picardie }
+                - slug: littoral-menace
+                  label: { fr: "Littoral menacé : érosion & submersion" }
             - slug: iles-francaises-de-l-atlantique
               label: { fr: "Îles de l'Atlantique français (Ré, Oléron, Ouessant…)" }
             - slug: iles-de-mediterranee
@@ -1977,6 +2017,15 @@
       label: { fr: Greenwashing }
     - slug: eau
       label: { fr: Eau }
+      children:
+        - slug: secheresse-et-penuries-d-eau
+          label: { fr: Sécheresses & pénuries d'eau }
+        - slug: guerres-de-l-eau
+          label: { fr: Guerres de l'eau }
+        - slug: eau-du-robinet-et-qualite
+          label: { fr: "Eau du robinet & qualité : ce que l'on boit" }
+        - slug: business-de-l-eau
+          label: { fr: "Business de l'eau : bouteilles & multinationales" }
     - slug: catastrophes-naturelles
       label: { fr: Catastrophes naturelles }
       children:
@@ -2260,6 +2309,19 @@
       children:
         - slug: villes-paris
           label: { fr: Paris & Grand Paris }
+          children:
+            - slug: quartiers-de-paris
+              label: { fr: "Quartiers de Paris : Montmartre, Barbès, Marais…" }
+            - slug: la-defense
+              label: { fr: La Défense }
+            - slug: paris-insolite-et-souterrain
+              label: { fr: Paris insolite & souterrain }
+            - slug: paris-monuments-et-histoire
+              label: { fr: "Paris : monuments & histoire urbaine" }
+            - slug: paris-au-quotidien-et-securite
+              label: { fr: "Paris au quotidien : sécurité, circulation, été" }
+            - slug: espaces-verts-parisiens
+              label: { fr: Bois & jardins de Paris }
         - slug: villes-marseille
           label: { fr: Marseille }
         - slug: villes-de-france
