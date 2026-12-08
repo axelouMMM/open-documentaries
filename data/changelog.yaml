@@ -1,6 +1,6 @@
 - date: 2026-12-08
   type: scan
-  text: Ajout de 69 reportages société (Marqué) et documentaires d'histoire (Batailles de France, Military Machine)
+  text: "Ajout de 64 œuvres : reportages société (Marqué) et documentaires d'histoire (Batailles de France, Military Machine)"
   works:
     - azincourt-comment-la-defaite-a-prepare-la-victoire-2026
     - napoleon-bonaparte-la-campagne-de-france-1814-2021
@@ -30,16 +30,13 @@
     - cet-homme-a-ruine-1-500-epargnants-francais-2026
     - chiner-pour-economiser-c-est-leur-specialite-2025
     - comment-les-supermarches-discount-tiennent-leurs-prix-2025
-    - comment-un-simple-ticket-a-change-sa-vie-2026
     - shein-dans-les-coulisses-du-geant-chinois-du-pret-2026
-    - elle-pensait-parler-a-un-conseiller-bancaire-mais-c-2026
     - paris-sportifs-en-ligne-il-y-a-laisse-toutes-2025
     - foire-de-paris-astuces-pour-ne-pas-se-faire-2026
     - futuroscope-l-addition-peut-etre-tres-salee-2026
     - locataires-en-galere-abus-arnaques-et-pieges-a-eviter-2024
     - il-gagne-moins-mais-ne-regrette-rien-changement-de-2026
     - les-nettoyeurs-de-l-extreme-2025
-    - ils-n-arrivent-plus-a-payer-leurs-factures-2025
     - las-vegas-ils-ont-tout-plaque-pour-vivre-le-2026
     - ils-transforment-et-revendent-plus-cher-2025
     - inflation-les-francais-misent-tout-sur-la-braderie-de-2026
@@ -68,8 +65,6 @@
     - musee-grevin-combien-rapportent-les-statues-de-stars-2026
     - transformer-des-chomeurs-en-entrepreneurs-pari-ou-illusion-2026
     - antonino-mercuri-un-osteopathe-arnaque-et-ruine-ses-clients-2026
-    - vacances-le-prix-du-camping-s-envole-2026
-    - viager-l-immobilier-qui-choque-la-france-2025
     - vivre-de-sa-ferme-mission-impossible-2025
 - date: 2026-12-08
   type: scan
