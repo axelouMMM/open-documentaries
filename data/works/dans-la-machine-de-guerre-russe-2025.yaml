@@ -1,0 +1,19 @@
+title: Dans la machine de guerre russe
+description: "Le célèbre journaliste Paul Moreira enquête sur la manière dont la Russie manipule l'opinion publique, sape les gouvernements démocratiques et tente de modifier les événements mondiaux. Le visage public de la politique étrangère : les chaînes d’information publiques, Spoutnik et Russia Today."
+format: unitaire
+approaches: [ enquete ]
+categories: [ russie, desinformation ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: pHtvFUWjwaI, durationSec: 5858 }
+    uploadedAt: 2025-04-02
+    views: 21193
+    likes: 379
+    status: disponible
+    checkedAt: 2026-12-08

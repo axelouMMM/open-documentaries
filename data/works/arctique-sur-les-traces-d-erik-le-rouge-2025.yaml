@@ -1,0 +1,19 @@
+title: "Arctique : sur les traces d'Erik le Rouge"
+description: Les Vikings, qui ont atteint l'Amérique près de cinq siècles avant Christophe Colomb, n’ont pas survécu à leur rencontre avec les Inuits. Que s’est-il réellement passé ? Pour élucider ce mystère, l'équipe se lance sur les traces d’Erik le Rouge.
+format: unitaire
+approaches: [ enquete ]
+categories: [ vikings, regions-polaires ]
+tags: []
+countries: []
+zones: [ poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: N6NYI5arLqY, durationSec: 3166 }
+    uploadedAt: 2025-07-28
+    views: 24510
+    likes: 387
+    status: disponible
+    checkedAt: 2026-12-08

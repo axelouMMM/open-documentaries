@@ -1,0 +1,20 @@
+title: Hitler, l'itinéraire
+description: Un historien retrace le parcours d'Adolf Hitler, de ses débuts à Vienne en 1910 jusqu'à sa prise de pouvoir et à la dictature. Deux parties.
+format: serie
+approaches: [ archives ]
+categories: [ totalitarismes, seconde-guerre-mondiale ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 7DqCQ0tby6k, title: "Adolf Hitler, la naissance d'un bourreau", durationSec: 3117 }
+      - { id: 25tIjbb6wrs, title: "Adolf Hitler, le parcours d'un dictateur", durationSec: 3131 }
+    uploadedAt: 2024-05-23
+    views: 1712368
+    likes: 16882
+    status: disponible
+    checkedAt: 2026-12-08

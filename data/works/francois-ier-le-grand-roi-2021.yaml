@@ -1,0 +1,20 @@
+title: François Ier, le grand roi
+description: "Le règne de François Ier, roi de la Renaissance : son héritage, ses guerres d'Italie, sa défaite et sa captivité, puis son retour et l'éclat de sa cour. Deux épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ monarchie-francaise, renaissance ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 01hIxj_n9TY, title: "François 1er, le grand roi (épisode 1) : Le roi de la renaissance", durationSec: 3067 }
+      - { id: -hyJb_AizIY, title: "François 1er, le grand roi (épisode 2)", durationSec: 2928 }
+    uploadedAt: 2021-04-27
+    views: 593755
+    likes: 4846
+    status: disponible
+    checkedAt: 2026-12-08

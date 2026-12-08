@@ -1,0 +1,19 @@
+title: "Chine : le plus grand studio de cinéma au monde"
+description: Un documentaire sur les coulisses des studios chinois. Hengdian World Studios, les plus imposants studios de cinéma du monde (plus grands que ceux de Universal et de Paramount combinés), regroupent douze plateaux de tournage reconstituant différentes périodes de l'histoire de Chine.
+format: unitaire
+approaches: [ immersion ]
+categories: [ cinema ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: q04GQYKihiw, durationSec: 3135 }
+    uploadedAt: 2025-01-13
+    views: 3272
+    likes: 58
+    status: disponible
+    checkedAt: 2026-12-08

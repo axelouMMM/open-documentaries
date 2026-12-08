@@ -1,0 +1,19 @@
+title: France, un voyage dans le monde sauvage
+description: Aux côtés de Frédéric Fougea, nous traversons les régions sauvages de France à la rencontre des ours, des loups et d’autres espèces étonnantes qui peuplent discrètement notre territoire. Un documentaire immersif qui révèle la beauté brute, les trésors naturels et les paysages grandioses de l’Hexagone.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ animaux, biodiversite ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: XBA3euHRvgw, durationSec: 17038 }
+    uploadedAt: 2025-12-09
+    views: 8855
+    likes: 211
+    status: disponible
+    checkedAt: 2026-12-08

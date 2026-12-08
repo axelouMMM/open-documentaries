@@ -1,0 +1,19 @@
+title: Napoléon Ier, empereur des Français
+description: Il est désormais connu sous le nom de Napoléon 1er.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ empire-napoleonien ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: UZLksxIJHhw, durationSec: 3015 }
+    uploadedAt: 2021-05-16
+    views: 1036842
+    likes: 9393
+    status: disponible
+    checkedAt: 2026-12-08

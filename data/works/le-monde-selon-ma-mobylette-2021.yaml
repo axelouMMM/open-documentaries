@@ -1,0 +1,24 @@
+title: Le monde selon ma mobylette
+description: François Skyvington parcourt un pays à mobylette ou à scooter, sur les routes de Pologne, du Mexique, d'Australie, du Vietnam, du Burkina Faso et de Madagascar, à la rencontre des habitants.
+format: serie
+approaches: [ immersion ]
+categories: [ voyages ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: ogkpYOT49Go, title: Un Road Trip en Pologne, durationSec: 3125 }
+      - { id: vk9tskluFeo, title: Un Road Trip au Mexique, durationSec: 3103 }
+      - { id: Ks2UnvG1d44, title: Un Road Trip en Australie, durationSec: 3049 }
+      - { id: xATQP2busQc, title: Un Road Trip au Vietnam, durationSec: 3110 }
+      - { id: 54onrcCznTI, title: Un Road Trip au Burkina Faso, durationSec: 3066 }
+      - { id: JK-hON6yB5I, title: Un Road Trip à Madagascar, durationSec: 2490 }
+    uploadedAt: 2021-10-11
+    views: 132304
+    likes: 1971
+    status: disponible
+    checkedAt: 2026-12-08

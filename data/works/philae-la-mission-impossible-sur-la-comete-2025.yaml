@@ -1,0 +1,19 @@
+title: "Philae : la mission impossible sur la comète"
+description: "Après le succès de « Mission Rosetta », ce nouveau film raconte toute l’odyssée: l’atterrissage de Philae en Octobre 2015 et son ultime mission en Septembre 2016. De l’eau trouvée sur la comète aux molécules organiques détectées dans la poussière de comète, ce film révèle les dernières découvertes sur le sujet."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale, systeme-solaire ]
+tags: []
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: JpRwcuUkRGQ, durationSec: 5536 }
+    uploadedAt: 2025-12-18
+    views: 8888
+    likes: 123
+    status: disponible
+    checkedAt: 2026-12-08

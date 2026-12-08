@@ -1,0 +1,19 @@
+title: "Mars : sommes-nous prêts à y vivre ?"
+description: "Également disponible en version originale Anglaise. Plonger dans le quotidien des astronautes : du frisson du décollage (Mach 2… Mach 20) aux nausées spatiales, vertiges et désorientation des premiers jours en apesanteur."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale, systeme-solaire ]
+tags: []
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: x4k3rbcT-CI, durationSec: 3219 }
+    uploadedAt: 2025-10-19
+    views: 17804
+    likes: 293
+    status: disponible
+    checkedAt: 2026-12-08

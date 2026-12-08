@@ -1,0 +1,24 @@
+title: Par avion
+description: Un reporter pilote survole l'Europe et l'Afrique du Nord à bord de petits avions, sur les traces des pionniers de l'Aéropostale et au-dessus des paysages d'Italie, de Suisse, d'Islande, d'Allemagne ou d'Angleterre.
+format: serie
+approaches: [ immersion ]
+categories: [ aviation, voyages ]
+tags: []
+countries: []
+zones: [ europe, afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: aihg8EvPHT4, title: Par Avion, durationSec: 6266 }
+      - { id: _lzp9NK6xGU, title: Par Avion, durationSec: 6272 }
+      - { id: viNf6i97MxU, title: Par Avion, durationSec: 6280 }
+      - { id: ZpuMIm_daQY, title: Par Avion, durationSec: 6281 }
+      - { id: CJKhHcaHmcs, title: Par Avion, durationSec: 6270 }
+      - { id: fujxKvzCORY, title: Par Avion, durationSec: 7820 }
+    uploadedAt: 2026-01-03
+    views: 42520
+    likes: 673
+    status: disponible
+    checkedAt: 2026-12-08

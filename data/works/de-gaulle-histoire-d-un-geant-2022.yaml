@@ -1,0 +1,19 @@
+title: "De Gaulle : histoire d'un géant"
+description: Ce film retrace son parcours, de sa naissance en 1890 à son enterrement à Colombey-les-Deux-Églises en 1970. Cette épopée raconte la force visionnaire et le destin rectiligne de cet homme qui a changé le cours de l’Histoire et qui influence encore la vie des Français.
+format: unitaire
+approaches: [ portrait ]
+categories: [ ve-republique, seconde-guerre-mondiale ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: SFxtJNIm08g, durationSec: 6734 }
+    uploadedAt: 2022-07-15
+    views: 4166288
+    likes: 25814
+    status: disponible
+    checkedAt: 2026-12-08

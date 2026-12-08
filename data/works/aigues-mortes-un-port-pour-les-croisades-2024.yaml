@@ -1,0 +1,19 @@
+title: Aigues-Mortes, un port pour les croisades
+description: Premier port du royaume de France, la ville fortifiée d'Aigues-Mortes a une histoire incroyablement riche et est particulièrement bien préservée.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ croisades, histoire-regionale ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 4IxceoWJ0NU, durationSec: 2884 }
+    uploadedAt: 2024-12-15
+    views: 148674
+    likes: 1620
+    status: disponible
+    checkedAt: 2026-12-08

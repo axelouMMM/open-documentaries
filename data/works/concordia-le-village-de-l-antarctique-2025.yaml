@@ -1,0 +1,19 @@
+title: Concordia, le village de l'Antarctique
+description: La station scientifique de Dôme C se cache au cœur du plus grand désert glacé de la planète. Pour y accéder, il faut d'abord franchir la banquise à bord de l'Astrobale, puis parcourir 1200 km sur le continent à bord de puissants tracteurs polaires.
+format: unitaire
+approaches: [ immersion ]
+categories: [ regions-polaires ]
+tags: []
+countries: []
+zones: [ poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: OLMNLJDkI9Y, durationSec: 3083 }
+    uploadedAt: 2025-07-15
+    views: 53167
+    likes: 468
+    status: disponible
+    checkedAt: 2026-12-08

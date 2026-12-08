@@ -1,0 +1,20 @@
+title: Henri IV, le bon roi
+description: Le parcours d'Henri IV, du royaume de Navarre et des guerres de Religion jusqu'au trône de France. Deux épisodes.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ monarchie-francaise, guerres-de-religion ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 0zR0Kw0otMg, title: "Henri IV, le bon roi : Roi de Navarre (épisode 1)", durationSec: 2993 }
+      - { id: VQhGzCxbb6M, title: "Henri IV, le bon roi : Roi de France et de Navarre (épisode 2)", durationSec: 2833 }
+    uploadedAt: 2021-05-04
+    views: 703785
+    likes: 5889
+    status: disponible
+    checkedAt: 2026-12-08

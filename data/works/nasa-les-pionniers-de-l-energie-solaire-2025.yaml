@@ -1,0 +1,19 @@
+title: "NASA : les pionniers de l'énergie solaire"
+description: Développée dans les années 50 par la NASA dans le cadre de ses recherches spatiales, l’énergie solaire n’était pas initialement considérée comme une source d’énergie dominante, en raison de son coût élevé et de son faible rendement.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ energie, conquete-spatiale, inventions ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: HwpmIcaUn14, durationSec: 6051 }
+    uploadedAt: 2025-01-23
+    views: 8702
+    likes: 158
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Au cœur de la Légion étrangère
+description: Une immersion au sein de la Légion étrangère, auprès des légionnaires et de leur formation.
+format: unitaire
+approaches: [ immersion ]
+categories: [ legion-etrangere ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 3FaIItBh45w, durationSec: 6083 }
+    uploadedAt: 2019-08-09
+    views: 5253141
+    likes: 30954
+    status: disponible
+    checkedAt: 2026-12-08
