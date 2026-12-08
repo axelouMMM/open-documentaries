@@ -1,0 +1,22 @@
+title: Les îles de la Méditerranée
+description: Série en quatre épisodes sur les îles de la Méditerranée, des Baléares aux Cyclades en passant par les îles françaises, italiennes et croates.
+format: serie
+approaches: [ immersion ]
+categories: [ voyages, littoraux-iles ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: c2bA6oM84Nc, title: La Méditerranée comme vous ne l'avez jamais vue ! - Épisode 1, durationSec: 3358 }
+      - { id: rmMTMe38B7E, title: Plongez dans les trésors de la Méditerranée ! Épisode 2, durationSec: 3249 }
+      - { id: VevTjuRynjU, title: Dans les merveilles de la Méditerranée - Épisode 3, durationSec: 3149 }
+      - { id: UCJPBLZ6Y0o, title: "Méditerranée : ce qu'elle vous réserve de plus beau ! Épisode 4", durationSec: 3188 }
+    uploadedAt: 2026-07-13
+    views: 52273
+    likes: 284
+    status: disponible
+    checkedAt: 2026-12-08

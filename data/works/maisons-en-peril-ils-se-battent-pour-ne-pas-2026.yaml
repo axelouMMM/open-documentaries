@@ -1,0 +1,20 @@
+title: "Maisons en péril : ils se battent pour ne pas tout perdre"
+description: Deux épisodes sur des propriétaires dont la maison menace de s'effondrer (fissures, malfaçons, sols instables) et qui se battent pour la sauver.
+format: serie
+approaches: [ enquete ]
+categories: [ logement ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: ECBGGBAMqFo, title: "Maisons en péril : ils se battent pour ne pas tout perdre - Partie 1", durationSec: 3328 }
+      - { id: WN1wgFsrw5s, title: Ils pensaient leur maison solide… jusqu’au jour où tout a basculé - Partie 2, durationSec: 3232 }
+    uploadedAt: 2026-10-21
+    views: 120003
+    likes: 408
+    status: disponible
+    checkedAt: 2026-12-08

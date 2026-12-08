@@ -1,0 +1,20 @@
+title: La révolte des citoyens
+description: Deux épisodes sur des citoyens qui se mobilisent contre la fermeture d'un bureau de poste, d'une station de ski, d'un cinéma ou la destruction de cabanes flottantes.
+format: serie
+approaches: [ immersion ]
+categories: [ militantisme-activisme, services-publics ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: WsboCE-Tm-4, title: "Face aux décisions qui bouleversent leur vie, ils se révoltent !", durationSec: 3179 }
+      - { id: E3AgOcmE_H4, title: "Ils se battent pour tout sauver : la révolte des citoyens - Partie 2", durationSec: 3181 }
+    uploadedAt: 2026-10-19
+    views: 14002
+    likes: 51
+    status: disponible
+    checkedAt: 2026-12-08

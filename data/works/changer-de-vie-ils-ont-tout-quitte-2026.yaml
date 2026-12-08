@@ -1,0 +1,21 @@
+title: "Changer de vie : ils ont tout quitté"
+description: Série en trois parties sur des Français qui ont tout plaqué pour une nouvelle vie, souvent à l'autre bout du monde.
+format: serie
+approaches: [ portrait ]
+categories: [ expatriation, travail ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: U60OI6E_K5c, title: "Changer de vie : ils ont osé tout recommencer - Partie 1", durationSec: 3139 }
+      - { id: nvr1ZEB8nR4, title: "Du jour au lendemain, ils ont tout quitté - Partie 2", durationSec: 3349 }
+      - { id: -1A-tvB_bdo, title: Tout quitter pour vivre enfin son rêve - Partie 3, durationSec: 3172 }
+    uploadedAt: 2026-08-24
+    views: 104024
+    likes: 535
+    status: disponible
+    checkedAt: 2026-12-08

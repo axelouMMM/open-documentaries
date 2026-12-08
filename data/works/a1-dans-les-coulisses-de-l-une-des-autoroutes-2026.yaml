@@ -1,0 +1,19 @@
+title: "A1 : Dans les coulisses de l’une des autoroutes les plus fréquentées de France !"
+description: Première autoroute construite en France, l'autoroute A1, surnommée l’Autoroute du Nord, relie, depuis 1967, Paris et Lille. Porte d’entrée sur le Nord de l’Europe, près de 36 millions de véhicules empruntent chaque année ces 211 kilomètres de bitume.
+format: unitaire
+approaches: [ immersion ]
+categories: [ routes-autoroutes ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: 4YKH1P7VN3A, durationSec: 3171 }
+    uploadedAt: 2026-08-09
+    views: 180551
+    likes: 1384
+    status: disponible
+    checkedAt: 2026-12-08

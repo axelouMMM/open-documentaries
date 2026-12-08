@@ -1,0 +1,21 @@
+title: "Parcs d'attractions : toujours plus grands, toujours plus fous"
+description: Série en trois épisodes sur les parcs d'attractions et de loisirs français, des montagnes russes aux spectacles historiques.
+format: serie
+approaches: [ immersion ]
+categories: [ loisirs-tourisme, entreprises ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: C0_EbbYKdlA, title: "Parcs d’attractions : toujours plus grands, toujours plus fous ! - Épisode 1", durationSec: 3340 }
+      - { id: 03raVQLNHS0, title: "Parcs d’attractions : les secrets d’un succès qui ne s’arrête plus - Épisode 2", durationSec: 3241 }
+      - { id: Zr_9bb3jyjg, title: "Montagnes russes, spectacles XXL : jusqu’où iront les parcs d’attractions ? - Épisode 3", durationSec: 3247 }
+    uploadedAt: 2026-10-16
+    views: 101366
+    likes: 416
+    status: disponible
+    checkedAt: 2026-12-08

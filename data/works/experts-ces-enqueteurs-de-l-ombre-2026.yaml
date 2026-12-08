@@ -1,0 +1,21 @@
+title: "Experts : ces enquêteurs de l'ombre"
+description: Série en trois parties sur les experts (art, accidents, assurances) dont les avis tranchent des litiges qui valent parfois des millions.
+format: serie
+approaches: [ immersion ]
+categories: [ travail, justice-tribunaux ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: m67QXX1Zuu8, title: "Experts : ces enquêteurs de l'ombre qui peuvent tout faire basculer - Partie 1", durationSec: 3279 }
+      - { id: wPJK-cpHA20, title: "Art, accidents, assurances : les secrets de ceux qui tranchent - Partie 2", durationSec: 3342 }
+      - { id: rZmibGKK6SI, title: Ces experts dont les décisions valent parfois des millions - Partie 3, durationSec: 3394 }
+    uploadedAt: 2026-11-29
+    views: 36468
+    likes: 180
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,20 @@
+title: En famille, ils ont décidé de faire le tour du monde
+description: Deux épisodes qui suivent Frédéric, Linda et leurs enfants pendant leur tour du monde en famille.
+format: serie
+approaches: [ immersion ]
+categories: [ voyages, famille ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: zRFKiwEr6ao, title: "En famille, ils ont décidé de faire le tour du monde ! Partie 1", durationSec: 3265 }
+      - { id: UpTvs6MBwrk, title: "En famille, ils ont décidé de faire le tour du monde ! Partie 2", durationSec: 3400 }
+    uploadedAt: 2026-08-03
+    views: 96581
+    likes: 907
+    status: disponible
+    checkedAt: 2026-12-08

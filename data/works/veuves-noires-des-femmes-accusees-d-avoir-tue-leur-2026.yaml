@@ -1,0 +1,21 @@
+title: "Veuves noires : des femmes accusées d'avoir tué leur compagnon"
+description: Série en trois parties sur des femmes soupçonnées ou condamnées pour avoir tué leur conjoint, souvent pour hériter.
+format: serie
+approaches: [ enquete ]
+categories: [ affaires-criminelles, femmes ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: eL1FTEL1rdY, title: "Accusées d'avoir tué leurs compagnons : l’histoire des veuves noires - Partie 1", durationSec: 2889 }
+      - { id: I4sxf6orykw, title: "Veuves noires : les confessions de femmes accusées de meurtre - Partie 2", durationSec: 3161 }
+      - { id: RU3wa30klDg, title: Elles auraient tué pour hériter... le mystère des veuves noires - Partie 3, durationSec: 3092 }
+    uploadedAt: 2026-09-25
+    views: 156698
+    likes: 685
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: Héritiers inconnus (saison 5)
+description: Série en quatre parties qui suit des généalogistes successoraux à la recherche d'héritiers qui ignorent tout de leur héritage.
+format: serie
+approaches: [ immersion ]
+categories: [ famille ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: EyfmkldmFvE, title: "Héritiers inconnus : ces fortunes qui cherchent leurs héritiers - Partie 1", durationSec: 3211 }
+      - { id: cgordmzjG_8, title: "Héritiers inconnus : des millions et des secrets de famille - Partie 2", durationSec: 3254 }
+      - { id: UPDSK-ygyLA, title: "Héritiers inconnus : ces enquêtes qui bouleversent des destins - Partie 3", durationSec: 3145 }
+      - { id: _vW4AJGLrKc, title: "Héritiers inconnus : sur les traces d'un héritage insoupçonné - Partie 4", durationSec: 3166 }
+    uploadedAt: 2026-11-15
+    views: 222112
+    likes: 1700
+    status: disponible
+    checkedAt: 2026-12-08

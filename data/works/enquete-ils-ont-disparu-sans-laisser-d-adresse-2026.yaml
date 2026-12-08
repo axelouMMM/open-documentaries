@@ -1,0 +1,19 @@
+title: "Enquête : ils ont disparu sans laisser d'adresse !"
+description: Chaque jour France, 200 personnes disparaissent sans laisser d'adresse. Pour leurs proches, c'est le début d’un cauchemar. Bien souvent, ils doivent enquêter seuls pour comprendre pourquoi leur être cher s'est volatilisé.
+format: unitaire
+approaches: [ enquete ]
+categories: [ affaires-criminelles, famille ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCn0xKtOEsQbFVJW1_A_MBHg
+    language: VF
+    videos:
+      - { id: 6NvSdejbbZg, durationSec: 3410 }
+    uploadedAt: 2026-06-12
+    views: 617035
+    likes: 3938
+    status: disponible
+    checkedAt: 2026-12-08
