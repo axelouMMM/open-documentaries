@@ -1,0 +1,19 @@
+title: Affaire Jonathan Vantillard
+description: Jonathan Vantillard, 18 ans, jeune homme handicapé né sans oreilles et atteint d'une maladie orpheline, est torturé à mort sans raison apparente. Enquête criminelle.
+format: unitaire
+approaches: [ enquete ]
+categories: [ affaires-criminelles ]
+tags: [ jonathan vantillard, handicap, meurtre ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: VCGzr0XaE50, durationSec: 3278 }
+    uploadedAt: 2025-08-03
+    views: 88153
+    likes: 1428
+    status: disponible
+    checkedAt: 2026-12-08

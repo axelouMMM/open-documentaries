@@ -1,0 +1,19 @@
+title: Le plus grand restaurant routier de France
+description: "Près de Châteauroux, sur l'A20, L'Escale est ouvert 24 heures sur 24 et sert jusqu'à 750 repas par jour : coulisses d'un géant de la restauration routière."
+format: unitaire
+approaches: [ immersion ]
+categories: [ gastronomie, travail ]
+tags: [ routiers, restaurant, a20, chateauroux ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: L9q5gElrU4Y, durationSec: 2467 }
+    uploadedAt: 2025-11-02
+    views: 340319
+    likes: 2036
+    status: disponible
+    checkedAt: 2026-12-08

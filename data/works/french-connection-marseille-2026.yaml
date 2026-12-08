@@ -1,0 +1,22 @@
+title: "French Connection : Marseille au cœur du trafic d'héroïne"
+description: "Dans les années 1960, 80 % de l'héroïne consommée aux États-Unis vient de France. Pure à 98 %, l'héroïne marseillaise est la meilleure du monde : histoire de la French Connection."
+format: unitaire
+approaches: [ archives, enquete ]
+categories: [ crime-organise, drogues-addictions ]
+tags: [ french connection, heroine, marseille ]
+countries: []
+period:
+  start: 1960
+  end: 1975
+zones: [ europe, amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: KulwLdW7Hwo, durationSec: 3162 }
+    uploadedAt: 2026-03-04
+    views: 76409
+    likes: 374
+    status: disponible
+    checkedAt: 2026-12-08

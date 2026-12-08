@@ -1,0 +1,22 @@
+title: "Bernard Tapie : Marseille 1995"
+description: "Municipales de 1995 à Marseille : dans les quartiers Nord, l'association Nord Ambition soutient Bernard Tapie en espérant obtenir un pouvoir local, avant que les alliances ne se retournent et que les trahisons se multiplient."
+format: unitaire
+approaches: [ enquete, archives ]
+categories: [ politique ]
+tags: [ bernard tapie, marseille, municipales 1995, quartiers nord ]
+countries: []
+period:
+  start: 1995
+  end: 1995
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: TDlxGmI8xjM, durationSec: 5277 }
+    uploadedAt: 2025-11-12
+    views: 1887
+    likes: 21
+    status: disponible
+    checkedAt: 2026-12-08

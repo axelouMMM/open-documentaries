@@ -1,0 +1,19 @@
+title: Les gendarmes de l'autoroute A2
+description: "Excès de vitesse, accidents, interventions : le quotidien des gendarmes de l'autoroute A2, qui relie l'A1 à l'autoroute belge dans le nord de la France."
+format: unitaire
+approaches: [ immersion ]
+categories: [ police-maintien-de-l-ordre, automobile ]
+tags: [ gendarmerie, autoroute a2, securite routiere, nord ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: uqXbrP-TT5A, durationSec: 3050 }
+    uploadedAt: 2025-10-19
+    views: 113397
+    likes: 870
+    status: disponible
+    checkedAt: 2026-12-08

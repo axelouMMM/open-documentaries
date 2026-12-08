@@ -1,0 +1,22 @@
+title: 1968, la grève du siècle en direct
+description: "Le 10 juin 1968 raconté comme en direct : une édition spéciale fictive présentée par Émilie Tran Nguyen et Djamel Mazi, avec des envoyés spéciaux à Nantes, Strasbourg, Sochaux et Flins et des éditorialistes qui analysent la situation."
+format: unitaire
+approaches: [ docu-fiction, archives ]
+categories: [ ve-republique, travail ]
+tags: [ mai 68, greve generale, flins, sochaux ]
+countries: []
+period:
+  start: 1968
+  end: 1968
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: H9MOmafe1UE, durationSec: 3075 }
+    uploadedAt: 2026-11-26
+    views: 1101
+    likes: 7
+    status: disponible
+    checkedAt: 2026-12-08

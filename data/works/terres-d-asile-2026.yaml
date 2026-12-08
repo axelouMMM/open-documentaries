@@ -1,0 +1,22 @@
+title: Terres d'asile
+description: "L'histoire du droit d'asile en Europe aux XIXe et XXe siècles. Longtemps lié au bon vouloir des princes, l'asile devient au XIXe siècle une affaire de règles et de droit : qui décide du destin des réfugiés ?"
+format: unitaire
+approaches: [ archives ]
+categories: [ migrations, droits-humains, xixe-siecle ]
+tags: [ droit d'asile, refugies, exil ]
+countries: []
+period:
+  start: 1800
+  end: 2000
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: o0YH6obH8dc, durationSec: 3097 }
+    uploadedAt: 2026-11-29
+    views: 684
+    likes: 1
+    status: disponible
+    checkedAt: 2026-12-08

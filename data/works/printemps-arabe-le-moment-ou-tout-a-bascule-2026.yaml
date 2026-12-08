@@ -1,0 +1,22 @@
+title: "Printemps arabe : le moment où tout a basculé"
+description: Depuis la chute de Ben Ali en janvier 2011, le monde arabe est secoué par une fronde sans précédent. Le film raconte la révolution égyptienne et ses répercussions en Algérie, au Yémen et en Syrie.
+format: unitaire
+approaches: [ enquete, archives ]
+categories: [ printemps-arabes ]
+tags: [ printemps arabe, egypte, revolution, 2011 ]
+countries: []
+period:
+  start: 2011
+  end: 2011
+zones: [ moyen-orient, afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: wXRCYNjxM0M, durationSec: 3141 }
+    uploadedAt: 2026-04-05
+    views: 15329
+    likes: 114
+    status: disponible
+    checkedAt: 2026-12-08

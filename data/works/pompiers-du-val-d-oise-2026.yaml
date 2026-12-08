@@ -1,0 +1,19 @@
+title: Pompiers du Val-d'Oise
+description: "Accidents de la route, incendies, urgences médicales, crises psychiatriques et naissances imprévues : le quotidien des équipes de Cormeilles et d'Ermont, mobilisées 24 heures sur 24."
+format: unitaire
+approaches: [ immersion ]
+categories: [ services-publics ]
+tags: [ pompiers, val-d'oise, secours ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: 11Ye4r02uHo, durationSec: 3219 }
+    uploadedAt: 2025-11-27
+    views: 23154
+    likes: 305
+    status: disponible
+    checkedAt: 2026-12-08

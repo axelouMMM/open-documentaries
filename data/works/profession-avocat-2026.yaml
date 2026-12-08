@@ -1,0 +1,21 @@
+title: Profession avocat
+description: "Trilogie documentaire : Maître Yves Sauvayre ouvre les portes de son cabinet. Divorces conflictuels, procès pénaux, litiges de voisinage, justice des mineurs, garde à vue et défense devant les juges et les procureurs."
+format: serie
+approaches: [ immersion ]
+categories: [ justice-tribunaux ]
+tags: [ avocat, yves sauvayre, barreau, defense penale ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: -Bb4CO5hCsU, title: Épisode 1, durationSec: 3073 }
+      - { id: rMbP3dHOBM0, title: Épisode 2, durationSec: 3153 }
+      - { id: SnAFvQtW_RM, title: Épisode 3, durationSec: 3267 }
+    uploadedAt: 2026-11-04
+    views: 40698
+    likes: 171
+    status: disponible
+    checkedAt: 2026-12-08

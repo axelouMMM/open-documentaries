@@ -1,0 +1,22 @@
+title: "Syrie 2011 : dans l'enfer de la répression"
+description: "En août 2011, alors que la Syrie est fermée aux médias étrangers, une journaliste indépendante filme la révolte de l'intérieur : comités de coordination à Damas, Rastane, Homs et Hama, manifestations et familles endeuillées."
+format: unitaire
+approaches: [ immersion ]
+categories: [ guerre-en-syrie, printemps-arabes ]
+tags: [ syrie, bachar al-assad, revolution, homs ]
+countries: []
+period:
+  start: 2011
+  end: 2011
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: zJbcWDUbTHk, durationSec: 3120 }
+    uploadedAt: 2026-05-27
+    views: 10701
+    likes: 91
+    status: disponible
+    checkedAt: 2026-12-08

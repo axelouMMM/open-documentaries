@@ -1,0 +1,19 @@
+title: La leçon de karaté
+description: "Au cœur d'un dojo d'un quartier populaire de Paris, Jean-Pierre Vignaud fait du karaté bien plus qu'un sport : une école de vie."
+format: unitaire
+approaches: [ immersion, portrait ]
+categories: [ sports-de-combat ]
+tags: [ karate, dojo, jean-pierre vignaud, paris ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: IjLT3Xw3Yls, durationSec: 3115 }
+    uploadedAt: 2025-08-17
+    views: 46763
+    likes: 883
+    status: disponible
+    checkedAt: 2026-12-08

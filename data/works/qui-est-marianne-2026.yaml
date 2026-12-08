@@ -1,0 +1,19 @@
+title: Qui est Marianne ?
+description: Depuis plus de 200 ans, Marianne incarne les valeurs de la République. Son origine et ses métamorphoses, de la Révolution française aux débats contemporains.
+format: unitaire
+approaches: [ archives ]
+categories: [ revolution-francaise, politique ]
+tags: [ marianne, republique, symboles ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: W_a03bWUn4w, durationSec: 3111 }
+    uploadedAt: 2025-03-08
+    views: 4631
+    likes: 78
+    status: disponible
+    checkedAt: 2026-12-08

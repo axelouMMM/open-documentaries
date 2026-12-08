@@ -237,6 +237,8 @@
       label: { fr: Amérique latine }
     - slug: armes-nucleaires
       label: { fr: Armes nucléaires }
+    - slug: printemps-arabes
+      label: { fr: Printemps arabes }
 
 - slug: societe
   label: { fr: Société }
@@ -269,6 +271,8 @@
           label: { fr: Lobbying & conflits d'intérêts }
         - slug: corruption
           label: { fr: Corruption & affaires }
+        - slug: laicite
+          label: { fr: Laïcité }
     - slug: medias-information
       label: { fr: Médias & information }
       children:
@@ -323,6 +327,8 @@
           label: { fr: Course à pied et trail }
         - slug: sport-automobile
           label: { fr: Sport automobile }
+        - slug: rugby
+          label: { fr: Rugby }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
     - slug: femmes
@@ -587,6 +593,8 @@
       label: { fr: Histoire de la médecine }
     - slug: sommeil
       label: { fr: Sommeil }
+    - slug: medecines-alternatives
+      label: { fr: Médecines alternatives }
 
 - slug: religions-croyances
   label: { fr: Religions & croyances }
