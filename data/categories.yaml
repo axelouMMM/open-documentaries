@@ -427,6 +427,43 @@
           label: { fr: Audiovisuel public }
     - slug: travail
       label: { fr: Travail }
+      children:
+        - slug: souffrance-au-travail
+          label: { fr: "Burn-out, harcèlement & souffrance au travail" }
+        - slug: chomage-recherche-d-emploi
+          label: { fr: Chômage & recherche d'emploi }
+        - slug: travailleurs-pauvres-precarite
+          label: { fr: Travailleurs pauvres & précarité }
+        - slug: fermetures-d-usines-luttes-ouvrieres
+          label: { fr: Fermetures d'usines & luttes ouvrières }
+        - slug: travail-a-l-usine
+          label: { fr: Travail à l'usine }
+        - slug: mineurs-et-mines
+          label: { fr: Mineurs & travail dans les mines }
+        - slug: travail-des-enfants
+          label: { fr: Travail des enfants }
+        - slug: exploitation-esclavage-moderne
+          label: { fr: Exploitation & esclavage moderne }
+        - slug: routiers-convois
+          label: { fr: "Routiers, chauffeurs & convois exceptionnels" }
+        - slug: livreurs-plateformes
+          label: { fr: "Livreurs, Amazon & ubérisation" }
+        - slug: metiers-dangereux
+          label: { fr: Métiers dangereux & de l'extrême }
+        - slug: reconversion-changer-de-vie
+          label: { fr: Reconversion & changer de vie }
+        - slug: domestiques-gens-de-maison
+          label: { fr: "Domestiques, majordomes & concierges" }
+        - slug: vendeurs-camelots
+          label: { fr: "Vendeurs, camelots & vente à domicile" }
+        - slug: soignants
+          label: { fr: "Infirmières, médecins & soignants" }
+        - slug: metiers-insolites-coulisses
+          label: { fr: Métiers insolites & coulisses }
+        - slug: histoire-du-travail
+          label: { fr: Histoire du travail & du monde ouvrier }
+        - slug: retraite
+          label: { fr: Retraite }
     - slug: education
       label: { fr: Éducation }
     - slug: migrations
