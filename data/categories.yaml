@@ -260,18 +260,44 @@
       children:
         - slug: affaires-criminelles
           label: { fr: Affaires criminelles }
+          children:
+            - slug: affaires-criminelles-france
+              label: { fr: Affaires françaises }
+            - slug: affaires-criminelles-etats-unis
+              label: { fr: Affaires américaines }
+            - slug: affaires-criminelles-belgique
+              label: { fr: Affaires belges }
+            - slug: affaires-criminelles-suisse
+              label: { fr: Affaires suisses }
+            - slug: affaires-criminelles-canada
+              label: { fr: Affaires canadiennes }
+            - slug: tueurs-en-serie
+              label: { fr: Tueurs en série }
+            - slug: disparitions-criminelles
+              label: { fr: Disparitions }
+            - slug: enlevements-prises-d-otages
+              label: { fr: Enlèvements & prises d'otages }
+            - slug: affaires-non-elucidees
+              label: { fr: Affaires non élucidées & cold cases }
+            - slug: braquages-evasions
+              label: { fr: Braquages, cambriolages & évasions }
+            - slug: crimes-familiaux
+              label: { fr: "Crimes familiaux (parricides, infanticides…)" }
+            - slug: empoisonnements
+              label: { fr: Empoisonnements }
         - slug: prisons
           label: { fr: Prisons }
         - slug: crime-organise
           label: { fr: Crime organisé & trafics }
         - slug: justice-tribunaux
           label: { fr: Justice & tribunaux }
+          children:
+            - slug: erreurs-judiciaires
+              label: { fr: Erreurs judiciaires & condamnations contestées }
         - slug: police-maintien-de-l-ordre
           label: { fr: Police & maintien de l'ordre }
         - slug: violences-faites-aux-enfants
           label: { fr: Violences faites aux enfants }
-        - slug: tueurs-en-serie
-          label: { fr: Tueurs en série }
         - slug: escroqueries
           label: { fr: Escroqueries et fraudes }
     - slug: politique

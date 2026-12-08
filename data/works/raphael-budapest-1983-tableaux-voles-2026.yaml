@@ -4,7 +4,7 @@ format: unitaire
 approaches: [ enquete, archives ]
 categories: [ patrimoine-musees, affaires-criminelles ]
 tags: [ raphael, budapest, vol d'oeuvres d'art ]
-countries: []
+countries: [ HU ]
 period:
   start: 1983
   end: 1983

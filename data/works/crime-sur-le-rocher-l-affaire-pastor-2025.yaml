@@ -4,7 +4,7 @@ format: unitaire
 approaches: [ enquete ]
 categories: [ affaires-criminelles, justice-tribunaux ]
 tags: []
-countries: []
+countries: [ MC ]
 zones: [ europe ]
 addedAt: 2026-12-08
 versions:
