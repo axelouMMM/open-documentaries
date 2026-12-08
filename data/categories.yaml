@@ -1220,6 +1220,14 @@
           label: { fr: Tourisme solidaire & alternatif }
         - slug: saisonniers-metiers-du-tourisme
           label: { fr: Saisonniers & métiers du tourisme }
+        - slug: vacances-des-francais-en-france
+          label: { fr: Les vacances des Français en France }
+        - slug: destinations-etrangeres-envers-du-decor
+          label: { fr: "Destinations à l'étranger : l'envers du décor" }
+        - slug: bien-etre-spa-thalasso
+          label: { fr: "Bien-être, spa & thalasso" }
+        - slug: loisirs-et-passions-des-francais
+          label: { fr: Loisirs & passions des Français }
     - slug: droits-humains
       label: { fr: Droits humains & dissidence }
       children:
@@ -1335,6 +1343,18 @@
           label: { fr: Entrepreneurs & création d'entreprise }
         - slug: business-de-la-mort-et-de-la-dependance
           label: { fr: "Pompes funèbres, Ehpad & business de la dépendance" }
+        - slug: business-de-la-restauration
+          label: { fr: "Business de la restauration : restos, bistrots, boulangeries" }
+        - slug: industrie-agroalimentaire
+          label: { fr: "Industrie agroalimentaire : coulisses" }
+        - slug: business-du-tourisme-et-des-loisirs
+          label: { fr: Business du tourisme & des loisirs }
+        - slug: industrie-et-usines
+          label: { fr: "Industrie, usines & salariés repreneurs" }
+        - slug: commerce-et-logistique
+          label: { fr: "Commerce & logistique : Amazon, Rungis…" }
+        - slug: business-insolites
+          label: { fr: Business insolites & coulisses de l'argent }
     - slug: mondialisation
       label: { fr: Mondialisation }
       children:
@@ -1451,6 +1471,16 @@
           label: { fr: Consommation responsable & sobriété }
         - slug: bricolage-maison-electromenager
           label: { fr: "Bricolage, maison & électroménager" }
+        - slug: arnaques-aux-consommateurs
+          label: { fr: Arnaques aux consommateurs }
+        - slug: foires-braderies-marches
+          label: { fr: "Foires, braderies & marchés" }
+        - slug: vente-a-domicile
+          label: { fr: Vente à domicile }
+        - slug: ce-qu-on-mange-vraiment
+          label: { fr: "Ce que l'on mange vraiment : enquêtes conso" }
+        - slug: commerce-en-ligne-et-livraison
+          label: { fr: "Commerce, vente en ligne & livraison" }
     - slug: grande-distribution
       label: { fr: Grande distribution }
       children:
