@@ -1,0 +1,22 @@
+title: "Monsieur Mercedes : la naissance d'une étoile"
+description: L'histoire méconnue d'Emil Jellinek, homme d'affaires austro-hongrois, diplomate et passionné d'automobile, qui fonda en 1902 la marque Mercedes, aux débuts de la grande aventure du moteur à explosion.
+format: unitaire
+approaches: [ portrait, archives ]
+categories: [ automobile, entreprises ]
+tags: [ mercedes, emil jellinek, daimler ]
+countries: []
+period:
+  start: 1890
+  end: 1910
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: YhMNXuHaWBk, durationSec: 2618 }
+    uploadedAt: 2026-11-12
+    views: 106518
+    likes: 612
+    status: disponible
+    checkedAt: 2026-12-08

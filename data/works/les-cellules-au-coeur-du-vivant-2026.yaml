@@ -1,0 +1,20 @@
+title: Les cellules, au cœur du vivant
+description: La cellule est à la base de la vie. Des cellules d'Henrietta Lacks aux recherches sur le vieillissement, la série explore la division cellulaire, la production d'énergie et les nouvelles façons d'agir sur le vivant.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ biologie-cellulaire, medecine ]
+tags: [ cellule, vieillissement, henrietta lacks, mitochondries ]
+countries: []
+zones: []
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: dUNJgPsXF98, title: Un microcosme complexe, durationSec: 3232 }
+      - { id: 4N5qqZxab0M, title: À la source de l’énergie vitale, durationSec: 3298 }
+    uploadedAt: 2026-11-06
+    views: 288604
+    likes: 1666
+    status: disponible
+    checkedAt: 2026-12-08

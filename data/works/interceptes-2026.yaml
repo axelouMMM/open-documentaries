@@ -1,0 +1,19 @@
+title: Interceptés
+description: Sur des images de l'Ukraine dévastée, le film fait entendre des conversations entre soldats russes et leurs proches, interceptées par Kiev. Il met à nu l'impérialisme russe et la déshumanisation engendrée par la guerre.
+format: unitaire
+approaches: [ immersion ]
+categories: [ guerre-en-ukraine, russie ]
+tags: [ ukraine, soldats russes, écoutes ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: OAVDGARn9Bo, durationSec: 5451 }
+    uploadedAt: 2026-11-18
+    views: 260535
+    likes: 1781
+    status: disponible
+    checkedAt: 2026-12-08

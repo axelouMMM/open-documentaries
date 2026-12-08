@@ -1,0 +1,22 @@
+title: Keynes, un économiste au secours du XXe siècle
+description: "Portrait de John Maynard Keynes, figure singulière du XXe siècle : négociateur du traité de Versailles dont il prédit les conséquences, penseur de l'économie en crise dont les théories ont resurgi lors des crises de 2008."
+format: unitaire
+approaches: [ portrait ]
+categories: [ pensee-economique, finance ]
+tags: [ keynes, traité de versailles, crise économique ]
+countries: []
+period:
+  start: 1919
+  end: 1946
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: O5GZd2aS02g, durationSec: 3633 }
+    uploadedAt: 2026-11-14
+    views: 129430
+    likes: 952
+    status: disponible
+    checkedAt: 2026-12-08

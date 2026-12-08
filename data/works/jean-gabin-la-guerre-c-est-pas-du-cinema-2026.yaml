@@ -1,0 +1,22 @@
+title: Jean Gabin – La guerre c'est pas du cinéma
+description: "Le rôle le moins connu de l'acteur : son engagement volontaire dans les Forces françaises libres de 1943 à 1945. Retour sur le combat de Jean Gabin, cinquante ans après sa mort."
+format: unitaire
+approaches: [ portrait, archives ]
+categories: [ cinema, seconde-guerre-mondiale ]
+tags: [ jean gabin, forces françaises libres, acteurs ]
+countries: []
+period:
+  start: 1939
+  end: 1945
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: dBHlx6tuvzI, durationSec: 3621 }
+    uploadedAt: 2026-11-04
+    views: 95237
+    likes: 834
+    status: disponible
+    checkedAt: 2026-12-08

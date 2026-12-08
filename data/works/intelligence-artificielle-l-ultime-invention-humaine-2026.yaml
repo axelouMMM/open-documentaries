@@ -1,0 +1,19 @@
+title: Intelligence artificielle – L'ultime invention humaine ?
+description: L'IA progresse à une vitesse vertigineuse, suscitant autant d'enthousiasme que d'inquiétude. Alors que certains de ses pionniers alertent sur ses risques, pourrons-nous garder le contrôle de systèmes toujours plus autonomes ?
+format: unitaire
+approaches: [ enquete, vulgarisation ]
+categories: [ intelligence-artificielle ]
+tags: [ ia, risques, superintelligence ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: U13RJUCAcxI, durationSec: 5354 }
+    uploadedAt: 2026-11-17
+    views: 512281
+    likes: 2927
+    status: disponible
+    checkedAt: 2026-12-08

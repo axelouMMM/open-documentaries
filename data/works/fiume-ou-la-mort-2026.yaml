@@ -1,0 +1,22 @@
+title: Fiume ou la mort !
+description: En 1919, le poète Gabriele D'Annunzio prend possession de la ville de Fiume, aujourd'hui Rijeka, en Croatie. Une histoire méconnue que ses habitants réinterprètent dans un docu-fiction original et plein d'humour.
+format: unitaire
+approaches: [ docu-fiction ]
+categories: [ entre-deux-guerres ]
+tags: [ d'annunzio, rijeka, croatie, italie ]
+countries: []
+period:
+  start: 1919
+  end: 1920
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VOSTFR-incruste
+    videos:
+      - { id: kZ1bi9YHvFQ, durationSec: 6761 }
+    uploadedAt: 2026-11-09
+    views: 34936
+    likes: 50
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,6 +1,6 @@
 # Arbre des catégories d'open-documentaries.
 # Chaque nœud : slug (unique dans tout l'arbre, minuscules et tirets), label.fr, children (optionnel).
-# Profondeur libre (2 à 5 niveaux selon ce que le sujet demande).
+# Profondeur libre : autant de niveaux que le sujet le justifie.
 
 - slug: science
   label: { fr: Science }
@@ -28,6 +28,8 @@
           label: { fr: Évolution }
         - slug: genetique
           label: { fr: Génétique }
+        - slug: biologie-cellulaire
+          label: { fr: Biologie cellulaire }
     - slug: psychologie
       label: { fr: Psychologie }
       children:
@@ -67,6 +69,8 @@
           label: { fr: Croisades }
         - slug: vikings
           label: { fr: Vikings }
+        - slug: empire-carolingien
+          label: { fr: Empire carolingien }
     - slug: epoque-moderne
       label: { fr: Époque moderne }
       children:
@@ -74,6 +78,10 @@
           label: { fr: Grandes découvertes }
         - slug: revolution-francaise
           label: { fr: Révolution française }
+        - slug: renaissance
+          label: { fr: Renaissance }
+        - slug: siecle-des-lumieres
+          label: { fr: Siècle des Lumières }
     - slug: xixe-siecle
       label: { fr: XIXe siècle }
       children:
@@ -90,6 +98,8 @@
           label: { fr: Décolonisation }
         - slug: totalitarismes
           label: { fr: Totalitarismes }
+        - slug: entre-deux-guerres
+          label: { fr: Entre-deux-guerres }
     - slug: guerre
       label: { fr: Guerre }
       children:
@@ -106,18 +116,38 @@
               label: { fr: Guerre du Pacifique }
             - slug: shoah
               label: { fr: Shoah }
+            - slug: bataille-de-l-atlantique
+              label: { fr: Bataille de l'Atlantique }
         - slug: guerre-froide
           label: { fr: Guerre froide }
+          children:
+            - slug: guerre-du-vietnam
+              label: { fr: Guerre du Vietnam }
         - slug: guerres-coloniales
           label: { fr: Guerres coloniales }
         - slug: espionnage
           label: { fr: Espionnage }
+    - slug: archeologie
+      label: { fr: Archéologie }
+    - slug: amerique-precolombienne
+      label: { fr: Amérique précolombienne }
+    - slug: esclavage-traites
+      label: { fr: Esclavage & traites }
 
 - slug: geopolitique
   label: { fr: Géopolitique }
   children:
     - slug: conflits-contemporains
       label: { fr: Conflits contemporains }
+      children:
+        - slug: guerre-en-ukraine
+          label: { fr: Guerre en Ukraine }
+        - slug: conflit-israelo-palestinien
+          label: { fr: Conflit israélo-palestinien }
+        - slug: guerre-en-syrie
+          label: { fr: Guerre en Syrie }
+        - slug: guerre-en-afghanistan
+          label: { fr: Afghanistan }
     - slug: moyen-orient
       label: { fr: Moyen-Orient }
     - slug: afrique
@@ -143,8 +173,15 @@
           label: { fr: Affaires criminelles }
         - slug: prisons
           label: { fr: Prisons }
+        - slug: crime-organise
+          label: { fr: Crime organisé & trafics }
+        - slug: justice-tribunaux
+          label: { fr: Justice & tribunaux }
     - slug: politique
       label: { fr: Politique }
+      children:
+        - slug: extreme-droite
+          label: { fr: Extrême droite }
     - slug: medias-information
       label: { fr: Médias & information }
     - slug: travail
@@ -157,12 +194,35 @@
       label: { fr: Sous-cultures & communautés }
     - slug: drogues-addictions
       label: { fr: Drogues & addictions }
+      children:
+        - slug: alcool
+          label: { fr: Alcool }
     - slug: logement
       label: { fr: Logement & villes }
     - slug: armees-defense
       label: { fr: Armées & défense }
     - slug: sport
       label: { fr: Sport }
+    - slug: terrorisme
+      label: { fr: Terrorisme & radicalisation }
+    - slug: femmes
+      label: { fr: Femmes & féminisme }
+      children:
+        - slug: violences-faites-aux-femmes
+          label: { fr: Violences faites aux femmes }
+    - slug: sexualite
+      label: { fr: Sexualité }
+      children:
+        - slug: prostitution
+          label: { fr: Prostitution & travail du sexe }
+    - slug: lgbt
+      label: { fr: LGBTQ+ }
+    - slug: famille
+      label: { fr: Famille & parentalité }
+    - slug: jeunesse
+      label: { fr: Jeunesse }
+    - slug: inegalites
+      label: { fr: Inégalités & pauvreté }
 
 - slug: economie
   label: { fr: Économie }
@@ -175,6 +235,10 @@
       label: { fr: Mondialisation }
     - slug: agriculture-alimentation
       label: { fr: Agriculture & alimentation }
+    - slug: fiscalite
+      label: { fr: Fiscalité & évasion fiscale }
+    - slug: pensee-economique
+      label: { fr: Pensée économique }
 
 - slug: arts-culture
   label: { fr: Arts & culture }
@@ -183,8 +247,18 @@
       label: { fr: Cinéma }
     - slug: musique
       label: { fr: Musique }
+      children:
+        - slug: rock-punk
+          label: { fr: Rock & punk }
+        - slug: musiques-electroniques
+          label: { fr: Musiques électroniques }
+        - slug: pop-new-wave
+          label: { fr: Pop & new wave }
     - slug: peinture-arts-visuels
       label: { fr: Peinture & arts visuels }
+      children:
+        - slug: impressionnisme
+          label: { fr: Impressionnisme & postimpressionnisme }
     - slug: architecture
       label: { fr: Architecture }
     - slug: litterature
@@ -193,6 +267,8 @@
       label: { fr: Jeux vidéo }
     - slug: mode-design
       label: { fr: Mode & design }
+    - slug: photographie
+      label: { fr: Photographie }
 
 - slug: nature-environnement
   label: { fr: Nature & environnement }
@@ -206,6 +282,17 @@
           label: { fr: Insectes }
         - slug: oiseaux
           label: { fr: Oiseaux }
+        - slug: mammiferes
+          label: { fr: Mammifères }
+        - slug: animaux-domestiques
+          label: { fr: Animaux domestiques }
+          children:
+            - slug: chiens
+              label: { fr: Chiens }
+        - slug: condition-animale
+          label: { fr: Condition animale }
+        - slug: trafic-especes
+          label: { fr: Braconnage & trafic d'espèces }
     - slug: climat
       label: { fr: Climat }
     - slug: ecologie
@@ -214,6 +301,8 @@
       label: { fr: Paysages & milieux naturels }
     - slug: energie
       label: { fr: Énergie }
+    - slug: militantisme-ecologiste
+      label: { fr: Militantisme écologiste }
 
 - slug: technologie
   label: { fr: Technologie }
@@ -234,6 +323,8 @@
       children:
         - slug: aviation
           label: { fr: Aviation }
+        - slug: automobile
+          label: { fr: Automobile }
     - slug: inventions
       label: { fr: Inventions }
 
@@ -242,6 +333,9 @@
   children:
     - slug: medecine
       label: { fr: Médecine }
+      children:
+        - slug: greffes
+          label: { fr: Greffes & transplantations }
     - slug: epidemies
       label: { fr: Épidémies }
     - slug: sante-mentale
@@ -254,9 +348,27 @@
   children:
     - slug: religions
       label: { fr: Grandes religions }
+      children:
+        - slug: christianisme
+          label: { fr: Christianisme }
+          children:
+            - slug: papaute
+              label: { fr: Papauté & Vatican }
+        - slug: judaisme
+          label: { fr: Judaïsme }
+        - slug: islam
+          label: { fr: Islam }
     - slug: mythologies
       label: { fr: Mythologies }
     - slug: sectes
       label: { fr: Sectes & dérives }
     - slug: esoterisme
       label: { fr: Ésotérisme & paranormal }
+
+- slug: voyages
+  label: { fr: Voyages & territoires }
+  children:
+    - slug: portraits-de-villes
+      label: { fr: Portraits de villes }
+    - slug: peuples-traditions
+      label: { fr: Peuples & traditions }

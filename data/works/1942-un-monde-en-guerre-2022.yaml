@@ -1,0 +1,24 @@
+title: "1942 : un monde en guerre"
+description: Des civils de tous bords, âges, milieux et continents racontent l'année 1942, moment charnière où la guerre devient mondiale. Une polyphonie documentaire en six épisodes, regroupés ici en deux vidéos.
+format: serie
+approaches: [ archives ]
+categories: [ seconde-guerre-mondiale ]
+tags: [ 1942, civils, témoignages ]
+productionYear: 2022
+countries: [ FR ]
+period:
+  start: 1942
+  end: 1942
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 5-SkxBtqiUs, title: Janvier – mai (épisodes 1 à 3), durationSec: 10123 }
+      - { id: HZhTVMY65VI, title: Mai – décembre (épisodes 4 à 6), durationSec: 9926 }
+    uploadedAt: 2026-11-12
+    views: 165582
+    likes: 658
+    status: disponible
+    checkedAt: 2026-12-08

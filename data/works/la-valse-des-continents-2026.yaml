@@ -1,0 +1,32 @@
+title: La valse des continents
+description: "Série documentaire qui raconte l'histoire géologique de chaque continent, de sa naissance aux paysages d'aujourd'hui : cataclysmes, collisions, océans disparus et rifts. Les épisodes sont répartis entre ARTE (Afrique) et ARTE Évasion (Asie, Amériques)."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ geologie ]
+tags: [ tectonique des plaques, continents, géologie ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: J29BpMenNEc, title: Aux origines de l'Afrique, durationSec: 2602 }
+      - { id: L7-Xa016jWk, title: L'Afrique d'aujourd'hui, durationSec: 2589 }
+    uploadedAt: 2026-11-20
+    views: 292261
+    likes: 975
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: _5jhpziCjWA, title: Les origines de l'Asie, durationSec: 2613 }
+      - { id: mBwnXl4rxVc, title: L'Asie d'aujourd'hui, durationSec: 2607 }
+      - { id: vR_vzme5F6E, title: L'Amérique du Nord, durationSec: 2608 }
+      - { id: LwPRB3eGGLM, title: L'Amérique centrale, durationSec: 2598 }
+    uploadedAt: 2026-11-24
+    views: 115434
+    likes: 565
+    status: disponible
+    checkedAt: 2026-12-08

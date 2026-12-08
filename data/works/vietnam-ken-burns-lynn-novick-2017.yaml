@@ -1,0 +1,25 @@
+title: Vietnam
+description: Ken Burns et Lynn Novick font revivre la guerre du Vietnam de l'intérieur, de la fin de l'Indochine française à l'effondrement de 1975 et à son héritage. La série est regroupée en trois vidéos de trois volets chacune.
+format: serie
+approaches: [ archives ]
+categories: [ guerre-du-vietnam, guerres-coloniales ]
+tags: [ ken burns, lynn novick, indochine, états-unis ]
+productionYear: 2017
+countries: [ US ]
+period:
+  start: 1858
+  end: 1975
+zones: [ asie, amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 82LRsZ7vicE, title: Les origines du chaos (1858-1965), durationSec: 9783 }
+      - { id: oFFCsGO8-io, title: L'enfer de la guerre (1966-1969), durationSec: 9746 }
+      - { id: myw1gbMIvQs, title: La chute et l'héritage (1969 à nos jours), durationSec: 9903 }
+    uploadedAt: 2026-11-30
+    views: 331380
+    likes: 1756
+    status: disponible
+    checkedAt: 2026-12-08

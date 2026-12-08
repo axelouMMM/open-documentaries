@@ -1,0 +1,23 @@
+title: Léonard de Vinci
+description: Ken Burns signe un portrait foisonnant de Léonard de Vinci (1452-1519), modèle absolu du génie de la Renaissance, en s'appuyant sur les carnets laissés par l'artiste, de sa jeunesse toscane à sa rivalité avec Michel-Ange.
+format: serie
+approaches: [ portrait ]
+categories: [ renaissance, peinture-arts-visuels ]
+tags: [ léonard de vinci, ken burns, florence, milan ]
+countries: []
+period:
+  start: 1452
+  end: 1519
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: nvSuFN0ZtPE, title: L’art et l’expérience, durationSec: 5260 }
+      - { id: Q9BSesQfN1Y, title: La quête de la beauté, durationSec: 5142 }
+    uploadedAt: 2026-11-28
+    views: 207169
+    likes: 1099
+    status: disponible
+    checkedAt: 2026-12-08

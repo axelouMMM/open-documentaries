@@ -83,6 +83,7 @@ describe('real data/ directory', () => {
       'technologie',
       'sante',
       'religions-croyances',
+      'voyages',
     ]);
   });
 });

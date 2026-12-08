@@ -1,0 +1,22 @@
+title: U-Boot, la menace fantôme
+description: La postérité a fait des sous-marins allemands de terrifiantes machines de guerre qui auraient régné sur l'Atlantique pendant tout le conflit. Qu'en est-il réellement ?
+format: unitaire
+approaches: [ archives ]
+categories: [ bataille-de-l-atlantique ]
+tags: [ u-boot, sous-marins, kriegsmarine, dönitz ]
+countries: []
+period:
+  start: 1939
+  end: 1945
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: atHrdnycvZ8, durationSec: 3172 }
+    uploadedAt: 2026-11-15
+    views: 425035
+    likes: 1950
+    status: disponible
+    checkedAt: 2026-12-08

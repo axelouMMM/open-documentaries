@@ -1,0 +1,20 @@
+title: Il était une fois Gaza
+description: Archives rares, éclairages et témoignages retracent un siècle d'histoire de Gaza, ancienne oasis ravagée par une spirale de violences sous la pression d'Israël, jusqu'à la guerre en cours. Le second volet part des accords d'Oslo en 1993.
+format: serie
+approaches: [ archives ]
+categories: [ conflit-israelo-palestinien ]
+tags: [ gaza, palestine, israël, accords d'oslo ]
+countries: []
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: eG8-_AlQ78s, title: Partie 1, durationSec: 3263 }
+      - { id: PgBO0e_Jr7k, title: "Partie 2 : depuis les accords d'Oslo", durationSec: 3284 }
+    uploadedAt: 2026-11-17
+    views: 148577
+    likes: 1285
+    status: disponible
+    checkedAt: 2026-12-08
