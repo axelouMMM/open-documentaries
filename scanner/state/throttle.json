@@ -2,5 +2,9 @@
  "lastDetailsRunEnd": "2026-12-08T06:05:18.000Z",
  "note": "pause levée à la demande du mainteneur le 2026-12-08 pour un essai de 10 min",
  "blockedUntil": "2026-12-08T12:38:33.063Z",
- "reason": "probe leTEsIg2Yf4"
+ "reason": "probe leTEsIg2Yf4",
+ "api": {
+  "blockedUntil": "2026-12-09T09:00:00.001Z",
+  "reason": "API : quotaExceeded"
+ }
 }
