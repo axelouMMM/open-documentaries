@@ -330,6 +330,25 @@
       label: { fr: Printemps arabes }
     - slug: regimes-autoritaires
       label: { fr: Régimes autoritaires }
+      children:
+        - slug: coree-du-nord
+          label: { fr: Corée du Nord }
+        - slug: chine-de-xi-jinping
+          label: { fr: Chine autoritaire }
+        - slug: iran-des-mollahs
+          label: { fr: Iran des mollahs }
+        - slug: russie-et-ex-urss
+          label: { fr: Russie de Poutine & ex-URSS }
+        - slug: dictatures-d-amerique-latine
+          label: { fr: Dictatures d'Amérique latine }
+        - slug: dictatures-d-europe
+          label: { fr: "Dictatures d'Europe, d'hier à aujourd'hui" }
+        - slug: autocrates-d-afrique-et-du-monde-arabe
+          label: { fr: Autocrates d'Afrique & du monde arabe }
+        - slug: afghanistan-des-talibans
+          label: { fr: Afghanistan des talibans }
+        - slug: comprendre-les-dictatures
+          label: { fr: "Comprendre les dictatures : propagande & répression" }
     - slug: diplomatie
       label: { fr: Diplomatie }
 
@@ -384,6 +403,19 @@
               label: { fr: Crimes commis par des adolescents }
         - slug: prisons
           label: { fr: Prisons }
+          children:
+            - slug: prisons-francaises
+              label: { fr: Prisons françaises }
+            - slug: prisons-du-monde-extremes
+              label: { fr: Prisons du monde & prisons extrêmes }
+            - slug: evasions-celebres
+              label: { fr: Évasions célèbres }
+            - slug: bagnes-et-prisons-d-autrefois
+              label: { fr: Bagnes & prisons d'autrefois }
+            - slug: sortir-de-prison-reinsertion
+              label: { fr: "Sortir de prison : réinsertion" }
+            - slug: radicalisation-en-prison
+              label: { fr: Radicalisation en prison }
         - slug: crime-organise
           label: { fr: Crime organisé & trafics }
           children:
@@ -595,6 +627,17 @@
       children:
         - slug: expatriation
           label: { fr: Expatriation }
+          children:
+            - slug: serie-ma-vie-d-expatrie
+              label: { fr: Série « Ma vie d'expatrié » }
+            - slug: francais-en-amerique-du-nord
+              label: { fr: Français aux États-Unis & au Canada }
+            - slug: francais-en-asie-oceanie
+              label: { fr: Français en Asie & en Océanie }
+            - slug: francais-en-europe
+              label: { fr: Français ailleurs en Europe }
+            - slug: francais-au-soleil
+              label: { fr: "Français au soleil : îles, Golfe, Afrique & Amérique latine" }
         - slug: refugies-exil
           label: { fr: "Réfugiés, exil & demandeurs d'asile" }
         - slug: migrants-clandestins-routes-de-l-exil
@@ -1034,6 +1077,19 @@
           label: { fr: "Bricolage, maison & électroménager" }
     - slug: grande-distribution
       label: { fr: Grande distribution }
+      children:
+        - slug: supermarches-hypermarches
+          label: { fr: "Supermarchés & hypermarchés : coulisses" }
+        - slug: grands-magasins-vitrines
+          label: { fr: Grands magasins & vitrines }
+        - slug: hard-discount-destockage
+          label: { fr: Hard-discount & déstockage }
+        - slug: vols-et-securite-en-magasin
+          label: { fr: Vols & sécurité en magasin }
+        - slug: centres-commerciaux
+          label: { fr: Centres commerciaux }
+        - slug: prix-marges-fournisseurs
+          label: { fr: "Prix, marges & fournisseurs" }
     - slug: salons-foires
       label: { fr: Salons et foires }
 
