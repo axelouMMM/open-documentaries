@@ -14,6 +14,8 @@ import { blockedUntil, cooldownRemainingMs, isBlocked, pauseMs, type BlockState 
 import { titleSkipReason, type TitleRules } from './lib/titles';
 import { countRequests } from './lib/ytdlp-log';
 import { ApiError, YouTubeApi } from './lib/youtube-api';
+import { buildWork, workToYaml, type BuiltWork, type WorkSpec } from './lib/work-builder';
+import { flattenTree } from '../src/lib/categories';
 
 const ROOT = join(import.meta.dirname, '..');
 const STATE = join(ROOT, 'scanner/state'); // versionné : décisions et blocage
@@ -351,23 +353,131 @@ async function cmdRecheck(ids: string[]) {
   }
 }
 
-function cmdReview() {
+/** Candidats : fiches en cache, ni au catalogue ni décidées, qui passent les critères. */
+function candidates() {
   const seen = readJson<Record<string, SeenEntry>>(F.seen, {});
-  const inCatalog = new Set(catalog.works.flatMap((w) => w.versions.flatMap((v) => v.videos.map((x) => x.id))));
+  const inCatalog = new Set(loadCatalog(dataDir()).works.flatMap((w) => w.versions.flatMap((v) => v.videos.map((x) => x.id))));
   const rejected: Record<string, number> = {};
   const bump = (k: string) => (rejected[k] = (rejected[k] ?? 0) + 1);
+  const ok: { r: DetailsRecord; language: string; flags: string[] }[] = [];
   for (const r of readDetails()) {
     if (inCatalog.has(r.id) || seen[r.id]) continue;
     if (r.error) { bump('erreur'); continue; }
     if (titleSkipReason(r.title, r.channelId, config.titles)) { bump('titre (config.yaml)'); continue; }
-    const lang = channels.find((c) => c.id === r.channelId)?.language ?? 'fr';
-    const v = evaluate(r, lang);
+    const v = evaluate(r, channels.find((c) => c.id === r.channelId)?.language ?? 'fr');
     if (!v.ok) { bump(v.reason); continue; }
-    console.log(`## ${r.id} | ${channelName(r.channelId)} | ${Math.round(r.duration / 60)} min | ${r.maxHeight !== null ? r.maxHeight + 'p' : (r.definition ?? '?')} | ${v.language}${v.flags.length ? ' ⚠ ' + v.flags.join(',') : ''} | mis en ligne ${r.uploadDate ?? '?'}`);
-    console.log(r.title);
-    console.log(r.description.replace(/https?:\S+/g, '').replace(/\s+/g, ' ').slice(0, 500) + '\n');
+    ok.push({ r, language: v.language, flags: v.flags });
   }
-  console.log('Rejetées par les critères :', rejected);
+  return { ok, rejected };
+}
+
+function cmdReview(opts: { channel?: string; max: number; descLen: number }) {
+  const { ok, rejected } = candidates();
+  const list = ok.filter((c) => !opts.channel || c.r.channelId === opts.channel)
+    .sort((a, b) => a.r.channelId.localeCompare(b.r.channelId) || a.r.title.localeCompare(b.r.title));
+  for (const { r, language, flags } of list.slice(0, opts.max)) {
+    console.log(`## ${r.id} | ${channelName(r.channelId)} | ${Math.round(r.duration / 60)} min | ${r.maxHeight !== null ? r.maxHeight + 'p' : (r.definition ?? '?')} | ${language}${flags.length ? ' ⚠ ' + flags.join(',') : ''} | mis en ligne ${r.uploadDate ?? '?'}`);
+    console.log(r.title);
+    console.log(r.description.replace(/https?:\S+/g, '').replace(/[#@]\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, opts.descLen) + '\n');
+  }
+  console.log(`${list.length} candidat(s)${list.length > opts.max ? ` (${opts.max} affichés)` : ''}. Rejetées par les critères :`, rejected);
+}
+
+/** Mots significatifs d'un titre, sans accents ni suffixes de chaîne. */
+function titleWords(t: string): Set<string> {
+  const base = t.split(/\s*[|•]\s*/)[0].normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const stop = new Set(['le', 'la', 'les', 'de', 'des', 'du', 'un', 'une', 'et', 'en', 'au', 'aux', 'a', 'l', 'd', 'the', 'of', 'documentaire', 'complet', 'reportage', 'integrale', 'full', 'documentary']);
+  return new Set(base.split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !stop.has(w)));
+}
+
+/** Repère le même documentaire sur plusieurs chaînes (titre proche, durée à ±5 %). */
+function cmdDupes() {
+  const fresh = loadCatalog(dataDir());
+  const pool = [
+    ...candidates().ok.map(({ r }) => ({ id: r.id, ch: r.channelId, title: r.title, dur: r.duration, where: 'candidat' })),
+    ...fresh.works.flatMap((w) => w.versions.flatMap((v) => v.videos.length === 1
+      ? [{ id: v.videos[0].id, ch: v.channel, title: w.title, dur: v.videos[0].durationSec, where: `catalogue:${w.slug}` }] : [])),
+  ];
+  const words = pool.map((p) => titleWords(p.title));
+  const done = new Set<number>();
+  let groups = 0;
+  for (let i = 0; i < pool.length; i++) {
+    if (done.has(i)) continue;
+    const group = [i];
+    for (let j = i + 1; j < pool.length; j++) {
+      if (done.has(j) || pool[j].ch === pool[i].ch) continue;
+      const a = words[i], b = words[j];
+      const inter = [...a].filter((w) => b.has(w)).length;
+      const jac = inter / (a.size + b.size - inter || 1);
+      if (jac >= Number(process.env.DUPES_JAC ?? 0.6) && Math.abs(pool[i].dur - pool[j].dur) <= 0.05 * pool[i].dur) group.push(j);
+    }
+    if (group.length < 2) continue;
+    groups++;
+    group.forEach((k) => done.add(k));
+    console.log(`\n== groupe ${groups}`);
+    for (const k of group) console.log(`${pool[k].id} | ${channelName(pool[k].ch)} | ${Math.round(pool[k].dur / 60)} min | ${pool[k].where} | ${pool[k].title}`);
+  }
+  console.log(`\n${groups} groupe(s) de doublons probables.`);
+}
+
+interface AddFile {
+  works?: WorkSpec[];
+  marks?: { status: SeenStatus; reason: string; ids: string[] }[];
+}
+
+/**
+ * Ajoute au catalogue les œuvres décidées dans un fichier YAML (voir README).
+ * Tout est vérifié d'abord ; rien n'est écrit s'il reste une seule erreur.
+ */
+function cmdAdd(file: string, changelogText: string) {
+  const spec = YAML.parse(readFileSync(file, 'utf8')) as AddFile;
+  const works = spec.works ?? [];
+  // Catalogue et arbre relus ici : categories.yaml a pu changer depuis le démarrage.
+  const fresh = loadCatalog(dataDir());
+  const flat = flattenTree(fresh.tree);
+  const inCatalog = new Map<string, string>();
+  for (const w of fresh.works) for (const v of w.versions) for (const x of v.videos) inCatalog.set(x.id, w.slug);
+  const records = new Map(readDetails().map((r) => [r.id, r]));
+  const chLang = (id: string) => channels.find((c) => c.id === id)?.language ?? 'fr';
+  const errors: string[] = [];
+  const built: [string, BuiltWork][] = [];
+  const slugs = new Set<string>();
+  for (const w of works) {
+    try {
+      if (slugs.has(w.slug)) throw new Error('slug en double dans le fichier');
+      slugs.add(w.slug);
+      if (existsSync(join(ROOT, 'data/works', `${w.slug}.yaml`))) throw new Error('fichier déjà existant');
+      const unknown = w.categories.filter((c) => !flat.has(c));
+      if (unknown.length) throw new Error(`catégories inconnues : ${unknown.join(', ')}`);
+      for (const v of w.versions) for (const id of v.videos) {
+        if (inCatalog.has(id)) throw new Error(`vidéo ${id} déjà dans « ${inCatalog.get(id)} »`);
+      }
+      built.push([w.slug, buildWork(w, { records, channelLanguage: chLang, today: today() })]);
+    } catch (e) {
+      errors.push(`${w.slug} : ${(e as Error).message}`);
+    }
+  }
+  if (errors.length) {
+    console.log(`${errors.length} erreur(s), rien n'a été écrit :\n- ${errors.join('\n- ')}`);
+    process.exitCode = 1;
+    return;
+  }
+  for (const [slug, w] of built) writeFileSync(join(ROOT, 'data/works', `${slug}.yaml`), workToYaml(w));
+  for (const m of spec.marks ?? []) cmdMark(m.status, m.reason, m.ids);
+  if (built.length && changelogText) {
+    const f = join(ROOT, 'data/changelog.yaml');
+    const doc = YAML.parseDocument(readFileSync(f, 'utf8'));
+    const items = doc.contents as YAML.YAMLSeq<YAML.YAMLMap>;
+    let entry = items.items.find((e) => String(e.get('date')) === today() && e.get('type') === 'scan' && e.get('text') === changelogText);
+    if (!entry) {
+      entry = doc.createNode({ date: today(), type: 'scan', text: changelogText, works: [] }) as YAML.YAMLMap;
+      items.items.unshift(entry);
+    }
+    const list = entry.get('works') as YAML.YAMLSeq;
+    for (const [slug] of built) list.add(slug);
+    writeFileSync(f, doc.toString({ lineWidth: 0 }));
+  }
+  log(`add : ${built.length} œuvre(s) écrite(s)${changelogText ? `, journal « ${changelogText} »` : ''}`);
 }
 
 function cmdMark(status: string, reason: string, ids: string[]) {
@@ -420,6 +530,8 @@ const { positionals, values } = parseArgs({
     minutes: { type: 'string', default: '30' },
     max: { type: 'string' },
     reason: { type: 'string', default: '' },
+    changelog: { type: 'string' },
+    desc: { type: 'string' },
   },
 });
 const [cmd, ...rest] = positionals;
@@ -434,8 +546,10 @@ switch (cmd) {
   case 'probe': await cmdProbe(rest[0]); break;
   case 'hd': await cmdHd(); break;
   case 'recheck': await cmdRecheck(rest); break;
-  case 'review': cmdReview(); break;
+  case 'review': cmdReview({ channel: values.channel, max: Number(values.max ?? 10_000), descLen: Number(values.desc ?? 700) }); break;
+  case 'dupes': cmdDupes(); break;
   case 'mark': cmdMark(rest[0], values.reason, rest.slice(1)); break;
+  case 'add': cmdAdd(rest[0], values.changelog ?? ''); break;
   case 'status': cmdStatus(); break;
   default:
     console.log('Commandes : status | list [--mode general|nouveautes|complet] [--channel UC…] | pending | hd | details [--minutes 30] [--max N] | probe <id> | recheck <id…> | review | mark <hors-sujet|doute|attente> --reason "…" <id…>');
