@@ -939,6 +939,37 @@
   children:
     - slug: portraits-de-villes
       label: { fr: Portraits de villes }
+      children:
+        - slug: villes-paris
+          label: { fr: Paris & Grand Paris }
+        - slug: villes-marseille
+          label: { fr: Marseille }
+        - slug: villes-de-france
+          label: { fr: Autres villes de France }
+        - slug: villes-new-york
+          label: { fr: New York }
+        - slug: villes-des-etats-unis
+          label: { fr: Villes des États-Unis }
+        - slug: villes-du-canada
+          label: { fr: Villes du Canada }
+        - slug: villes-d-europe
+          label: { fr: Villes d'Europe }
+        - slug: villes-d-asie
+          label: { fr: Villes d'Asie }
+        - slug: villes-du-moyen-orient-et-d-afrique
+          label: { fr: Villes du Moyen-Orient & d'Afrique }
+        - slug: villes-d-amerique-latine
+          label: { fr: Villes d'Amérique latine & des Caraïbes }
+        - slug: villes-d-oceanie
+          label: { fr: Villes d'Océanie }
+        - slug: villes-dangereuses
+          label: { fr: Villes dangereuses & criminalité urbaine }
+        - slug: vie-nocturne-urbaine
+          label: { fr: Nuits & vie nocturne }
+        - slug: monuments-histoire-urbaine
+          label: { fr: "Monuments, architecture & histoire urbaine" }
+        - slug: mobilites-urbaines
+          label: { fr: "Vélo, piétons & circulation en ville" }
     - slug: peuples-traditions
       label: { fr: Peuples & traditions }
       children:
