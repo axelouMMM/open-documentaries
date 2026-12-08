@@ -1,5 +1,23 @@
 - date: 2026-12-08
   type: scan
+  text: "Sept à huit (TF1) : 14 reportages"
+  works:
+    - sept-a-huit-agriculteurs-la-colere-et-la-detresse-2026
+    - sept-a-huit-au-coeur-des-prisons-ultra-securisees-2025
+    - sept-a-huit-campagnes-villes-moyennes-enquete-dans-les-2026
+    - sept-a-huit-cap-d-agde-la-plus-grande-2026
+    - sept-a-huit-croisiere-xxl-cap-sur-les-caraibes-2026
+    - sept-a-huit-drogue-et-violences-familiales-les-nuits-2025
+    - sept-a-huit-inflation-dans-les-coulisses-des-gros-2026
+    - sept-a-huit-l-irresistible-ascension-du-puy-du-2026
+    - sept-a-huit-les-francais-face-au-choc-energetique-2026
+    - sept-a-huit-leurs-vacances-preferees-des-familles-au-2026
+    - sept-a-huit-logements-la-grande-galere-2025
+    - sept-a-huit-occasion-la-frenesie-des-bonnes-affaires-2026
+    - sept-a-huit-sante-en-france-le-grand-desert-2026
+    - sept-a-huit-vols-low-cost-gare-aux-mauvaises-2026
+- date: 2026-12-08
+  type: scan
   text: "Food Story : 199 documentaires sur l'alimentation"
   works:
     - kebab-conomie-rentabilite-a-chaque-croc-2024
