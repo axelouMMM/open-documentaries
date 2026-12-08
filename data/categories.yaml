@@ -528,6 +528,9 @@
       label: { fr: Vieillesse & dépendance }
     - slug: services-publics
       label: { fr: Services publics }
+      children:
+        - slug: pompiers-secours
+          label: { fr: Pompiers & secours }
     - slug: loisirs-tourisme
       label: { fr: Loisirs & tourisme }
       children:
@@ -793,6 +796,23 @@
       label: { fr: Eau }
     - slug: catastrophes-naturelles
       label: { fr: Catastrophes naturelles }
+      children:
+        - slug: seismes-tsunamis
+          label: { fr: Séismes & tsunamis }
+        - slug: eruptions-volcaniques
+          label: { fr: Éruptions volcaniques }
+        - slug: tempetes-ouragans-cyclones
+          label: { fr: "Tempêtes, ouragans & cyclones" }
+        - slug: inondations-crues
+          label: { fr: Inondations & crues }
+        - slug: incendies-megafeux
+          label: { fr: Feux de forêt & mégafeux }
+        - slug: canicules-secheresses
+          label: { fr: Canicules & sécheresses }
+        - slug: erosion-submersion-marine
+          label: { fr: "Érosion, submersion & montée des eaux" }
+        - slug: avalanches-glissements-de-terrain
+          label: { fr: "Avalanches, éboulements & glissements de terrain" }
 
 - slug: technologie
   label: { fr: Technologie }
