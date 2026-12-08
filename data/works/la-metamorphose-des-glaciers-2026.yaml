@@ -1,0 +1,21 @@
+title: La métamorphose des glaciers
+description: "Le Vatnajökull en Islande, le Nevado Ausangate dans les Andes péruviennes, le glacier Blanc dans les Alpes françaises : la fonte accélérée bouleverse habitants, guides et écosystèmes, mais ouvre aussi la voie à des renaissances inattendues."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ glaciers, climat ]
+tags: [ islande, pérou, alpes, fonte des glaces ]
+countries: []
+zones: [ europe, amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: z7BM33sDGIQ, title: "Vatnajökull, le titan d'Islande", durationSec: 3113 }
+      - { id: jKyth7cdVnE, title: "Nevado Ausangate, le sommet des dieux au Pérou", durationSec: 3084 }
+      - { id: OvsfhKdau8E, title: "Le glacier blanc, géant des Alpes françaises", durationSec: 3082 }
+    uploadedAt: 2026-11-02
+    views: 66216
+    likes: 438
+    status: disponible
+    checkedAt: 2026-12-08

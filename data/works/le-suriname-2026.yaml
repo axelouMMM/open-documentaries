@@ -1,0 +1,20 @@
+title: Le Suriname
+description: "Périple en deux volets à travers l'ancienne colonie néerlandaise, plus petit État indépendant d'Amérique du Sud : son littoral de zones humides, puis l'épaisse jungle qui couvre 93 % du pays."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ paysages-milieux, voyages ]
+tags: [ suriname, jungle, zones humides ]
+countries: []
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 607j0ReAmjg, title: La côte sauvage, durationSec: 2618 }
+      - { id: D7AhhIWiBH0, title: Un monde de fleuves et de forêts, durationSec: 2616 }
+    uploadedAt: 2026-11-02
+    views: 68571
+    likes: 343
+    status: disponible
+    checkedAt: 2026-12-08

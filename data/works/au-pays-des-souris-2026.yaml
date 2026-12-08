@@ -1,0 +1,19 @@
+title: Au pays des souris
+description: En quête d'un nouveau territoire, une jeune souris quitte sa carrière natale, échappe à une chouette affamée et donne naissance à une légion de souriceaux. Le quotidien périlleux d'un petit rongeur.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ mammiferes ]
+tags: [ souris, rongeurs ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: eDPKFm9CJvE, durationSec: 2615 }
+    uploadedAt: 2026-10-30
+    views: 23756
+    likes: 241
+    status: disponible
+    checkedAt: 2026-12-08

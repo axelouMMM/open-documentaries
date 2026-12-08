@@ -1,0 +1,20 @@
+title: Les îles irlandaises, avant-postes de l'océan
+description: "Sur les îles sauvages du nord-ouest de l'Irlande, les animaux vivent au rythme des saisons : tempêtes et brame du cerf en hiver, 250 000 oiseaux marins venus nicher sur Rathlin en été."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ littoraux-iles, animaux ]
+tags: [ irlande, oiseaux marins, rathlin ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: KSNS1crhdOo, title: Un hiver atlantique, durationSec: 2604 }
+      - { id: OAy1M-mByco, title: Un été atlantique, durationSec: 2602 }
+    uploadedAt: 2026-11-21
+    views: 26345
+    likes: 157
+    status: disponible
+    checkedAt: 2026-12-08

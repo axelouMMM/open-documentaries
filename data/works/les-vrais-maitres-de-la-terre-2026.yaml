@@ -1,0 +1,20 @@
+title: Les vrais maîtres de la Terre
+description: Insectes et microbes peuplent la Terre depuis des centaines de millions d'années. Champions de l'adaptation, ces êtres minuscules jouent un rôle central dans le développement de la vie et la préservation des milieux.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ insectes, microbiologie ]
+tags: [ insectes, microbes, biodiversité ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: gNJzOv7jhiI, title: Les insectes, durationSec: 2605 }
+      - { id: -pREvB6g3kI, title: Les microbes, durationSec: 2592 }
+    uploadedAt: 2026-10-12
+    views: 360593
+    likes: 1824
+    status: disponible
+    checkedAt: 2026-12-08

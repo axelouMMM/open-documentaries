@@ -1,0 +1,19 @@
+title: Transylvanie, un bestiaire fantastique
+description: Entre folklore et paysages, la Transylvanie est l'une des dernières régions pleinement sauvages d'Europe, sanctuaire des loups, ours, lynx et chauves-souris du continent.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ mammiferes, paysages-milieux ]
+tags: [ roumanie, transylvanie, carpates, loups ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 33tEgEAfcaM, durationSec: 2618 }
+    uploadedAt: 2026-10-21
+    views: 23660
+    likes: 195
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: Les merveilles de la haute montagne
+description: "Exploration de massifs européens méconnus de plus en plus frappés par le dérèglement climatique : Alpes juliennes, Svanétie et Racha en Géorgie, Picos de Europa en Espagne, Jotunheimen en Norvège."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ montagnes, climat ]
+tags: [ slovénie, géorgie, espagne, norvège ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: JYgs6IekdfU, title: Les Alpes Juliennes, durationSec: 3158 }
+      - { id: YLeMjGLG4bQ, title: La Svanétie et la Racha, durationSec: 3138 }
+      - { id: xBt7VnbK48A, title: Picos de Europa, durationSec: 3130 }
+      - { id: OLDLEwgaJ54, title: Le Jotunheimen, durationSec: 3147 }
+    uploadedAt: 2026-11-09
+    views: 71371
+    likes: 363
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,5 +1,59 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — documentaires d'ARTE Évasion
+  works:
+    - allier-riviere-sauvage-2026
+    - au-pays-des-souris-2026
+    - belgique-les-pecheurs-de-crevettes-a-cheval-2026
+    - birmanie-l-etonnant-pont-de-bambou-2017
+    - bulgarie-une-sorciere-des-esprits-et-des-betes-2026
+    - chemins-d-ecole-chemins-de-tous-les-dangers-2026
+    - chroniques-de-l-arbre-mort-2026
+    - cinquante-nuances-de-requins-2026
+    - nature-le-retour-du-sauvage-2026
+    - bestiaire-de-noel-entre-le-renne-et-l-ane-gris-2026
+    - le-peuple-de-la-lune-2026
+    - floride-etre-sirene-une-passion-2026
+    - georgie-au-pays-des-tailleurs-de-pierre-2026
+    - guatemala-les-gardiennes-des-naissances-2026
+    - les-etranges-aventures-des-amphibiens-2026
+    - inde-les-artisans-du-sacre-2026
+    - islande-le-tricot-une-affaire-d-hommes-2026
+    - italie-un-refuge-pour-herissons-2026
+    - l-annee-de-l-ours-2026
+    - l-irlande-entre-terre-et-mer-2026
+    - l-odyssee-du-phoque-moine-2026
+    - la-chouette-de-l-oural-reine-de-la-nuit-2026
+    - le-suriname-2026
+    - la-grue-cendree-sur-les-ailes-d-une-geante-2026
+    - la-plage-et-la-faune-grouillante-de-nos-vacances-2026
+    - la-reunion-le-renouveau-des-jardins-creoles-2026
+    - les-merveilles-de-la-haute-montagne-2026
+    - la-pegre-animale-la-vie-secrete-des-parasites-2026
+    - le-connemara-l-essence-sauvage-de-l-irlande-2026
+    - la-metamorphose-des-glaciers-2026
+    - le-kintoa-roi-des-cochons-basques-2026
+    - voyage-en-eaux-calmes-2026
+    - le-radeau-des-glaces-2026
+    - canada-le-retour-des-baleines-a-bosse-2026
+    - georgie-le-vieux-medecin-et-son-cheval-2026
+    - les-carrieres-oasis-de-vie-sauvage-2026
+    - les-chats-errants-de-rome-2026
+    - les-enfants-du-vaudou-2026
+    - les-vrais-maitres-de-la-terre-2026
+    - louisiane-la-passion-des-oiseaux-2026
+    - malawi-2026
+    - okavango-mission-crocodiles-2026
+    - ouganda-les-chiens-de-l-espoir-2026
+    - poilao-l-ile-sanctuaire-de-guinee-bissau-2026
+    - scandinavie-le-retour-des-renards-polaires-2026
+    - sur-les-routes-de-glace-de-siberie-2026
+    - sur-les-traces-des-castors-de-nos-rivieres-2026
+    - terre-neuve-rester-ou-partir-2026
+    - transylvanie-un-bestiaire-fantastique-2026
+    - les-iles-irlandaises-avant-postes-de-l-ocean-2026
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — documentaires d'ARTE
   works:
     - l-adversaire-d-emmanuel-carrere-l-ecrivain-et-l-assassin-2026

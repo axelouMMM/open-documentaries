@@ -1,0 +1,22 @@
+title: Voyage en eaux calmes
+description: "Tour d'Europe des grands lacs : l'Alqueva au Portugal, plus grand lac artificiel du continent, le Balaton en Hongrie, le lac de Van en Turquie, plus grand lac de soude du monde, et le Saimaa en Finlande, refuge du phoque annelé d'eau douce."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ lacs-rivieres ]
+tags: [ portugal, hongrie, turquie, finlande ]
+countries: []
+zones: [ europe, moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 1AI15NsUZmk, title: Le lac Alqueva au Portugal, durationSec: 2605 }
+      - { id: wVIXUWmIaGU, title: Le lac Balaton en Hongrie, durationSec: 2617 }
+      - { id: 9dGb3XQJZTY, title: Le lac de Van en Turquie, durationSec: 2610 }
+      - { id: 5_H9AtNQcAY, title: Le lac Saimaa en Finlande, durationSec: 2604 }
+    uploadedAt: 2026-10-20
+    views: 62173
+    likes: 418
+    status: disponible
+    checkedAt: 2026-12-08

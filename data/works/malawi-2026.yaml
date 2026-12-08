@@ -1,0 +1,20 @@
+title: Malawi
+description: "Le Malawi, l'un des plus petits pays d'Afrique, est réputé pour ses parcs nationaux : le lac Malawi, plus grand réservoir de vie aquatique du continent, et le massif Mulanje, inscrit au patrimoine mondial de l'Unesco."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ paysages-milieux, ecologie ]
+tags: [ malawi, lac malawi, mulanje ]
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: P26NPcd0KLU, title: Une vie au bord du lac, durationSec: 2613 }
+      - { id: 1_v9HM1eX3k, title: Le cœur sauvage de l'Afrique, durationSec: 2608 }
+    uploadedAt: 2026-10-10
+    views: 34224
+    likes: 155
+    status: disponible
+    checkedAt: 2026-12-08

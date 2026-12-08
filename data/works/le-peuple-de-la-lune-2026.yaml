@@ -1,0 +1,21 @@
+title: Le peuple de la Lune
+description: "La Lune façonne la vie sur Terre : elle rythme la reproduction des animaux, modifie les rapports entre prédateurs et proies et guide les migrations, de la renarde arctique d'Islande aux éléphants du Botswana et aux baleines à bosse d'Hawaï."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ animaux, comportement-animal ]
+tags: [ lune, migrations, prédateurs ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: 9YfH9hGDSpE, title: Festins au crépuscule, durationSec: 2618 }
+      - { id: WCn3MFcjzE0, title: Étreintes lunaires, durationSec: 2613 }
+      - { id: 1I_7MBmpNcw, title: La Lune pour boussole, durationSec: 2614 }
+    uploadedAt: 2026-12-04
+    views: 44719
+    likes: 366
+    status: disponible
+    checkedAt: 2026-12-08

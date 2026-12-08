@@ -30,6 +30,8 @@
           label: { fr: Génétique }
         - slug: biologie-cellulaire
           label: { fr: Biologie cellulaire }
+        - slug: microbiologie
+          label: { fr: Microbiologie }
     - slug: psychologie
       label: { fr: Psychologie }
       children:
@@ -289,16 +291,38 @@
           children:
             - slug: chiens
               label: { fr: Chiens }
+            - slug: chats
+              label: { fr: Chats }
         - slug: condition-animale
           label: { fr: Condition animale }
         - slug: trafic-especes
           label: { fr: Braconnage & trafic d'espèces }
+        - slug: reptiles-amphibiens
+          label: { fr: Reptiles & amphibiens }
+        - slug: parasites
+          label: { fr: Parasites }
+        - slug: comportement-animal
+          label: { fr: Comportement animal }
     - slug: climat
       label: { fr: Climat }
     - slug: ecologie
       label: { fr: Écologie & biodiversité }
+      children:
+        - slug: renaturation
+          label: { fr: Renaturation & retour du sauvage }
     - slug: paysages-milieux
       label: { fr: Paysages & milieux naturels }
+      children:
+        - slug: montagnes
+          label: { fr: Montagnes }
+        - slug: glaciers
+          label: { fr: Glaciers }
+        - slug: lacs-rivieres
+          label: { fr: Lacs & rivières }
+        - slug: forets
+          label: { fr: Forêts }
+        - slug: littoraux-iles
+          label: { fr: Littoraux & îles }
     - slug: energie
       label: { fr: Énergie }
     - slug: militantisme-ecologiste
@@ -358,6 +382,8 @@
           label: { fr: Judaïsme }
         - slug: islam
           label: { fr: Islam }
+        - slug: religions-traditionnelles
+          label: { fr: Religions traditionnelles & animisme }
     - slug: mythologies
       label: { fr: Mythologies }
     - slug: sectes
@@ -372,3 +398,5 @@
       label: { fr: Portraits de villes }
     - slug: peuples-traditions
       label: { fr: Peuples & traditions }
+    - slug: artisanat-savoir-faire
+      label: { fr: Artisanat & savoir-faire }
