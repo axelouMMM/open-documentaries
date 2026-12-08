@@ -1,0 +1,5 @@
+# Journal des nouveautés, du plus récent au plus ancien.
+# type : scan | verif | site — works : slugs des œuvres concernées (optionnel)
+- date: 2026-12-08
+  type: site
+  text: Ouverture du site

@@ -68,3 +68,21 @@ describe('loadCatalog — invalid data', () => {
     expect((error as CatalogError).message).toContain(needle);
   });
 });
+
+describe('real data/ directory', () => {
+  test('is valid and has the starter category tree', () => {
+    const c = loadCatalog('data');
+    expect(c.tree.map((n) => n.slug)).toEqual([
+      'science',
+      'histoire',
+      'geopolitique',
+      'societe',
+      'economie',
+      'arts-culture',
+      'nature-environnement',
+      'technologie',
+      'sante',
+      'religions-croyances',
+    ]);
+  });
+});

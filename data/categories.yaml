@@ -1,0 +1,256 @@
+# Arbre des catégories d'open-documentaries.
+# Chaque nœud : slug (unique dans tout l'arbre, minuscules et tirets), label.fr, children (optionnel).
+# Profondeur libre (2 à 5 niveaux selon ce que le sujet demande).
+
+- slug: science
+  label: { fr: Science }
+  children:
+    - slug: physique
+      label: { fr: Physique }
+      children:
+        - slug: physique-quantique
+          label: { fr: Physique quantique }
+        - slug: energie-nucleaire
+          label: { fr: Énergie nucléaire }
+    - slug: espace
+      label: { fr: Espace & astronomie }
+      children:
+        - slug: conquete-spatiale
+          label: { fr: Conquête spatiale }
+        - slug: systeme-solaire
+          label: { fr: Système solaire }
+        - slug: cosmologie
+          label: { fr: Cosmologie }
+    - slug: biologie
+      label: { fr: Biologie }
+      children:
+        - slug: evolution
+          label: { fr: Évolution }
+        - slug: genetique
+          label: { fr: Génétique }
+    - slug: psychologie
+      label: { fr: Psychologie }
+      children:
+        - slug: anxiete
+          label: { fr: Anxiété }
+        - slug: neurosciences
+          label: { fr: Neurosciences }
+        - slug: comportement
+          label: { fr: Comportement humain }
+    - slug: mathematiques
+      label: { fr: Mathématiques }
+    - slug: chimie
+      label: { fr: Chimie }
+    - slug: geologie
+      label: { fr: Géologie & Terre }
+
+- slug: histoire
+  label: { fr: Histoire }
+  children:
+    - slug: prehistoire
+      label: { fr: Préhistoire }
+    - slug: antiquite
+      label: { fr: Antiquité }
+      children:
+        - slug: egypte-antique
+          label: { fr: Égypte antique }
+        - slug: grece-antique
+          label: { fr: Grèce antique }
+        - slug: rome-antique
+          label: { fr: Rome antique }
+        - slug: mesopotamie
+          label: { fr: Mésopotamie }
+    - slug: moyen-age
+      label: { fr: Moyen Âge }
+      children:
+        - slug: croisades
+          label: { fr: Croisades }
+        - slug: vikings
+          label: { fr: Vikings }
+    - slug: epoque-moderne
+      label: { fr: Époque moderne }
+      children:
+        - slug: grandes-decouvertes
+          label: { fr: Grandes découvertes }
+        - slug: revolution-francaise
+          label: { fr: Révolution française }
+    - slug: xixe-siecle
+      label: { fr: XIXe siècle }
+      children:
+        - slug: empire-napoleonien
+          label: { fr: Empire napoléonien }
+        - slug: colonisation
+          label: { fr: Colonisation }
+        - slug: revolution-industrielle
+          label: { fr: Révolution industrielle }
+    - slug: xxe-siecle
+      label: { fr: XXe siècle }
+      children:
+        - slug: decolonisation
+          label: { fr: Décolonisation }
+        - slug: totalitarismes
+          label: { fr: Totalitarismes }
+    - slug: guerre
+      label: { fr: Guerre }
+      children:
+        - slug: premiere-guerre-mondiale
+          label: { fr: Première Guerre mondiale }
+        - slug: seconde-guerre-mondiale
+          label: { fr: Seconde Guerre mondiale }
+          children:
+            - slug: front-de-l-est
+              label: { fr: Front de l'Est }
+            - slug: resistance
+              label: { fr: Résistance }
+            - slug: guerre-du-pacifique
+              label: { fr: Guerre du Pacifique }
+            - slug: shoah
+              label: { fr: Shoah }
+        - slug: guerre-froide
+          label: { fr: Guerre froide }
+        - slug: guerres-coloniales
+          label: { fr: Guerres coloniales }
+        - slug: espionnage
+          label: { fr: Espionnage }
+
+- slug: geopolitique
+  label: { fr: Géopolitique }
+  children:
+    - slug: conflits-contemporains
+      label: { fr: Conflits contemporains }
+    - slug: moyen-orient
+      label: { fr: Moyen-Orient }
+    - slug: afrique
+      label: { fr: Afrique }
+    - slug: asie
+      label: { fr: Asie }
+    - slug: russie
+      label: { fr: Russie & ex-URSS }
+    - slug: etats-unis
+      label: { fr: États-Unis }
+    - slug: europe
+      label: { fr: Europe }
+    - slug: amerique-latine
+      label: { fr: Amérique latine }
+
+- slug: societe
+  label: { fr: Société }
+  children:
+    - slug: justice-crime
+      label: { fr: Justice & crime }
+      children:
+        - slug: affaires-criminelles
+          label: { fr: Affaires criminelles }
+        - slug: prisons
+          label: { fr: Prisons }
+    - slug: politique
+      label: { fr: Politique }
+    - slug: medias-information
+      label: { fr: Médias & information }
+    - slug: travail
+      label: { fr: Travail }
+    - slug: education
+      label: { fr: Éducation }
+    - slug: migrations
+      label: { fr: Migrations }
+    - slug: sous-cultures
+      label: { fr: Sous-cultures & communautés }
+    - slug: drogues-addictions
+      label: { fr: Drogues & addictions }
+
+- slug: economie
+  label: { fr: Économie }
+  children:
+    - slug: finance
+      label: { fr: Finance & crises }
+    - slug: entreprises
+      label: { fr: Entreprises & industries }
+    - slug: mondialisation
+      label: { fr: Mondialisation }
+    - slug: agriculture-alimentation
+      label: { fr: Agriculture & alimentation }
+
+- slug: arts-culture
+  label: { fr: Arts & culture }
+  children:
+    - slug: cinema
+      label: { fr: Cinéma }
+    - slug: musique
+      label: { fr: Musique }
+    - slug: peinture-arts-visuels
+      label: { fr: Peinture & arts visuels }
+    - slug: architecture
+      label: { fr: Architecture }
+    - slug: litterature
+      label: { fr: Littérature }
+    - slug: jeux-video
+      label: { fr: Jeux vidéo }
+    - slug: mode-design
+      label: { fr: Mode & design }
+
+- slug: nature-environnement
+  label: { fr: Nature & environnement }
+  children:
+    - slug: animaux
+      label: { fr: Animaux }
+      children:
+        - slug: oceans-vie-marine
+          label: { fr: Océans & vie marine }
+        - slug: insectes
+          label: { fr: Insectes }
+        - slug: oiseaux
+          label: { fr: Oiseaux }
+    - slug: climat
+      label: { fr: Climat }
+    - slug: ecologie
+      label: { fr: Écologie & biodiversité }
+    - slug: paysages-milieux
+      label: { fr: Paysages & milieux naturels }
+    - slug: energie
+      label: { fr: Énergie }
+
+- slug: technologie
+  label: { fr: Technologie }
+  children:
+    - slug: informatique
+      label: { fr: Informatique & internet }
+      children:
+        - slug: intelligence-artificielle
+          label: { fr: Intelligence artificielle }
+        - slug: cybersecurite
+          label: { fr: Cybersécurité & hackers }
+        - slug: logiciel-libre
+          label: { fr: Logiciel libre }
+    - slug: ingenierie
+      label: { fr: Ingénierie & grands chantiers }
+    - slug: transports
+      label: { fr: Transports }
+      children:
+        - slug: aviation
+          label: { fr: Aviation }
+    - slug: inventions
+      label: { fr: Inventions }
+
+- slug: sante
+  label: { fr: Santé }
+  children:
+    - slug: medecine
+      label: { fr: Médecine }
+    - slug: epidemies
+      label: { fr: Épidémies }
+    - slug: sante-mentale
+      label: { fr: Santé mentale }
+    - slug: nutrition
+      label: { fr: Nutrition }
+
+- slug: religions-croyances
+  label: { fr: Religions & croyances }
+  children:
+    - slug: religions
+      label: { fr: Grandes religions }
+    - slug: mythologies
+      label: { fr: Mythologies }
+    - slug: sectes
+      label: { fr: Sectes & dérives }
+    - slug: esoterisme
+      label: { fr: Ésotérisme & paranormal }
