@@ -13,6 +13,7 @@ La curation reste humaine : le scanner mesure, Claude propose, le mainteneur val
 | 1. Listing des chaînes | `list` | ≈ 1 requête pour 30 vidéos | titre, durée |
 | 2. Filtre durée ≥ 40 min | automatique | 0 | — |
 | 3. Tri par titre | règles `config.yaml` + lecture par Claude (`pending`, `mark`) | 0 | débats, interviews, magazines écartés |
+| 3 bis. Pré-tri HD par miniature | `hd` | **0 requête vers YouTube** (serveur d'images `i.ytimg.com`) | « HD probable » ou non |
 | 4. Fiche de chaque survivant | `details` (goutte-à-goutte) | **3 requêtes par vidéo** (mesuré) | résolution, langue audio, sous-titres manuels, lecture intégrée, date |
 | 5. Classement | `review` puis Claude | 0 | catégories, description, séries |
 
@@ -26,6 +27,15 @@ Mesures du 8 décembre 2026 :
 - **Coût d'une fiche** (`probe`) : 3 requêtes avec l'extraction complète. Les variantes
   allégées (`player_skip`) échouent avec la version actuelle de yt-dlp, et l'option
   `lang=fr` fait disparaître la date de mise en ligne.
+
+- **Miniatures** : la grande miniature (`maxresdefault.jpg`) existe pour les 48 vidéos
+  HD connues et manque pour une vidéo 240p. YouTube ne la génère que pour la HD, par
+  convention non documentée : c'est un pré-tri (« HD probable »), confirmé ensuite par
+  `details`. Une vidéo sans grande miniature n'est pas demandée à YouTube.
+- **Sites parallèles** (Invidious, Piped) étudiés et écartés : une seule instance publique
+  Invidious accepte les appels d'API, ses règles imposent de limiter le trafic automatisé,
+  et elle ne donne ni la langue audio, ni la distinction sous-titres manuels/automatiques,
+  ni l'intégrabilité.
 
 D'où la méthode :
 
@@ -57,7 +67,8 @@ npm run scan -- list --mode general            # 150 dernières vidéos par cha�
 npm run scan -- list --mode nouveautes         # 30 dernières vidéos par chaîne
 npm run scan -- list --channel UCxxxxxxxx      # une seule chaîne
 npm run scan -- pending                        # titres à trier, sans aucune requête
-npm run scan -- mark hors-sujet --reason "débat" <id> <id>…
+npm run scan -- mark hors-sujet --reason "débat" -- <id> <id>…   # « -- » : certains id commencent par « - »
+npm run scan -- hd                             # pré-tri HD par miniature, 0 requête vers YouTube
 npm run scan -- details --minutes 240          # fiches, goutte-à-goutte, 4 h max
 npm run scan -- review                         # candidats qui passent les critères
 npm run scan -- recheck <id>…                  # extraction complète d'une fiche douteuse

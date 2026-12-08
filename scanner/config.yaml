@@ -37,14 +37,40 @@ titles:
     - '\bbande[- ]annonce\b'
     - '\btrailer\b'
   channels:
-    # LCP : émissions politiques et séances
+    # LCP : émissions politiques, séances et auditions
     UCHGFbA0KWBgf6gMbyUCZeCQ:
       - "Lundi C'est Politique"
-      - "Monday's Politics"
+      - "Monday('s| is) Politics"
       - 'Chaque voix compte'
       - 'Every Voice Counts'
       - 'grand oral'
-      - '\b\d{2}/\d{2}/\d{4}\b'
+      - '\b\d{2}/\d{2}/\d{2,4}\b'
+      - 'Questions? (au|to the) gouvernement|Questions to the Government|Q&A Session'
+      - 'auditionn|questioned by|hearing'
+      - 'séance est ouverte|Session is now open'
+      - 'French Conversation|Controversy|Big Debate|Le banquet'
+    # Public Sénat : séances, budget, congrès
+    UCTa1bPArjpvNMgSHAb_pflA:
+      - 'Budget 2027|2027 Budget'
+      - 'Congr(ès|ess) '
+      - 'audition|hearing'
+    # FRANCE 24 : replays et débats
+    UCCCPCZNChQdGa9EkATeye4g:
+      - '^Replay'
+      - 'Parlons-en'
+    # RMC Découverte : divertissement et téléréalité
+    UCrLRbgaZX3LIH3q-kTkPZsQ:
+      - 'TOP MECH?ANIC'
+      - 'XXL FISHING|FISHING XXL|PÊCHE XXL'
+      - 'TRUCKERS|LES ROUTIERS'
+      - 'Vintage Mecanic|Baptiste Foug[eè]re'
+      - '(JUNKYARD|SCRAPYARD) TREASURES|TRÉSORS DE CASSE'
+      - 'Wheeler Dealers'
+    # TV5MONDE : jeux, spectacles, best-of
+    UCJsZHPR1jqKu-soDmKNMBFg:
+      - 'NOUVEAUX BOSS'
+      - "\\| L'opéra"
+      - 'meilleurs moments'
     # TVMonaco : magazines
     UCruc0IJTMxi0aeMLEBBMfTw:
       - 'HOT TRACK'

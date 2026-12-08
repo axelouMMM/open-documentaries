@@ -15,7 +15,9 @@ Ne relance jamais une commande refusée pour cause de blocage, et ne modifie jam
    manifestement pas un documentaire (débat, plateau, entretien, magazine, téléréalité,
    conférence). Chaque titre écarté ici économise une requête. Si un même format revient
    souvent, propose une règle dans `scanner/config.yaml`. Les cas douteux restent en file.
-4. `npm run scan -- details --minutes <minutes>` en arrière-plan (goutte-à-goutte).
+4. `npm run scan -- hd` (pré-tri HD par miniature, aucune requête vers YouTube), puis
+   `npm run scan -- details --minutes <minutes>` en arrière-plan (goutte-à-goutte).
+   Dans `mark`, mettre `--` avant les identifiants (certains commencent par « - »).
 5. `npm run scan -- review`, puis classe chaque candidat :
    - documentaire certain → `data/works/<slug>.yaml` (une œuvre = un travail ;
      les épisodes d'une même série sont regroupés ; description ≤ 400 caractères,

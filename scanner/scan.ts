@@ -22,6 +22,7 @@ const F = {
   listing: join(OUT, 'listing.json'),
   details: join(OUT, 'details.jsonl'),
   log: join(OUT, 'scan.log'),
+  thumbs: join(OUT, 'thumbs.json'),
 };
 
 interface Config {
@@ -173,8 +174,41 @@ async function cmdList(opts: { channel?: string; depth: number; refreshHours: nu
   log(`listing terminé : ${requests} requêtes au total`);
 }
 
+/** Vidéos dont la grande miniature n'existe pas : probablement pas en HD. */
+function sdProbable(): Set<string> {
+  const t = readJson<Record<string, number>>(F.thumbs, {});
+  return new Set(Object.entries(t).filter(([, code]) => code === 404).map(([id]) => id));
+}
+
+/** Ce qu'on ne demande plus à YouTube : déjà connu, ou miniature non HD. */
+const queueKnown = () => new Set([...knownIds(), ...sdProbable()]);
+
+/**
+ * Pré-tri HD sans toucher à YouTube : la grande miniature (maxresdefault) n'est
+ * générée que pour les vidéos HD. Mesuré le 8 décembre 2026 : présente pour 48/48
+ * vidéos HD, absente pour une vidéo 240p. Signal « probable », confirmé ensuite par
+ * « details ». Serveur d'images i.ytimg.com, distinct des serveurs qui nous bloquent.
+ */
+async function cmdHd() {
+  const thumbs = readJson<Record<string, number>>(F.thumbs, {});
+  const { picked } = pickCandidates(allListed(), { known: knownIds(), rules: config.titles, max: Infinity });
+  const todo = picked.filter((v) => thumbs[v.id] === undefined);
+  log(`hd : ${todo.length} miniatures à vérifier`);
+  let hd = 0, sd = 0;
+  for (const [i, v] of todo.entries()) {
+    if (i > 0) await sleep(pauseMs(0.5, 1));
+    const res = await fetch(`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`, { method: 'HEAD' });
+    if (res.status === 429) { log('hd : 429 sur le serveur d\'images, arrêt'); break; }
+    thumbs[v.id] = res.status;
+    if (res.status === 200) hd++; else sd++;
+    if ((i + 1) % 50 === 0) writeJson(F.thumbs, thumbs);
+  }
+  writeJson(F.thumbs, thumbs);
+  log(`hd : ${hd} HD probables, ${sd} sans grande miniature (écartées de « details »)`);
+}
+
 function cmdPending(max: number) {
-  const { picked, skippedByTitle } = pickCandidates(allListed(), { known: knownIds(), rules: config.titles, max });
+  const { picked, skippedByTitle } = pickCandidates(allListed(), { known: queueKnown(), rules: config.titles, max });
   let ch = '';
   for (const v of picked.sort((a, b) => a.channelId.localeCompare(b.channelId))) {
     if (v.channelId !== ch) console.log(`\n== ${channelName((ch = v.channelId))}`);
@@ -190,7 +224,7 @@ function cmdPending(max: number) {
 async function cmdDetails(opts: { minutes: number; max: number }) {
   if (!guard()) return;
   const max = Math.min(opts.max, config.pacing.maxDetailsPerRun);
-  const { picked } = pickCandidates(allListed(), { known: knownIds(), rules: config.titles, max });
+  const { picked } = pickCandidates(allListed(), { known: queueKnown(), rules: config.titles, max });
   const deadline = Date.now() + opts.minutes * 60_000;
   log(`details : ${picked.length} vidéos au programme, ${opts.minutes} min max`);
   let n = 0;
@@ -289,13 +323,13 @@ function cmdStatus() {
   const left = cooldownRemainingMs(t, new Date());
   const seen = Object.values(readJson<Record<string, SeenEntry>>(F.seen, {}));
   const listing = readJson<Listing>(F.listing, { channels: {} });
-  const { picked, skippedByTitle } = pickCandidates(allListed(), { known: knownIds(), rules: config.titles, max: Infinity });
+  const { picked, skippedByTitle } = pickCandidates(allListed(), { known: queueKnown(), rules: config.titles, max: Infinity });
   const perHour = Math.round(3600 / ((config.pacing.detailsPauseSec[0] + config.pacing.detailsPauseSec[1]) / 2 + 3));
   console.log(left > 0 ? `⛔ bloqué jusqu'à ${t.blockedUntil} (${t.reason})` : '✓ pas de blocage en cours');
   console.log(`dernière exécution details : ${t.lastDetailsRunEnd ?? 'jamais'}`);
   console.log(`chaînes listées : ${Object.keys(listing.channels).length}/${channels.length}`);
   console.log(`en attente de détails : ${picked.length} (+ ${skippedByTitle.length} écartées par titre) ≈ ${(picked.length / perHour).toFixed(1)} h au rythme actuel`);
-  console.log(`fiches détaillées en cache : ${readDetails().length}`);
+  console.log(`fiches détaillées en cache : ${readDetails().length} | miniatures non HD écartées : ${sdProbable().size}`);
   const by: Record<string, number> = {};
   for (const e of seen) by[e.s] = (by[e.s] ?? 0) + 1;
   console.log('décisions enregistrées :', by, `| catalogue : ${catalog.works.length} œuvres`);
@@ -329,10 +363,11 @@ switch (cmd) {
   case 'pending': cmdPending(Number(values.max ?? 10_000)); break;
   case 'details': await cmdDetails({ minutes: Number(values.minutes), max: Number(values.max ?? config.pacing.maxDetailsPerRun) }); break;
   case 'probe': await cmdProbe(rest[0]); break;
+  case 'hd': await cmdHd(); break;
   case 'recheck': await cmdRecheck(rest); break;
   case 'review': cmdReview(); break;
   case 'mark': cmdMark(rest[0], values.reason, rest.slice(1)); break;
   case 'status': cmdStatus(); break;
   default:
-    console.log('Commandes : status | list [--mode general|nouveautes] [--channel UC…] | pending | details [--minutes 30] [--max N] | probe <id> | recheck <id…> | review | mark <hors-sujet|doute|attente> --reason "…" <id…>');
+    console.log('Commandes : status | list [--mode general|nouveautes] [--channel UC…] | pending | hd | details [--minutes 30] [--max N] | probe <id> | recheck <id…> | review | mark <hors-sujet|doute|attente> --reason "…" <id…>');
 }
