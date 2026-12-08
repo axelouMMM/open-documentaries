@@ -1,0 +1,20 @@
+title: Serpents tueurs
+description: En Australie, les serpents les plus dangereux sévissent sur terre comme dans les océans ; les toxines de leur venin, redoutables, peuvent aussi servir la médecine.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ reptiles-amphibiens ]
+tags: [ serpents, venin, australie ]
+countries: []
+zones: [ oceanie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: IHfnN0UZVww, title: Serpents Tueurs, durationSec: 2545 }
+      - { id: ifAZND4eX9U, title: Serpents tueurs, durationSec: 2545 }
+    uploadedAt: 2026-04-17
+    views: 378596
+    likes: 3091
+    status: disponible
+    checkedAt: 2026-12-08

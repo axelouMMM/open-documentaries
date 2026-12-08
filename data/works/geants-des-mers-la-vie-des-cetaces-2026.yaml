@@ -1,0 +1,19 @@
+title: "Géants des mers : la vie extraordinaire des cétacés"
+description: "Plongée dans les profondeurs pour écouter les géants des océans : baleines et autres cétacés."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ cetaces ]
+tags: [ baleines, cetaces, oceans ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: C0cdBeXMH6U, durationSec: 2655 }
+    uploadedAt: 2026-06-19
+    views: 39474
+    likes: 365
+    status: disponible
+    checkedAt: 2026-12-08

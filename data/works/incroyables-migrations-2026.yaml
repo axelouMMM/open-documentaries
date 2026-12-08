@@ -1,0 +1,19 @@
+title: Incroyables migrations
+description: "De la baleine à bosse qui guide son petit à travers le Pacifique à la tortue verte qui affronte les requins pour pondre sur sa plage natale : les mères qui risquent tout lors des grandes migrations animales."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ comportement-animal ]
+tags: [ migrations animales, baleine a bosse, tortue verte ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: LCqPrFoQLRQ, durationSec: 2683 }
+    uploadedAt: 2026-05-14
+    views: 100922
+    likes: 554
+    status: disponible
+    checkedAt: 2026-12-08

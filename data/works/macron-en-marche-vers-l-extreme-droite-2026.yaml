@@ -11,6 +11,15 @@ period:
 zones: [ europe ]
 addedAt: 2026-12-08
 versions:
+  - channel: UCEFGCs68E9Vr5te5qZuJsbg
+    language: VF
+    videos:
+      - { id: G43ZVd7wN60, durationSec: 4035 }
+    uploadedAt: 2024-05-30
+    views: 365839
+    likes: 11055
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UCYFI5PGuw_34XaA3SGDkQOQ
     language: VF
     videos:

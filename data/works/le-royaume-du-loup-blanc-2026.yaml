@@ -1,0 +1,19 @@
+title: "Le royaume du loup blanc : la quête"
+description: Dans un monde désolé, des experts s'intègrent à une meute de loups blancs et suivent au plus près leurs chasses et leur vie de famille.
+format: unitaire
+approaches: [ immersion ]
+categories: [ loups, regions-polaires ]
+tags: [ loup arctique, meute ]
+countries: []
+zones: [ poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: XRI_bDs9BuQ, durationSec: 2671 }
+    uploadedAt: 2026-06-12
+    views: 85499
+    likes: 667
+    status: disponible
+    checkedAt: 2026-12-08

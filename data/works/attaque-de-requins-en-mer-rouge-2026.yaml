@@ -1,0 +1,19 @@
+title: Attaque de requins en mer Rouge
+description: Retour sur les attaques de requins survenues dans les stations balnéaires égyptiennes et sur les facteurs biologiques et topographiques qui les expliquent.
+format: unitaire
+approaches: [ enquete ]
+categories: [ requins ]
+tags: [ mer rouge, egypte, attaques de requins ]
+countries: []
+zones: [ afrique, moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: 4EEtjHWnN2U, durationSec: 2675 }
+    uploadedAt: 2026-07-26
+    views: 84628
+    likes: 744
+    status: disponible
+    checkedAt: 2026-12-08

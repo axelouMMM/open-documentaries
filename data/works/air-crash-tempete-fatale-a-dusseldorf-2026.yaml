@@ -1,0 +1,19 @@
+title: "Air Crash : tempête fatale à Düsseldorf"
+description: À l'approche de Düsseldorf, une panne de turbopropulseur provoque un crash mortel. L'enquête cherche à savoir si le défaut est isolé ou systémique.
+format: unitaire
+approaches: [ enquete ]
+categories: [ aviation, accidents-technologiques ]
+tags: [ crash aerien, dusseldorf, enquete accident ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: cg10np2PkqA, durationSec: 2552 }
+    uploadedAt: 2026-01-30
+    views: 459045
+    likes: 2645
+    status: disponible
+    checkedAt: 2026-12-08

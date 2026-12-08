@@ -1,8 +1,8 @@
 title: Les animaux disparus
-description: Comment le T-Rex est-il devenu le roi des dinosaures ? Que sait-on du thylacine, le tigre de Tasmanie déclaré éteint au XXe siècle ? Fouilles et technologies de pointe pour percer les secrets d'espèces disparues.
+description: "Comment le T-Rex est-il devenu le roi des dinosaures ? Que sait-on du thylacine, le tigre de Tasmanie déclaré éteint au XXe siècle, ou du mégalodon, requin géant des océans préhistoriques ? Fouilles et technologies de pointe pour percer les secrets d'espèces disparues."
 format: serie
 approaches: [ vulgarisation ]
-categories: [ paleontologie, dinosaures ]
+categories: [ paleontologie, dinosaures, requins ]
 tags: [ t-rex, dinosaures, tigre de tasmanie, thylacine ]
 countries: []
 zones: [ amerique-du-nord, oceanie ]
@@ -13,8 +13,9 @@ versions:
     videos:
       - { id: XQrrTiFjHSo, title: Les secrets du T-Rex, durationSec: 2675 }
       - { id: I1oMW5Wez5k, title: Les secrets du tigre de Tasmanie, durationSec: 2675 }
+      - { id: cPNkEp_wxiQ, durationSec: 2655 }
     uploadedAt: 2026-08-19
-    views: 95300
-    likes: 826
+    views: 319185
+    likes: 2551
     status: disponible
     checkedAt: 2026-12-08

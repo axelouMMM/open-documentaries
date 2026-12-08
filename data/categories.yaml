@@ -362,6 +362,8 @@
           label: { fr: Rugby }
         - slug: tennis
           label: { fr: Tennis }
+        - slug: basket-ball
+          label: { fr: Basket-ball }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
       children:
@@ -501,6 +503,8 @@
           children:
             - slug: cetaces
               label: { fr: Cétacés }
+            - slug: requins
+              label: { fr: Requins }
         - slug: insectes
           label: { fr: Insectes }
         - slug: oiseaux
@@ -512,6 +516,8 @@
               label: { fr: Félins }
             - slug: ours
               label: { fr: Ours }
+            - slug: loups
+              label: { fr: Loups }
         - slug: animaux-domestiques
           label: { fr: Animaux domestiques }
           children:
@@ -557,6 +563,8 @@
           label: { fr: Déserts }
         - slug: zones-humides
           label: { fr: Zones humides }
+        - slug: regions-polaires
+          label: { fr: Régions polaires }
     - slug: energie
       label: { fr: Énergie }
     - slug: militantisme-ecologiste

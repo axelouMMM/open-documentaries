@@ -36,9 +36,11 @@ versions:
       - { id: PtTJR2fsaEc, title: L'ONU après la guerre froide, durationSec: 3242 }
       - { id: 3ayLcb3-BVQ, title: La vie à l'ère numérique, durationSec: 3133 }
       - { id: oOEUjknlwAs, title: Réduire les gaz à effet de serre, durationSec: 3124 }
+      - { id: ZOaDZ2Vm5-g, durationSec: 3193 }
+      - { id: 6UYrGb4xq0M, durationSec: 3222 }
     uploadedAt: 2023-09-20
-    views: 361609
-    likes: 2775
+    views: 461138
+    likes: 3754
     status: disponible
     checkedAt: 2026-12-08
     missingEpisodes: [ 5 ]

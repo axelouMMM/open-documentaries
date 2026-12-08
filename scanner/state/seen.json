@@ -1,4 +1,11 @@
 {
+ "_-bzW3RvarA": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Quartier Nord : L'espoir du changement - Documentaire | Marseille | Quartiers Nord | 2021",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
  "_-Cky4LLRno": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -25,6 +32,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "The Secret Pro-Russia Nations Inside Europe",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "_HvakZ7bko0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "LES INVISIBLES. ÉPISODE 8 : CÉDRIC QUIGNON-FLEURET, PSYCHOLOGUE DU SPORT",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "_mtyDxOBl0U": {
@@ -97,6 +111,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "-ooeRKtu6Xw": {
+  "s": "hors-sujet",
+  "r": "émission de divertissement (restauration automobile), pas un documentaire",
+  "t": "Découverte de la Jaguar Type E en piteux état",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
  "-p8zA37Gkqg": {
   "s": "hors-sujet",
   "r": "version anglaise sans sous-titres FR manuels (vérifié par l'API captions)",
@@ -118,11 +139,32 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "-tnGvQOx-a8": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 16 | Émission spéciale bilan !",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "-X8r5LxC8zE": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 36 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "017JgweqeC8": {
   "s": "hors-sujet",
   "r": "FRANCE 24 : débat / replay / magazine (titre)",
   "t": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\" • FRANCE 24",
   "c": "UCCCPCZNChQdGa9EkATeye4g",
+  "d": "2026-12-08"
+ },
+ "03L4aa2pkfc": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Martin Luther King et la lutte pour les droits civiques - Quand le monde bascule",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
  "0ClDUriPyZQ": {
@@ -167,6 +209,13 @@
   "c": "UC9gcw8-7IzzaosI4c0KCP0g",
   "d": "2026-12-08"
  },
+ "0N5hVtqcWLg": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 31 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "0o7lVE39_Nw": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -202,6 +251,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "1ML_hkYdyzc": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "Gisèle Pélicot s'exprime pour la première fois à la télévision - La Grande Librairie",
+  "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
+  "d": "2026-12-08"
+ },
  "1nVCW5V_DdA": {
   "s": "hors-sujet",
   "r": "Public Sénat : séance, budget, congrès, débat (titre)",
@@ -228,6 +284,13 @@
   "r": "Public Sénat : séance, budget, congrès, débat (titre)",
   "t": "Presidential Election: Youth Challenge the Candidates",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "2APbd_boPB4": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "La fin des Trente Glorieuses - Quand le monde bascule | Documentaire | France | Economie | Histoire",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
  "2cjcMTFHDIo": {
@@ -307,6 +370,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "4Iftm9viEvI": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 25 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "4j0pCc1cEdU": {
   "s": "hors-sujet",
   "r": "doublon VIDOC (même film déjà retenu)",
@@ -384,6 +454,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "60a9wjXeuew": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "[REPLAY-01/09/2023] Revivez le lancement officiel de TVMonaco : édition spéciale !",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "627xyITvQ7c": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -396,6 +473,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Undercover in North Korea: a rare investigation",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "685Hj0nnn9g": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 34 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "68Z-q7VqWJo": {
@@ -433,6 +517,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "6mQZKAhZ-YQ": {
+  "s": "doute",
+  "r": "Cash Investigation : version intégrale plus longue d'une émission déjà au catalogue sur la même chaîne (Cash Impact inclus ?)",
+  "t": "Cash investigation - Implants : tous cobayes ? (Intégrale)",
+  "c": "UC9gcw8-7IzzaosI4c0KCP0g",
+  "d": "2026-12-08"
+ },
  "6TD7igtX0CA": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -468,11 +559,46 @@
   "c": "UCCCPCZNChQdGa9EkATeye4g",
   "d": "2026-12-08"
  },
+ "7YZfsh9YGU0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 8 | La Roca Team déroule !",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "8Ab8aWdIL5g": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "MAM JAITEH : LA FORCE TRANQUILLE DE LA ROCA TEAM DANS ROCA SPHÈRE 🏀 ÉPISODE 18",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "8CJxfAh4JUI": {
   "s": "hors-sujet",
   "r": "concert / conférence (titre)",
   "t": "Aya Nakamura : son concert au Stade de France en intégralité !",
   "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
+  "d": "2026-12-08"
+ },
+ "8jaHDOowiA4": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ÉPISODE 1 : FERXEL FOURGON, SPEAKER DE LA ROCA TEAM",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "8luPFHAxahw": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 19 | Le coup de blues",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "8TMamQmQ-eA": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ÉPISODE 6 : FRÉDÉRIC VALÈRE, ORTHODONTISTE",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "8WvrNv9GjMI": {
@@ -489,11 +615,32 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "9-xfKsoaKF0": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Mai 68: « Il est interdit d'interdire ! » - Quand le monde bascule (Documentaire en Français)",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "9BQSnTXoujg": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "CÉRÉMONIE DU PRIX DE L'INVENTEUR EUROPÉEN 2019",
+  "c": "UCjcb1y2tnESxL19A2OX_APA",
+  "d": "2026-12-08"
+ },
  "9F3JZPE9XMM": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
   "t": "AGAINST THE \"LICENSE TO KILL,\" A UNITED FRONT IS VITAL",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "9koGHS1VLnw": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 12",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "9ml3X5yY8kw": {
@@ -503,11 +650,32 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "9o9mUgdvyZM": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 28 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "A11O6g-OTZ4": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Menace sur nos forêts françaises (Intégrale) - Sur le front avec Hugo Clément",
+  "c": "UClGvEUx13urexHOyrGpAqMA",
+  "d": "2026-12-08"
+ },
  "a3I370_AsqA": {
   "s": "attente",
   "r": "même format qu'un doute en cours (Grande Galerie / ovnis)",
   "t": "Comment transformer sa vie en œuvre d’art ? (Olivia Ruiz et Sophie Calle) | LA GRANDE GALERIE | TV5",
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
+  "d": "2026-12-08"
+ },
+ "a4YIzLB0KZs": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 5 | La Roca Team peu convaincante",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "aAVOb_ENAIo": {
@@ -566,6 +734,20 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "awA1Oxw-j34": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "L'ACTU : LA RETRO 2024 ✨",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "AzNFCCGVcn0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 7 | Monaco en démonstration !",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "b5JlAK6jqZ4": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -580,11 +762,25 @@
   "c": "UC51DMpUES0tF9PerWW2we8A",
   "d": "2026-12-08"
  },
+ "Bc5OTVDLF9E": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "Parlons discrimination(s) - Avec Emilie Tran Nguyen, Histoires Crépues et Morgan Noam",
+  "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
+  "d": "2026-12-08"
+ },
  "bef6BBmRAP8": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
   "t": "WILDFIRES, CLIMATE CHANGE: ARE OUR FORESTS GOING TO DISAPPEAR?",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "BGeZeSdnRrc": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Sur le front des dauphins avec Hugo Clément (Intégrale) - Sur le front avec Hugo Clément",
+  "c": "UClGvEUx13urexHOyrGpAqMA",
   "d": "2026-12-08"
  },
  "bHPbCRq1Mq8": {
@@ -615,11 +811,25 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "BxpD1wHvu9Y": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 10 | Une semaine mitigée",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "By8zF3DkN_A": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Ils tentent d’échapper aux gendarmes avec une voiture volée | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "c4aRMjkhmT4": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "Revivez la cérémonie de remise des Prix de l’Inventeur Européen 2018 - Science & Vie TV",
+  "c": "UCjcb1y2tnESxL19A2OX_APA",
   "d": "2026-12-08"
  },
  "C4FcrrKVQa0": {
@@ -634,6 +844,13 @@
   "r": "moitié du film Dans l'ombre du tyrannosaure, déjà retenu en version complète",
   "t": "Tarbosaurus, le cousin du Tyrannosaure - Documentaire Dinosaure en Français | Partie 1",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "ccQKiMywcJw": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 23 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "cFOmdkCtqwo": {
@@ -671,11 +888,25 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "ClmblW2xJyM": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "[Facebook LIVE] Les trous noirs - Science & Vie TV",
+  "c": "UCjcb1y2tnESxL19A2OX_APA",
+  "d": "2026-12-08"
+ },
  "CmHsAtX-Kt8": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Germany: the North Sea's Forgotten Islands",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "Cp0wJX4B2Hk": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 17 | Monaco sur un nuage",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "cpgYC51IxSU": {
@@ -699,6 +930,13 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "CPXy0_0eDYA": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "Animal Fight Club | Batailles de pouvoir | Episode complet",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
  "cwftRjkJZTo": {
   "s": "hors-sujet",
   "r": "Public Sénat : séance, budget, congrès, débat (titre)",
@@ -711,6 +949,20 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Policiers corrompus : des données confidentielles vendues aux trafiquants | ZONE INTERDITE | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "D0YsD0MiX5s": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Sur le front des glaciers avec Hugo Clément (Intégrale) - Sur le front avec Hugo Clément",
+  "c": "UClGvEUx13urexHOyrGpAqMA",
+  "d": "2026-12-08"
+ },
+ "d2-0j9QqdVs": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "BILAN DE LA SAISON AVEC OLEKSIY YEFIMOV I ROCA SPHÈRE 🏀 ÉPISODE 20",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "ddgOcw4UnFI": {
@@ -732,6 +984,13 @@
   "r": "série « Le paranormal » en deux parties : la 1re (36 min) est sous le seuil de 40 min, la 2de seule ferait une œuvre incomplète",
   "t": "Le Paranormal - 2ème partie - Documentaire complet - TM",
   "c": "UC51DMpUES0tF9PerWW2we8A",
+  "d": "2026-12-08"
+ },
+ "dkceAmV0ruo": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "Le concert de Philippe Katerine au Zenith de Paris - le Zouzou tour",
+  "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
   "d": "2026-12-08"
  },
  "DMPPYBCcscI": {
@@ -762,6 +1021,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "DucaufjqqvQ": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Au rythme de la vie calabraise - Fiumara | Documentaire | Italie | Voyage | 2021",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
  "Dw1hu36W_GQ": {
   "s": "attente",
   "r": "extrait (~45 min) d'une enquête Cash plus longue — décision sur les extraits",
@@ -776,10 +1042,31 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "DY-Ppn5HMEU": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 29 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "e_Xh5ALOen4": {
   "s": "hors-sujet",
   "r": "doublon VIDOC (même film déjà retenu)",
   "t": "L'APPEL DU 18 JUIN 🎙️ Les 24 heures qui ont tout changé 🪖 Documentaire complet en Français 🇫🇷",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "e0hKdmLllRI": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 3 | L'Euroleague est de retour !",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "E0R3SIUaRPs": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "Irezumi l'art japonais du tatouage - Le Japon (Documentaire en Français)",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
@@ -809,6 +1096,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Trafics, violences : la police traque les dealers de la Gare du Nord | ENQUÊTE EXCLUSIVE | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "e91KsGOQdjU": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 13 | Gérer ses émotions",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "e9AwcKVYaL8": {
@@ -844,6 +1138,13 @@
   "r": "même format qu'un doute en cours (Grande Galerie / ovnis)",
   "t": "Ovnis, enquêtes inédites | Les Expérimentateurs (Partie 1) | Episode complet",
   "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
+ "eoz9H5fBlRQ": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 7",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "eSFL5hefNww": {
@@ -930,11 +1231,25 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "FbuZU7QUCSA": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 22 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "FdTb4roxKD0": {
   "s": "hors-sujet",
   "r": "interview / jeu de rôle (titre)",
   "t": "Loi sur les manifs : le Parlement européen s’affronte (jeu de rôle) | EUROPARTIE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "FeFbamQb8PU": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 20 | Monaco dans le doute",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "FFaMUiHXvQM": {
@@ -970,6 +1285,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Maltraités par leurs parents, ils sont obligés de les aider | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "fzh2Q5gj0kE": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Sur le front de l'Amazonie avec Hugo Clément (Intégrale) - Sur le front avec Hugo Clément",
+  "c": "UClGvEUx13urexHOyrGpAqMA",
   "d": "2026-12-08"
  },
  "GA4a3Bk6oV0": {
@@ -1028,11 +1350,32 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "gqYsmpEZdyM": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "La guerre du Golfe - Quand le monde bascule (Documentaire en Français)",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "GRvNZ5OqQac": {
+  "s": "doute",
+  "r": "Cash Investigation : version intégrale plus longue d'une émission déjà au catalogue sur la même chaîne (Cash Impact inclus ?)",
+  "t": "Cash investigation - Pêche industrielle : gros poissons en eaux troubles (Intégrale)",
+  "c": "UC9gcw8-7IzzaosI4c0KCP0g",
+  "d": "2026-12-08"
+ },
  "Guc6FZ-rTKc": {
   "s": "attente",
   "r": "magazine multi-sujets : en attente de la décision sur les magazines",
   "t": "Dubaï, Las Vegas, Himalaya : Quand leurs vies basculent",
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
+  "d": "2026-12-08"
+ },
+ "h0mDvClvFlM": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 11 | Monaco relancée",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "H4ruJZ3SVGM": {
@@ -1056,11 +1399,25 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "hfeH4XYKEy8": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 10",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "HgnL7Hdnct8": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Reunion Island: a Dangerous Paradise Under GANG Rule",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "HjvsCeH-ISQ": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "Blackpink, Pharrel Williams, Angèle... Le Gala des Pièces jaunes 2023 en intégralité",
+  "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
   "d": "2026-12-08"
  },
  "hkECbrB80rY": {
@@ -1070,11 +1427,25 @@
   "c": "UC51DMpUES0tF9PerWW2we8A",
   "d": "2026-12-08"
  },
+ "HkH_Kivn0CY": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "\"J'AI CONFIANCE EN MON ÉQUIPE\" : JORDAN LOYD DANS ROCA SPHÈRE 🏀 ÉPISODE 14",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "hSx_3Jd8WqI": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "American Rangers: On the Track of Dangerous Outlaws",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "HUq21DjmyF0": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Le traité de Rome - Quand le monde bascule (Documentaire en Français)",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
  "hVpXGqYaMx8": {
@@ -1154,6 +1525,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "Iv9icf-0wJ4": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "La face cachée du recyclage (Intégrale) - Sur le front avec Hugo Clément",
+  "c": "UClGvEUx13urexHOyrGpAqMA",
+  "d": "2026-12-08"
+ },
  "IZ72s-i8q_Q": {
   "s": "hors-sujet",
   "r": "LCP : séance, audition, émission politique (titre)",
@@ -1166,6 +1544,13 @@
   "r": "FRANCE 24 : débat / replay / magazine (titre)",
   "t": "Guerre en Ukraine, tractations en Israël, Législatives anticipées en Espagne • FRANCE 24",
   "c": "UCCCPCZNChQdGa9EkATeye4g",
+  "d": "2026-12-08"
+ },
+ "J0HNYoJgpbI": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 5",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "jI_u65d1t3A": {
@@ -1280,11 +1665,32 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "km8Y502k5Hg": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Crise des missiles de Cuba - Quand le monde bascule (Documentaire en Français)",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
  "kn6sCqjbLx0": {
   "s": "hors-sujet",
   "r": "émission de plateau / entretien / débat",
   "t": "CYBERATTAQUES : la nouvelle GUERRE qui vise la France | Mondialités | OFF",
   "c": "UCEFGCs68E9Vr5te5qZuJsbg",
+  "d": "2026-12-08"
+ },
+ "KnCrhfYp3uI": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "Animal Fight Club | De l'Afrique à l'Australie | Programme complet",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
+ "koAHpzMyxVw": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 38 | Édition Spéciale",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "kOe_cHB_fQ0": {
@@ -1306,6 +1712,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "India: The dark side of a mica mining",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "ktm0bZV1ux0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 9 | Revenir sur de bons rails",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "KVqPw8Sj2MQ": {
@@ -1364,6 +1777,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "ldfrMjPsXmQ": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 27 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "lgFFPhtR4Y0": {
   "s": "attente",
   "r": "extrait (~45 min) d'une enquête Cash plus longue — décision sur les extraits",
@@ -1406,6 +1826,34 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "LPEWjYZDBCM": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "LES INVISIBLES. ÉPISODE 11 : ANTHONY CHRISTOPHE, ANALYSTE VIDÉO DE BASKET 3X3",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "LR7yqQ9Q9ic": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 35 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "lsaLPVUXADU": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 26 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "LSc1v6jkAfU": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "Ça Matche : le Best Of 2024. Partie 1",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "LsHckbN2nB0": {
   "s": "doute",
   "r": "Blast, 62 min sur l'extrême droite : entretien ou documentaire ?",
@@ -1432,6 +1880,13 @@
   "r": "extrait (~45 min) d'une enquête Cash plus longue — décision sur les extraits",
   "t": "Les dessous derrière le succès de Free - Cash investigation",
   "c": "UC9gcw8-7IzzaosI4c0KCP0g",
+  "d": "2026-12-08"
+ },
+ "lxZNdxzLpko": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "DONATAS MOTIEJUNAS : LE ROC DE MONACO DANS ROCA SPHÈRE 🏀 ÉPISODE 6",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "M52A1Uz322o": {
@@ -1474,6 +1929,13 @@
   "r": "reprise exacte (même durée à la seconde) d'un film déjà au catalogue sur une autre chaîne",
   "t": "🇮🇱🇵🇸 Israël-Palestine : Les Origines du Choc",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "mKPbUADn5Q4": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 37 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "mobsGOvpbOU": {
@@ -1581,6 +2043,20 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "NXeY0buT1nU": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 6 | Une semaine d'enfer attend la Roca Team !",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "Nxlz4G0eqjM": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "FIGHT AIDS CUP 2024 🏆⚽️",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "o_5qSBs1brw": {
   "s": "hors-sujet",
   "r": "émission de plateau / entretien / débat",
@@ -1628,6 +2104,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Trafic de dr*gue : les gendarmes traquent un suspect venu d’Espagne | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "oMtGOZRdYVw": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 17",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "oRDRDzlnxuw": {
@@ -1742,11 +2225,25 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "pG77i03C2y0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 13",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "picmrGYPjIo": {
   "s": "hors-sujet",
   "r": "LCP : séance, audition, émission politique (titre)",
   "t": "Faut-il revenir aux classiques pour comprendre notre époque ? | Le banquet",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "pOEbAFZ8SU4": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "LES INVISIBLES. ÉPISODE 10 : SÉVERINE OLIVIÉ, NUTRITIONNISTE DU SPORT",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "poUrKX3kY7s": {
@@ -1784,6 +2281,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "Q_-VT_oQHO0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "Ça Matche : le Best Of 2024. Partie 2",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "q_OaxiWnVqM": {
   "s": "hors-sujet",
   "r": "émission de télé-réalité mécanique (Trésors de casse)",
@@ -1810,6 +2314,13 @@
   "r": "doublon VIDOC (même film déjà retenu)",
   "t": "ZONES D'OMBRE 👤 en immersion avec la justice française ⚖️ | Documentaire complet en Français 🇫🇷",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "qA4TMIn9j6o": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 12 | Une semaine parfaite",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "QElDpkbmQUI": {
@@ -1868,6 +2379,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "QOjRoIgsFuE": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "MATTHEW STRAZEL : FUTUR MVP ? 🏀 ROCA SPHÈRE I ÉPISODE 9",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "qtiV8sxCImM": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -1903,6 +2421,27 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "qzuduZpb7OU": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "CÉLÉBRONS LA JOURNÉE DE LA TERRE",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
+ "r4IMz20h_Yo": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "« EXPLOSION DE LA DÉLINQUANCE » : fantasme médiatique ? 🎙️ Sébastian Roché, chercheur",
+  "c": "UCEFGCs68E9Vr5te5qZuJsbg",
+  "d": "2026-12-08"
+ },
+ "R6MAmIMwdRI": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 1 | Jaron Blossomgame : « La Supercoupe, un titre précieux »",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "rbGga2ZZabs": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1924,11 +2463,25 @@
   "c": "UC38MST1QfDAypgrjjr6FPBw",
   "d": "2026-12-08"
  },
+ "rHdL_1j9DQM": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Le nouveau voyage d'Ulysse - L'énergie le défi | Documentaire | France | Ecologie",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
  "RmyN_br63TE": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Jusqu’à 28 000 € la semaine : le luxe bouscule les traditions en Corse | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "RRNdugbRp8g": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "OBJECTIF : MARS - Le premier podcast National Geographic",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
   "d": "2026-12-08"
  },
  "rteZ0PxvmEc": {
@@ -1959,6 +2512,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "S21Uwr9rH1k": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 32 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "sC3cnNVcpqY": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1978,6 +2538,13 @@
   "r": "reprise exacte (même durée à la seconde) d'un film déjà au catalogue sur une autre chaîne",
   "t": "Paris sous l'Occupation : les secrets de l’espionnage Nazi",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "SfR_BqyzXt0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 2 | Laurent Sciarra analyse le nouvel effectif de Monaco",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "SgGW1feo3qI": {
@@ -2015,11 +2582,39 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "Sq6yH9U4iwk": {
+  "s": "doute",
+  "r": "Les Fossoyeurs (France TV) : adaptation du livre de Victor Castanet, fiction ou documentaire ? à vérifier",
+  "t": "Les fossoyeurs : l'enquête coup de poing sur les Ehpad Orpéa – Partie 1",
+  "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
+  "d": "2026-12-08"
+ },
+ "SrgO18gT8uc": {
+  "s": "hors-sujet",
+  "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
+  "t": "L’année vue par… les sciences - Leçon de clôture par Hubert Reeves  - Science & Vie TV",
+  "c": "UCjcb1y2tnESxL19A2OX_APA",
+  "d": "2026-12-08"
+ },
  "SSK8az-B3qo": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Argentina: Driving the Most Dangerous Roads",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "SsYhsD_JaY0": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "L'URSS après Staline - Quand le monde bascule | Documentaire | Histoire | URSS | 2021",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "SUiZvK8PAFM": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "Émilie Sonvico vs Mahjouba Oubtil : Championnat du monde IBA 2026 | TVMONACO",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "sZCKhm0WujY": {
@@ -2050,11 +2645,32 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "T7SeHcO0lj8": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Hiroshima et Nagasaki - Quand le monde bascule | Documentaire | Histoire | Japon | 2021",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "T8PLuMKapiE": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 30 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "tBkd801irL4": {
   "s": "doute",
   "r": "Afghanistan : même accroche que 0a2QwFnFBX4 (version longue ou autre film ?)",
   "t": "Soldats français en Afghanistan : sont-ils tombés pour rien ?",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "TedGLRiWP08": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "Requins cannibales | Saison 1 Épisode 1 | Programme complet",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
   "d": "2026-12-08"
  },
  "TfNEZVTvnp8": {
@@ -2190,6 +2806,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "UNX96Y6qkYY": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 16",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "uO_YleHVGls": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -2218,11 +2841,32 @@
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
   "d": "2026-12-08"
  },
+ "uwMhJ4nmCUc": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "CÉRÉMONIE D'HOMMAGE AUX VICTIMES DE L'ATTENTAT DE NICE",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "UX9eZJa2RpA": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 33 |",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
  "v18NluSeudI": {
   "s": "hors-sujet",
   "r": "émission de plateau / entretien / débat",
   "t": "Présidentielle : pourquoi les favoris perdent du terrain",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "V7hbQG61cTw": {
+  "s": "doute",
+  "r": "programme sans description, nature non identifiée (documentaire ou divertissement ?)",
+  "t": "Dead By Dawn | Saison 1 Épisode 1 | La colline a des yeux (épisode complet)",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
   "d": "2026-12-08"
  },
  "v8ECaUU5vRc": {
@@ -2265,6 +2909,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Welsh, maroilles, carbonades : pourquoi les estaminets cartonnent | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "VnJ9NGsxsjM": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 14 | Une semaine positive !",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "vS_TwqWGwWA": {
@@ -2351,6 +3002,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "WGqtjbfIQUw": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "Bataille de Dunkerque: opération Dynamo - Documentaire en Français (Guerre)",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
  "WGRkJvtDY0M": {
   "s": "hors-sujet",
   "r": "version anglaise sans sous-titres FR manuels (vérifié par l'API captions)",
@@ -2358,11 +3016,32 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "WKMSFjihBgk": {
+  "s": "hors-sujet",
+  "r": "émission de divertissement (restauration automobile), pas un documentaire",
+  "t": "Le moteur exceptionnel de la Jaguar Type E",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
  "Wnd64gX4SxA": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
   "t": "ISRAEL IS THE LEAST JEWISH COUNTRY IN THE WORLD",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "wTpvjKXE0NE": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 19",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "wTtVrKW9BMg": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 21 | Monaco dans la tourmente",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
  "wVLc1Jk8AUg": {
@@ -2393,6 +3072,13 @@
   "c": "UC9gcw8-7IzzaosI4c0KCP0g",
   "d": "2026-12-08"
  },
+ "wZT3drAYIzo": {
+  "s": "doute",
+  "r": "Cash Investigation : version intégrale plus longue d'une émission déjà au catalogue sur la même chaîne (Cash Impact inclus ?)",
+  "t": "Cash investigation  - Plastique : la grande intox (Intégrale)",
+  "c": "UC9gcw8-7IzzaosI4c0KCP0g",
+  "d": "2026-12-08"
+ },
  "WzvnObuL_z8": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -2405,6 +3091,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "'Ndrangheta: The Billion-Dollar Cocaine Syndicate",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "xeEDmhrEoRc": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "Animal Fight Club | Programme complet",
+  "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
   "d": "2026-12-08"
  },
  "XezsGViijd0": {
@@ -2484,6 +3177,13 @@
   "c": "UCCCPCZNChQdGa9EkATeye4g",
   "d": "2026-12-08"
  },
+ "yEyGp-3t8T4": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "L’alternance et les années Mitterrand - Quand le monde bascule (Documentaire en Français)",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
  "YgQb_ohSeL4": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -2540,6 +3240,27 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "YRKB2EWCxa0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ELIE OKOBO DANS ROCA SPHÈRE 🏀 ÉPISODE 1",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "YsCLSQ7E3NU": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE 🏀 ÉPISODE 11",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "YSnGm9lrNow": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
+  "t": "Le printemps de Prague - Quand le monde bascule | Documentaire | Histoire | Guerre | 2021",
+  "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
  "yUkc0C5yAP4": {
   "s": "hors-sujet",
   "r": "doublon VIDOC (autre mise en ligne du même épisode de Quand le monde bascule)",
@@ -2580,6 +3301,34 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Côte d'Azur : ils ont 3 millions d'euros pour trouver la maison idéale | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "zjpJQmVXKL0": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "LES INVISIBLES. EPISODE 9 : RÉMY CHARPENTIER, MEETING MANAGER DU MEETING HERCULIS",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "zJsinHE0J0Y": {
+  "s": "doute",
+  "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
+  "t": "Animaux menacés : tout pour les sauver (Intégrale)",
+  "c": "UClGvEUx13urexHOyrGpAqMA",
+  "d": "2026-12-08"
+ },
+ "zMQJa95St24": {
+  "s": "hors-sujet",
+  "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
+  "t": "ROCA SPHÈRE – Saison 2 Épisode 4 | Deux déplacements, deux victoires",
+  "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "zTuwZ1m4jo8": {
+  "s": "doute",
+  "r": "Les Fossoyeurs (France TV) : adaptation du livre de Victor Castanet, fiction ou documentaire ? à vérifier",
+  "t": "Les fossoyeurs : l'enquête coup de poing sur les Ehpad Orpéa – Partie 2",
+  "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
   "d": "2026-12-08"
  },
  "zXu1VfMy2GI": {
