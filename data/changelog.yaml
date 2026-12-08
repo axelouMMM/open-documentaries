@@ -1,5 +1,77 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — LCP Assemblée nationale (documentaires ; séances et débats écartés)
+  works:
+    - moi-diplomate-le-monde-de-francois-hollande-2025
+    - 49-3-histoire-et-enjeux-de-la-ve-republique-2025
+    - 9-ans-et-9-mois-2024
+    - adolfo-kaminsky-le-faussaire-libre-2026
+    - america-first-le-complot-nazi-2024
+    - audiovisuel-public-les-secrets-d-une-commission-2026
+    - avortement-aux-etats-unis-la-grande-fracture-2026
+    - calais-douvres-l-exil-sans-fin-2024
+    - cannabis-en-france-repression-ou-legalisation-quel-avenir-2025
+    - ces-mathematiciens-qui-firent-plier-le-kremlin-2025
+    - chene-de-vie-l-amour-aux-temps-du-cancer-2025
+    - citoyennes-2026
+    - climat-mon-cerveau-fait-l-autruche-2026
+    - de-gaulle-versus-churchill-memoires-de-guerre-guerres-des-2025
+    - au-nom-de-la-science-la-recherche-sur-l-2025
+    - extreme-droite-la-nouvelle-garde-2024
+    - fin-de-vie-les-dix-ans-qui-ont-change-2026
+    - francois-mitterrand-une-autre-vie-possible-2026
+    - generation-2008-qui-seront-ils-demain-episode-2-2021
+    - inceste-du-silence-a-la-loi-2026
+    - iran-les-visages-de-la-colere-2026
+    - ils-m-ont-jamais-lache-jeunes-de-quartiers-et-2024
+    - l-audience-dans-les-coulisses-de-la-justice-d-2024
+    - l-irreparable-1995-le-discours-du-vel-d-hiv-2025
+    - la-troisieme-chambre-de-la-republique-le-cese-2024
+    - la-vallee-de-l-arsenic-le-scandale-sanitaire-oublie-2026
+    - lcp-20-ans-en-quete-d-utilite-publique-2020
+    - le-dilemme-d-hippocrate-2026
+    - legislatives-2022-chronique-d-une-recomposition-politique-2022
+    - legislatives-2024-chronique-d-une-folle-campagne-2024
+    - les-armes-secretes-de-poutine-partie-2-les-armes-2026
+    - les-combats-meconnus-de-simone-veil-2025
+    - les-echappees-de-kaboul-2026
+    - les-maitres-du-monde-l-europe-face-aux-geants-2024
+    - les-presidents-et-l-amerique-2026
+    - mai-juin-1940-les-30-jours-qui-ont-conduit-2026
+    - maires-ruraux-a-l-epreuve-du-reel-d-un-2026
+    - mamans-solos-les-oubliees-de-la-republique-2024
+    - marius-et-le-bruit-des-vagues-2026
+    - mussolini-le-premier-fasciste-2026
+    - notices-rouges-la-face-cachee-d-interpol-2026
+    - paul-reynaud-l-homme-qui-a-fait-de-gaulle-2026
+    - petites-phrases-grandes-consequences-la-gauche-contre-le-peuple-2021
+    - presidentielle-2022-des-deputes-dans-une-campagne-pas-comme-2022
+    - primaires-une-machine-a-perdre-2026
+    - qui-controle-vraiment-le-prix-de-l-electricite-2025
+    - robert-badinter-les-combats-que-vous-ne-connaissez-pas-2025
+    - rwanda-a-la-poursuite-des-genocidaires-2023
+    - s-en-aller-2024
+    - syrie-apres-la-chute-de-bachar-al-assad-retour-2026
+    - une-chambre-a-elle-2026
+    - une-histoire-du-divorce-2026
+    - une-maison-a-budapest-2026
+    - vendredi-noir-13-novembre-2015-2025
+    - vladimir-jankelevitch-penser-la-vie-2025
+    - justice-en-france-audience-du-juge-des-tutelles-une-2026
+    - justice-en-france-lutter-contre-le-trafic-de-drogue-2026
+- date: 2026-12-08
+  type: scan
+  text: Scan par l'API officielle — BLAST (reportages ; entretiens et débats écartés)
+  works:
+    - marwan-barghouti-portrait-de-l-ennemi-n-1-d-2026
+    - un-voilier-contre-israel-les-images-jamais-diffusees-du-2026
+    - bons-baisers-de-bosnie-2023
+    - filmer-la-destruction-d-un-peuple-temoigner-de-gaza-2025
+    - entre-la-turquie-et-la-syrie-post-assad-quel-2025
+    - elevage-intensif-la-guerre-du-saumon-est-declaree-2023
+    - blast-comme-vous-ne-l-avez-jamais-vu-dans-2025
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — imineo Documentaires (listage complet)
   works:
     - 100-kilometres-au-sud-de-mai-68-2025
