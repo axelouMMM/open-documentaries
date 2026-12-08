@@ -1,0 +1,19 @@
+title: Wow
+description: Un classique signé Claude Jutra. Ce documentaire sur la jeunesse québécoise de la fin des années 1960 raconte les rêves et les préoccupations de trois filles et de six garçons. La drogue, l'amour, le sexe, la liberté, l'autorité et les conflits sociaux alimentent leur conversation.
+format: unitaire
+approaches: [ immersion ]
+categories: [ jeunesse ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: HYDiDHiTdJk, durationSec: 5688 }
+    uploadedAt: 2014-01-15
+    views: 40370
+    likes: 189
+    status: disponible
+    checkedAt: 2026-12-08

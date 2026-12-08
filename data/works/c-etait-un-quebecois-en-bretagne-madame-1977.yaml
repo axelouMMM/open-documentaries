@@ -1,0 +1,19 @@
+title: C'était un Québécois en Bretagne, Madame!
+description: Long métrage documentaire sur Hauris Lalancette, un Québécois originaire de l'Abitibi, qui voyage et établit des parallèles surprenants entre deux coins de pays que l'on considère comme démunis et laissés pour compte.
+format: unitaire
+approaches: [ portrait ]
+categories: [ monde-rural, agriculture-alimentation ]
+tags: []
+countries: []
+zones: [ amerique-du-nord, europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: UEF9dhLIdQ4, durationSec: 3453 }
+    uploadedAt: 2021-08-24
+    views: 11137
+    likes: 125
+    status: disponible
+    checkedAt: 2026-12-08

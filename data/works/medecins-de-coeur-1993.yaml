@@ -1,0 +1,19 @@
+title: Médecins de coeur
+description: "Documentaire sur le sida mettant en vedette le Dr. Réjean Thomas, fondateur et président de la Clinique médicale l'Actuel. Un essai profondément humain qui donne un autre point de vue : celui d'omnipraticiens, de chercheurs, de spécialistes en éthique, de philosophes et d'humanistes."
+format: unitaire
+approaches: [ portrait ]
+categories: [ vih-sida ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: WyyGu-HGK0Q, durationSec: 6770 }
+    uploadedAt: 2014-05-21
+    views: 3135
+    likes: 21
+    status: disponible
+    checkedAt: 2026-12-08

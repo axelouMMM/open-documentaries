@@ -1,0 +1,19 @@
+title: Le mouton noir
+description: Véritable chronique d'une année qui s'annonçait capitale dans l'histoire du Québec et du Canada, ce long métrage documentaire se penche sur l'après-Meech en convoquant certains personnages publics et historiques. Une œuvre qui incite à la réflexion politique.
+format: unitaire
+approaches: [ enquete ]
+categories: [ politique, partis-politiques ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: rarPi7s3qQ4, durationSec: 13866 }
+    uploadedAt: 2015-07-07
+    views: 19889
+    likes: 147
+    status: disponible
+    checkedAt: 2026-12-08

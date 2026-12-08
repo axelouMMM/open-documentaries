@@ -1,0 +1,19 @@
+title: Jeunesses musicales
+description: Documentaire sur Jeunesses musicales du Canada, un mouvement qui a débuté de l’autre côté de l’Atlantique, en Belgique, puis en France, et qui a pour idéal de faire comprendre et aimer la musique classique aux jeunes.
+format: unitaire
+approaches: [ immersion ]
+categories: [ classique-opera, education ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: eSiNUmHsfDU, durationSec: 2603 }
+    uploadedAt: 2019-12-11
+    views: 940
+    likes: 24
+    status: disponible
+    checkedAt: 2026-12-08

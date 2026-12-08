@@ -1,0 +1,19 @@
+title: Un royaume vous attend
+description: Long métrage documentaire sur l’Abitibi agricole. Ce film est un véritable plaidoyer pour la terre et pour un genre de vie plus humain en face d'une société devenue froide et insensible.
+format: unitaire
+approaches: [ immersion ]
+categories: [ monde-rural, agriculture-alimentation ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: ghMlBbcOJC0, durationSec: 6603 }
+    uploadedAt: 2022-01-26
+    views: 59316
+    likes: 421
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Le règne du jour
+description: Documentaire qui suit le couple Tremblay de l'Isle-aux-Coudres dans son périple en France à la recherche des ancêtres d'Alexis. On reconnaît les personnages de Pierre Perrault, choisis pour leur richesse intérieure et leur foi en certaines valeurs.
+format: unitaire
+approaches: [ immersion ]
+categories: [ famille, monde-rural ]
+tags: []
+countries: []
+zones: [ amerique-du-nord, europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: GvJ5TeGPZR4, durationSec: 7109 }
+    uploadedAt: 2021-12-08
+    views: 30510
+    likes: 248
+    status: disponible
+    checkedAt: 2026-12-08

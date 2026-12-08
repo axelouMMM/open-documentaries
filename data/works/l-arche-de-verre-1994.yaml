@@ -1,0 +1,19 @@
+title: L'arche de verre
+description: Documentaire sur le Biodôme de Montréal, créé de toutes pièces par une jeune équipe de scientifiques multidisciplinaires et passionnés. À travers nos documentaires, fictions et films d'animation, nous racontons le monde d'un point de vue canadien.
+format: unitaire
+approaches: [ immersion ]
+categories: [ zoos-conservation ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: EDTatqhy-EQ, durationSec: 5374 }
+    uploadedAt: 2019-07-24
+    views: 1836
+    likes: 36
+    status: disponible
+    checkedAt: 2026-12-08

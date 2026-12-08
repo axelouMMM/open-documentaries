@@ -1,0 +1,19 @@
+title: "RiP : remix manifesto"
+description: Ce long métrage documentaire fouille les complexités de la notion de propriété intellectuelle à l’ère du partage de fichiers pair-à-pair. Le cinéaste militant du Web Brett Gaylor interroge des acteurs importants du débat, dont le roi des collages musicaux de Pittsburgh, Girl Talk.
+format: unitaire
+approaches: [ enquete ]
+categories: [ informatique, musique ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: W_6w6tWWOyk, durationSec: 5189 }
+    uploadedAt: 2021-06-09
+    views: 1429
+    likes: 25
+    status: disponible
+    checkedAt: 2026-12-08

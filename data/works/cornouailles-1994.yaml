@@ -1,0 +1,19 @@
+title: Cornouailles
+description: Documentaire du maître du cinéma direct, où l'image, les mots et la musique se conjuguent en un extraordinaire récit poétique. Le cinéaste a planté sa caméra durant 120 jours à quelques kilomètres du pôle Nord, dans la vallée laineuse de la terre d'Ellesmere.
+format: unitaire
+approaches: [ immersion ]
+categories: [ regions-polaires, mammiferes ]
+tags: []
+countries: []
+zones: [ poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: KMgsy4vgEl0, durationSec: 3159 }
+    uploadedAt: 2021-09-01
+    views: 2388
+    likes: 36
+    status: disponible
+    checkedAt: 2026-12-08

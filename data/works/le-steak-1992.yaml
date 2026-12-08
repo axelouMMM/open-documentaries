@@ -1,0 +1,19 @@
+title: Le steak
+description: Documentaire sur le boxeur Gaétan Hart. Hart se bat pour gagner son steak, parce qu'il est ce qu'il fait et parce qu'enfiler les gants et donner tout ce qu'il a en avalant les coups lui confèrent de la dignité...
+format: unitaire
+approaches: [ portrait ]
+categories: [ sports-de-combat ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: QrBYVD9A7Bc, durationSec: 4518 }
+    uploadedAt: 2011-09-27
+    views: 75739
+    likes: 487
+    status: disponible
+    checkedAt: 2026-12-08

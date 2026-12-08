@@ -1,0 +1,19 @@
+title: En dernier recours
+description: "Ce long métrage documentaire de Jacques Godbout aborde un sujet toujours d’actualité : le terrorisme dans la société canadienne."
+format: unitaire
+approaches: [ enquete ]
+categories: [ terrorisme ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: QIRTA5hei9k, durationSec: 4241 }
+    uploadedAt: 2021-08-20
+    views: 3924
+    likes: 41
+    status: disponible
+    checkedAt: 2026-12-08

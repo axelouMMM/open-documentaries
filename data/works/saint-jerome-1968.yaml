@@ -1,0 +1,19 @@
+title: Saint-Jérôme
+description: Documentaire et film d'action sociale, St-Jérôme porte sur les changements technologiques et leurs effets sur une petite ville. Des citoyens de toutes les classes et de toutes les options entreprennent en commun un effort gigantesque pour trouver une solution à la crise.
+format: unitaire
+approaches: [ immersion ]
+categories: [ travail, portraits-de-villes ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: 2DkbArfNmrU, durationSec: 7005 }
+    uploadedAt: 2022-04-13
+    views: 11108
+    likes: 123
+    status: disponible
+    checkedAt: 2026-12-08

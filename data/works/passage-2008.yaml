@@ -1,0 +1,19 @@
+title: Passage
+description: Ce long métrage documentaire revient sur le sort tragique de l’équipage de l’explorateur britannique Sir John Franklin au milieu du 19e siècle.
+format: unitaire
+approaches: [ enquete ]
+categories: [ xixe-siecle, regions-polaires ]
+tags: []
+countries: []
+zones: [ poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: Ke3PTw31RLE, durationSec: 6512 }
+    uploadedAt: 2025-11-21
+    views: 1227
+    likes: 14
+    status: disponible
+    checkedAt: 2026-12-08

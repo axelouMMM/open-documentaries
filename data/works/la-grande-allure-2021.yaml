@@ -1,0 +1,20 @@
+title: La grande allure
+description: Hommage poétique de Pierre Perrault au fleuve Saint-Laurent, tourné en 1985 pour le 450e anniversaire du premier voyage de Jacques Cartier en Amérique, en deux parties.
+format: serie
+approaches: [ immersion ]
+categories: [ grandes-decouvertes, lacs-rivieres ]
+tags: []
+countries: []
+zones: [ amerique-du-nord, europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: AMLove-SfV4, title: La grande allure (1re partie), durationSec: 3614 }
+      - { id: 4LxzWQ3lhLM, title: La grande allure (2e partie), durationSec: 4394 }
+    uploadedAt: 2021-10-13
+    views: 3916
+    likes: 45
+    status: disponible
+    checkedAt: 2026-12-08

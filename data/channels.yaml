@@ -92,6 +92,36 @@
   country: FR
   language: fr
   notes: officielle
+- id: UCQyyY2Izw8hin7c8T5YY4sg
+  name: RTS - Radio Télévision Suisse
+  country: CH
+  language: fr
+  notes: officielle
+- id: UCe1rxEqz65ZWXwvWLrvq0Rw
+  name: RTS Archives
+  country: CH
+  language: fr
+  notes: officielle
+- id: UCNG9VVd57cl3Rcq8cSgpZlQ
+  name: RTBF
+  country: BE
+  language: fr
+  notes: officielle
+- id: UCSaoNyDFNDcnGkcJhXyGZ1A
+  name: RTBF Archives
+  country: BE
+  language: fr
+  notes: officielle
+- id: UCZjdtJqy8gQoorbHNhwQHtA
+  name: ONF (Office national du film du Canada)
+  country: CA
+  language: fr
+  notes: officielle
+- id: UC_iuTGIGPWQBLGbd_TgwB-Q
+  name: Toute l’Histoire
+  country: FR
+  language: fr
+  notes: officielle
 - id: UC6dMVNhZmJYFf7SPv1WLMuQ
   name: Nat Geo France
   country: FR

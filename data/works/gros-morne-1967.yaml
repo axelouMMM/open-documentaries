@@ -1,0 +1,19 @@
+title: Gros-Morne
+description: Un film «fraternel» qui décrit en images et en dialogues saisissants la pauvreté matérielle et morale d'un petit village de la Gaspésie.
+format: unitaire
+approaches: [ immersion ]
+categories: [ pauvrete, monde-rural ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: 8eWoni2eEMw, durationSec: 3720 }
+    uploadedAt: 2023-02-01
+    views: 1496
+    likes: 33
+    status: disponible
+    checkedAt: 2026-12-08

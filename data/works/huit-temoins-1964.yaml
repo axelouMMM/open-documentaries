@@ -1,0 +1,19 @@
+title: Huit témoins
+description: Tourné en 1964, ce long métrage documentaire de Jacques Godbout explore l'univers de la délinquance à travers les cas de huit jeunes ayant déjà commis des délits. Avec une pointe d'humour, le cinéaste dresse le portrait de ces jeunes provenant de milieux défavorisés, qui rêvent à un monde meilleur.
+format: unitaire
+approaches: [ enquete ]
+categories: [ jeunesse, justice-crime ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: eYPoTW4p4nE, durationSec: 3491 }
+    uploadedAt: 2020-05-14
+    views: 9656
+    likes: 94
+    status: disponible
+    checkedAt: 2026-12-08

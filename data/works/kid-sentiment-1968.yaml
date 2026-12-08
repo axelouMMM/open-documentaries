@@ -1,0 +1,19 @@
+title: Kid Sentiment
+description: Entre fiction et documentaire, ce long métrage de Jacques Godbout pose un regard critique sur la jeunesse québécoise des années 1960. Kid Sentiment, c'est l'adolescent qui dit non à la tendresse parce qu'elle est gênante.
+format: unitaire
+approaches: [ docu-fiction ]
+categories: [ jeunesse, amour-couple ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: A8CKD_0YmEA, durationSec: 5261 }
+    uploadedAt: 2021-08-23
+    views: 10515
+    likes: 102
+    status: disponible
+    checkedAt: 2026-12-08

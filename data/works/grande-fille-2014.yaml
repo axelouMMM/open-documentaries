@@ -1,0 +1,19 @@
+title: Grande fille!
+description: Ce long métrage documentaire de la cinéaste Hélène Choquette lève le voile sur le phénomène de la puberté hâtive.
+format: unitaire
+approaches: [ enquete ]
+categories: [ medecine, jeunesse ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: jTRdLEFhpeE, durationSec: 3129 }
+    uploadedAt: 2017-01-18
+    views: 18197
+    likes: 146
+    status: disponible
+    checkedAt: 2026-12-08

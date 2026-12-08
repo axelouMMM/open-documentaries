@@ -1,0 +1,19 @@
+title: Enfants de soldats
+description: Tourné pendant toute la durée d’un déploiement en Afghanistan, ce long métrage documentaire lève le voile sur le sort de milliers de jeunes Canadiens ayant des parents soldats. À travers nos documentaires, fictions et films d'animation, nous racontons le monde d'un point de vue canadien.
+format: unitaire
+approaches: [ immersion ]
+categories: [ guerre-en-afghanistan, famille ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: GIqXxbePTQY, durationSec: 3125 }
+    uploadedAt: 2016-11-09
+    views: 897
+    likes: 12
+    status: disponible
+    checkedAt: 2026-12-08

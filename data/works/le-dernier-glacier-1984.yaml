@@ -1,0 +1,19 @@
+title: Le dernier glacier
+description: Ce long métrage mélange la fiction et le documentaire pour raconter l'histoire des miniers de Schefferville qui ont perdu leur emploi lorsque la mine d’Iron Ore a cessé ses opérations.
+format: unitaire
+approaches: [ docu-fiction ]
+categories: [ travail, monde-rural ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: VmCRePYibKg, durationSec: 5055 }
+    uploadedAt: 2019-09-04
+    views: 17385
+    likes: 117
+    status: disponible
+    checkedAt: 2026-12-08

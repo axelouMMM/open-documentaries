@@ -1,0 +1,19 @@
+title: Épisode
+description: Cinéma vécu au sens strict du mot, ce film suit les faits et gestes d'une famille ouvrière canadienne-française de l'Est de Montréal et nous livre son comportement. Deux personnages principaux mènent le jeu. Gisèle, 20 ans, et Richard, à peine son aîné.
+format: unitaire
+approaches: [ immersion ]
+categories: [ famille, jeunesse ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCZjdtJqy8gQoorbHNhwQHtA
+    language: VF
+    videos:
+      - { id: Ys5g5bIGxNU, durationSec: 3574 }
+    uploadedAt: 2019-07-31
+    views: 1304
+    likes: 18
+    status: disponible
+    checkedAt: 2026-12-08
