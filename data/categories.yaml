@@ -966,6 +966,13 @@
           label: { fr: Agriculture biologique & agroécologie }
         - slug: elevage
           label: { fr: Élevage }
+          children:
+            - slug: elevage-intensif
+              label: { fr: Élevage intensif & industriel }
+            - slug: bergers-transhumance-pastoralisme
+              label: { fr: "Bergers, transhumance & pastoralisme" }
+            - slug: eleveurs-en-france
+              label: { fr: Le métier d'éleveur en France }
         - slug: crise-agricole-paysans
           label: { fr: Crise agricole & colère des paysans }
         - slug: salon-de-l-agriculture
@@ -1309,6 +1316,21 @@
           label: { fr: Régions polaires }
     - slug: energie
       label: { fr: Énergie }
+      children:
+        - slug: petrole-or-noir
+          label: { fr: Pétrole & or noir }
+        - slug: energies-renouvelables
+          label: { fr: "Énergies renouvelables : éolien, solaire, mer" }
+        - slug: barrages-hydroelectricite
+          label: { fr: Barrages & hydroélectricité }
+        - slug: prix-energie-precarite
+          label: { fr: Prix de l'énergie & précarité énergétique }
+        - slug: transition-energetique
+          label: { fr: "Transition énergétique : débats & controverses" }
+        - slug: voiture-electrique
+          label: { fr: Voiture électrique & hydrogène }
+        - slug: charbon
+          label: { fr: Charbon }
     - slug: militantisme-ecologiste
       label: { fr: Militantisme écologiste }
     - slug: pollutions
@@ -1478,8 +1500,34 @@
           label: { fr: VIH & sida }
     - slug: sante-mentale
       label: { fr: Santé mentale }
+      children:
+        - slug: psychiatrie-hopital-internement
+          label: { fr: "Psychiatrie : hôpitaux, urgences & internement" }
+        - slug: depression-burn-out
+          label: { fr: Dépression & burn-out }
+        - slug: troubles-psychiques
+          label: { fr: "Bipolarité, schizophrénie & troubles psychiques" }
+        - slug: sante-mentale-des-jeunes
+          label: { fr: Santé mentale des jeunes }
+        - slug: ia-ecrans-sante-mentale
+          label: { fr: "IA, écrans & santé mentale" }
+        - slug: traumatismes-de-guerre-et-collectifs
+          label: { fr: Traumatismes & stress post-traumatique }
+        - slug: therapies-guerison
+          label: { fr: Thérapies & chemins de guérison }
     - slug: nutrition
       label: { fr: Nutrition }
+      children:
+        - slug: obesite-surpoids
+          label: { fr: Obésité & surpoids }
+        - slug: troubles-alimentaires
+          label: { fr: "Troubles alimentaires : anorexie, boulimie" }
+        - slug: complements-et-idees-recues
+          label: { fr: "Compléments, superaliments & idées reçues" }
+        - slug: alimentation-des-enfants
+          label: { fr: Alimentation des enfants & des ados }
+        - slug: bien-manger-alimentation-et-sante
+          label: { fr: "Bien manger : alimentation & santé" }
     - slug: systeme-de-sante
       label: { fr: Système de santé }
     - slug: industrie-pharmaceutique
