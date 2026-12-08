@@ -889,6 +889,13 @@
       label: { fr: Racisme et discriminations }
     - slug: monde-rural
       label: { fr: Monde rural }
+      children:
+        - slug: exode-rural-villages
+          label: { fr: Exode rural & villages qui résistent }
+        - slug: vie-paysanne-d-autrefois
+          label: { fr: Vie paysanne d'autrefois (archives) }
+        - slug: delinquance-rurale
+          label: { fr: Délinquance & faits divers à la campagne }
     - slug: amour-couple
       label: { fr: Amour et couple }
     - slug: militantisme-activisme
@@ -1015,6 +1022,17 @@
   children:
     - slug: cinema
       label: { fr: Cinéma }
+      children:
+        - slug: acteurs-actrices-francais
+          label: { fr: Acteurs & actrices du cinéma français }
+        - slug: stars-d-hollywood
+          label: { fr: Stars & coulisses d'Hollywood }
+        - slug: histoire-et-techniques-du-cinema
+          label: { fr: Histoire & techniques du cinéma }
+        - slug: super-heros-sagas-culture-pop
+          label: { fr: "Super-héros, sagas & culture pop" }
+        - slug: cinemas-du-monde
+          label: { fr: "Cinémas du monde : Bollywood, Chine…" }
     - slug: musique
       label: { fr: Musique }
       children:
@@ -1546,6 +1564,17 @@
           label: { fr: Rencontres chez l'habitant }
     - slug: artisanat-savoir-faire
       label: { fr: Artisanat & savoir-faire }
+      children:
+        - slug: metiers-d-art-et-du-luxe
+          label: { fr: Métiers d'art & artisans du luxe }
+        - slug: compagnons-mof-concours
+          label: { fr: "Compagnons, MOF & concours des métiers" }
+        - slug: artisans-de-bouche
+          label: { fr: "Artisans de bouche : pâtissiers, bouchers, boulangers…" }
+        - slug: artisanats-traditionnels-du-monde
+          label: { fr: Artisanats traditionnels du monde }
+        - slug: bois-pierre-batisseurs
+          label: { fr: "Bois, pierre & bâtisseurs à l'ancienne" }
     - slug: voyage-destinations
       label: { fr: Destinations }
       children:
