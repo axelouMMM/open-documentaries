@@ -1,0 +1,22 @@
+title: "Belfort : chronique d'un combat pour l'industrie française"
+description: De la vente d'Alstom à General Electric aux suppressions d'emplois, retour sur le bras de fer mené de 2014 à 2019 par une ville ouvrière pour sauver son industrie.
+format: unitaire
+approaches: [ enquete ]
+categories: [ entreprises, travail, mondialisation ]
+tags: [ belfort, alstom, general electric, desindustrialisation ]
+countries: [ FR ]
+period:
+  start: 2014
+  end: 2019
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: YMk-NmxoZBo, durationSec: 3600 }
+    uploadedAt: 2025-09-16
+    views: 5586
+    likes: 76
+    status: disponible
+    checkedAt: 2026-12-08

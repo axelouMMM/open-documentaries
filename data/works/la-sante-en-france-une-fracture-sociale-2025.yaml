@@ -1,0 +1,19 @@
+title: La santé en France, nouvel exemple de fracture sociale
+description: "Peut-on se soigner partout en France ? Géographie de la santé, déserts médicaux, vies sans accès aux soins et cancer : quand le territoire décide."
+format: unitaire
+approaches: [ enquete ]
+categories: [ systeme-de-sante, inegalites ]
+tags: [ deserts medicaux, acces aux soins ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: IAcgUATULlo, durationSec: 5424 }
+    uploadedAt: 2025-11-13
+    views: 15738
+    likes: 263
+    status: disponible
+    checkedAt: 2026-12-08

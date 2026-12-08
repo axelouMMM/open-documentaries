@@ -1,0 +1,19 @@
+title: "Tacos français : l'histoire d'un grand malentendu culinaire"
+description: "Un sandwich aux frites appelé « tacos » : de Grenoble à Mexico, sur les traces d'un malentendu culinaire planétaire."
+format: unitaire
+approaches: [ enquete ]
+categories: [ gastronomie ]
+tags: [ tacos, fast-food, grenoble, mexique ]
+countries: []
+zones: [ europe, amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: _pMRhwESxWI, durationSec: 3122 }
+    uploadedAt: 2025-06-21
+    views: 26007
+    likes: 344
+    status: disponible
+    checkedAt: 2026-12-08

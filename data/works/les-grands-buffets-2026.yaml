@@ -1,0 +1,19 @@
+title: Les Grands Buffets, le plus grand restaurant d'Europe
+description: "Cuisine à flux tendu, service millimétré, mur de fromages, foie gras et crêpes : dans les coulisses d'un restaurant à volonté hors norme."
+format: unitaire
+approaches: [ immersion ]
+categories: [ gastronomie, entreprises ]
+tags: [ grands buffets, narbonne, restauration ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: FwUPh9dnWuc, durationSec: 2505 }
+    uploadedAt: 2025-11-12
+    views: 174841
+    likes: 854
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Le quotidien à bord des plus gros navires du monde
+description: "Trois navires, trois missions extrêmes : le Pharos, gardien des phares écossais, le Geochallenger qui scanne les fonds marins, et leurs équipages."
+format: unitaire
+approaches: [ immersion ]
+categories: [ maritime ]
+tags: [ navires, phares, ecosse ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: cgnJDcCGEZ4, durationSec: 3011 }
+    uploadedAt: 2025-11-10
+    views: 89835
+    likes: 753
+    status: disponible
+    checkedAt: 2026-12-08

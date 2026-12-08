@@ -1,0 +1,19 @@
+title: L'air de notre maison est-il vraiment sain ?
+description: "Nettoyants, parfums, cosmétiques : une famille teste la qualité de l'air de son logement. L'air intérieur est-il plus pollué que l'air extérieur ?"
+format: unitaire
+approaches: [ enquete ]
+categories: [ pollutions, consommation ]
+tags: [ air interieur, produits menagers ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: pcGr4Ei8vq0, durationSec: 3112 }
+    uploadedAt: 2025-07-20
+    views: 3203
+    likes: 61
+    status: disponible
+    checkedAt: 2026-12-08

@@ -247,6 +247,8 @@
       label: { fr: Printemps arabes }
     - slug: regimes-autoritaires
       label: { fr: Régimes autoritaires }
+    - slug: diplomatie
+      label: { fr: Diplomatie }
 
 - slug: societe
   label: { fr: Société }
@@ -404,6 +406,8 @@
       label: { fr: Amour et couple }
     - slug: militantisme-activisme
       label: { fr: Militantisme et activisme }
+    - slug: handicap
+      label: { fr: Handicap }
 
 - slug: economie
   label: { fr: Économie }

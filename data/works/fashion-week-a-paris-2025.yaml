@@ -1,0 +1,19 @@
+title: "Fashion Week à Paris : au cœur de la course à la perfection"
+description: "Deux fois par an, les maisons de haute couture présentent leurs collections à Paris : clients fortunés, journalistes, mannequins et stars pendant trois jours."
+format: unitaire
+approaches: [ immersion ]
+categories: [ mode-design ]
+tags: [ haute couture, fashion week, paris ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC51DMpUES0tF9PerWW2we8A
+    language: VF
+    videos:
+      - { id: stm5Lv8SLJo, durationSec: 2487 }
+    uploadedAt: 2025-01-24
+    views: 89188
+    likes: 905
+    status: disponible
+    checkedAt: 2026-12-08
