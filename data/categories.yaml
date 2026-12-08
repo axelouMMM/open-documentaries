@@ -502,6 +502,12 @@
               label: { fr: Audiences & comparutions au quotidien }
             - slug: justice-civile-familiale
               label: { fr: "Justice civile & familiale (divorces, voisinage, héritages)" }
+            - slug: victimes-face-a-la-justice
+              label: { fr: Victimes face à la justice }
+            - slug: fugitifs-et-traques
+              label: { fr: Fugitifs & traques }
+            - slug: justice-et-politique
+              label: { fr: Justice & politique }
         - slug: police-maintien-de-l-ordre
           label: { fr: Police & maintien de l'ordre }
           children:
@@ -519,6 +525,18 @@
               label: { fr: Maintien de l'ordre & manifestations }
             - slug: violences-policieres
               label: { fr: Violences & dérives policières }
+            - slug: outre-mer-sous-tension
+              label: { fr: Outre-mer sous tension }
+            - slug: quartiers-sensibles-gangs
+              label: { fr: "Quartiers sensibles, gangs & délinquance urbaine" }
+            - slug: ete-sous-surveillance
+              label: { fr: Été & stations balnéaires sous surveillance }
+            - slug: videosurveillance-securite
+              label: { fr: Vidéosurveillance & sécurité }
+            - slug: cambriolages-vols-arnaques
+              label: { fr: "Cambriolages, vols & arnaques" }
+            - slug: police-dans-l-histoire
+              label: { fr: La police dans l'histoire }
         - slug: violences-faites-aux-enfants
           label: { fr: Violences faites aux enfants }
           children:
@@ -763,6 +781,18 @@
           label: { fr: Légion étrangère }
         - slug: marine-militaire
           label: { fr: Marine militaire }
+        - slug: forces-speciales-commandos
+          label: { fr: Forces spéciales & commandos }
+        - slug: ecoles-militaires-formation
+          label: { fr: Écoles militaires & formation des soldats }
+        - slug: service-militaire-engages-reservistes
+          label: { fr: "Service militaire, engagés & réservistes" }
+        - slug: interventions-militaires-americaines
+          label: { fr: Interventions militaires américaines }
+        - slug: armees-etrangeres
+          label: { fr: "Armées étrangères : Tsahal, Suisse, Vatican…" }
+        - slug: defense-dissuasion-technologies
+          label: { fr: "Défense, dissuasion & hautes technologies" }
     - slug: sport
       label: { fr: Sport }
       children:
@@ -1254,6 +1284,16 @@
           label: { fr: Châteaux et forteresses }
         - slug: edifices-religieux
           label: { fr: Cathédrales et édifices religieux }
+        - slug: merveilles-architecturales-anciennes
+          label: { fr: Merveilles architecturales anciennes }
+        - slug: architecture-de-paris
+          label: { fr: Architecture de Paris }
+        - slug: gratte-ciel-constructions-geantes
+          label: { fr: Gratte-ciel & constructions géantes }
+        - slug: villes-du-futur-architecture-durable
+          label: { fr: Villes du futur & architecture durable }
+        - slug: architectes-et-styles
+          label: { fr: Architectes & grands styles }
     - slug: litterature
       label: { fr: Littérature }
     - slug: jeux-video
