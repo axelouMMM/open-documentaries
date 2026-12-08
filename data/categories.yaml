@@ -215,6 +215,13 @@
               label: { fr: Guerre du Pacifique }
             - slug: shoah
               label: { fr: Shoah }
+              children:
+                - slug: auschwitz-et-camps-d-extermination
+                  label: { fr: Auschwitz & camps d'extermination }
+                - slug: shoah-en-france
+                  label: { fr: "La Shoah en France : rafles & collaboration" }
+                - slug: survivants-justes-et-memoire
+                  label: { fr: "Survivants, Justes & mémoire" }
             - slug: bataille-de-l-atlantique
               label: { fr: Bataille de l'Atlantique }
             - slug: camps-nazis
@@ -375,6 +382,15 @@
           label: { fr: Afghanistan }
     - slug: moyen-orient
       label: { fr: Moyen-Orient }
+      children:
+        - slug: irak-guerres-et-saddam
+          label: { fr: "Irak : guerres & Saddam Hussein" }
+        - slug: iran-face-a-l-occident
+          label: { fr: Iran face à l'Occident }
+        - slug: liban-et-hezbollah
+          label: { fr: Liban & Hezbollah }
+        - slug: monarchies-du-golfe-et-yemen
+          label: { fr: Monarchies du Golfe & Yémen }
     - slug: afrique
       label: { fr: Afrique }
     - slug: asie
@@ -751,6 +767,17 @@
           label: { fr: Laïcité }
         - slug: elections
           label: { fr: Élections & campagnes }
+          children:
+            - slug: presidentielles-francaises
+              label: { fr: Présidentielles françaises }
+            - slug: legislatives-et-scrutins-locaux
+              label: { fr: "Législatives, référendums & scrutins locaux" }
+            - slug: elections-americaines
+              label: { fr: Élections américaines }
+            - slug: elections-dans-le-monde
+              label: { fr: Élections dans le monde }
+            - slug: abstention-et-comportement-electoral
+              label: { fr: Abstention & comportement électoral }
         - slug: partis-politiques
           label: { fr: Partis politiques }
         - slug: politique-locale
@@ -1290,6 +1317,21 @@
           label: { fr: Nouvelles formes d'amour & business du cœur }
     - slug: militantisme-activisme
       label: { fr: Militantisme et activisme }
+      children:
+        - slug: gilets-jaunes
+          label: { fr: Gilets jaunes }
+        - slug: luttes-ouvrieres-et-greves
+          label: { fr: Luttes ouvrières & grèves }
+        - slug: militantisme-ecologiste-et-animaliste
+          label: { fr: Militantisme écologiste & animaliste }
+        - slug: mai-68-et-mouvements-de-jeunesse
+          label: { fr: Mai 68 & mouvements de jeunesse }
+        - slug: luttes-autochtones
+          label: { fr: Luttes autochtones }
+        - slug: luttes-feministes-et-antiracistes
+          label: { fr: Luttes féministes & antiracistes }
+        - slug: manifestations-et-black-blocs
+          label: { fr: "Manifestations, black blocs & répression" }
     - slug: handicap
       label: { fr: Handicap }
     - slug: masculinites
@@ -1573,6 +1615,17 @@
           label: { fr: Architectes & grands styles }
     - slug: litterature
       label: { fr: Littérature }
+      children:
+        - slug: grands-ecrivains-francais
+          label: { fr: Grands écrivains français }
+        - slug: ecrivains-du-monde
+          label: { fr: Écrivains du monde }
+        - slug: poetes
+          label: { fr: Poètes }
+        - slug: livres-bibliotheques-imprimerie
+          label: { fr: "Livres, bibliothèques & imprimerie" }
+        - slug: polar-fantastique-best-sellers
+          label: { fr: "Polar, fantastique & best-sellers" }
     - slug: jeux-video
       label: { fr: Jeux vidéo }
     - slug: mode-design
@@ -1774,6 +1827,15 @@
           children:
             - slug: alpes
               label: { fr: Alpes }
+              children:
+                - slug: mont-blanc
+                  label: { fr: Mont-Blanc }
+                - slug: alpes-suisses-italiennes-autrichiennes
+                  label: { fr: "Alpes suisses, italiennes & autrichiennes" }
+                - slug: savoie-et-haute-savoie
+                  label: { fr: Savoie & Haute-Savoie }
+                - slug: alpes-du-sud
+                  label: { fr: "Alpes du Sud : Écrins, Queyras, Mercantour" }
             - slug: pyrenees
               label: { fr: Pyrénées }
             - slug: moyennes-montagnes-francaises
