@@ -1,0 +1,19 @@
+title: Le trésor du Rhône
+description: Au fond du Rhône, près d’Arles, une mystérieuse épave romaine repose depuis près de 2 000 ans. Pour les archéologues, elle va devenir le point de départ d’une enquête exceptionnelle.
+format: unitaire
+approaches: [ enquete ]
+categories: [ archeologie, rome-antique, lacs-rivieres ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: fOZyqYbJ5sA, durationSec: 3143 }
+    uploadedAt: 2026-09-14
+    views: 30716
+    likes: 295
+    status: disponible
+    checkedAt: 2026-12-08

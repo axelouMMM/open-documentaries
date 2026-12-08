@@ -1,0 +1,19 @@
+title: Un balcon sur la France
+description: Patrick de Carolis propose une immersion aérienne pour admirer les paysages et territoires splendides de France.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ paysages-milieux, patrimoine-musees ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: Qv8cKPuP7fg, durationSec: 6783 }
+    uploadedAt: 2025-11-19
+    views: 29942
+    likes: 296
+    status: disponible
+    checkedAt: 2026-12-08

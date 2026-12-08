@@ -1,0 +1,19 @@
+title: IA mon amour
+description: "Gaétan a enfin trouvé la meilleure amie qu’il a toujours rêvé d’avoir : Skylar. Elle est parfaite, toujours disponible, à l’écoute, et de bons conseils. Mais Skylar n’existe pas, c’est une intelligence artificielle. Se confier à son IA est devenu presque aussi banal qu’aller acheter son pain."
+format: unitaire
+approaches: [ enquete ]
+categories: [ intelligence-artificielle, amour-couple ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCCauEjHzPXxGer8af3u4x5g
+    language: VF
+    videos:
+      - { id: 136A_V4FQMg, durationSec: 2485 }
+    uploadedAt: 2026-06-18
+    views: 807165
+    likes: 8489
+    status: disponible
+    checkedAt: 2026-12-08

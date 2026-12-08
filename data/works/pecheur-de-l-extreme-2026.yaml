@@ -1,0 +1,19 @@
+title: Pêcheur de l'extrême
+description: Diego Buñuel nous emmène dans l’océan Pacifique et l’Amérique du Sud, entre le Pérou et l’Equateur où l’on trouve l’une des plus belles biodiversités marines au monde.
+format: unitaire
+approaches: [ immersion ]
+categories: [ peche ]
+tags: []
+countries: []
+zones: [ oceanie, amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCvGiiF7ZvZAPPog9uwqlqtQ
+    language: VF
+    videos:
+      - { id: 424ByYLkn38, durationSec: 3034 }
+    uploadedAt: 2026-10-18
+    views: 13593
+    likes: 88
+    status: disponible
+    checkedAt: 2026-12-08

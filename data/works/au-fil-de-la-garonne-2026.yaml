@@ -1,0 +1,19 @@
+title: Au fil de la Garonne
+description: Partez pour un voyage exceptionnel le long de la Garonne, de sa source dans les Pyrénées jusqu’à son estuaire en Gironde.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ lacs-rivieres, chateaux-forteresses ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: BlEVrmOpHKM, durationSec: 6975 }
+    uploadedAt: 2026-05-13
+    views: 4609
+    likes: 95
+    status: disponible
+    checkedAt: 2026-12-08

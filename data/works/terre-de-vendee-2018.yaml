@@ -1,0 +1,19 @@
+title: Terre de Vendée
+description: "Le magazine Des racines et des ailes en Vendée : châteaux témoins de l'histoire, dont Terre-Neuve et celui des Clemenceau, et l'île d'Yeu."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ chateaux-forteresses, littoraux-iles ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: 8bHvwYf74oU, durationSec: 7033 }
+    uploadedAt: 2018-01-17
+    views: 431920
+    likes: 2161
+    status: disponible
+    checkedAt: 2026-12-08

@@ -636,6 +636,20 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "0aEugTwzRfA": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "\"Envoyé spécial\" du jeudi 14 décembre 2017 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
+ "0C13IOUMbE0": {
+  "s": "doute",
+  "r": "titre et description incohérents (Bretagne ou Drôme ?)",
+  "t": "Pourquoi le Vercors offre des paysages incroyables ? | Documentaire | France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
  "0C5BEuI12ts": {
   "s": "attente",
   "r": "série de portraits de routiers : titre de la série et ordre des épisodes à identifier (titres de vidéos sans rapport avec les résumés)",
@@ -853,6 +867,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "1dT36TUd02o": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 23 novembre 2017 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "1E_3Xl1VvQ8": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -928,6 +949,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Campings : ENQUÊTE sur le nouveau business du ALL INCLUSIVE | CAPITAL | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "1qC8GMGHntU": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 18 avril 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "1T-Pp88cnzI": {
@@ -1546,6 +1574,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "4z7133-YZuc": {
+  "s": "hors-sujet",
+  "r": "extrait d'une émission déjà au catalogue",
+  "t": "Un château historique caché au public enfin dévoilé ! | Documentaire | France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
  "5-rN-ASXacY": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1614,6 +1649,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Ils VIVENT au cœur du plus grand BIDONVILLE de France | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "5b_rPjcn-lM": {
+  "s": "hors-sujet",
+  "r": "extrait d'une émission déjà au catalogue",
+  "t": "Quel est le point commun entre Venise et l’Auvergne ? | Documentaire | France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
   "d": "2026-12-08"
  },
  "5BXaus6lPkI": {
@@ -1882,6 +1924,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "6jGyBgc6Dlw": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 23 mai 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "6JhYZEdSy8g": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -1915,6 +1964,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Autorisations de diffusion sur la TNT : Table ronde de travailleurs de l’audiovisuel - 8/02/204",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "6mMVynCtvfQ": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 11 janvier 2018 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "6mQZKAhZ-YQ": {
@@ -2792,6 +2848,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "aDjacj7cwNY": {
+  "s": "attente",
+  "r": "langue à vérifier (titre français, métadonnées non françaises)",
+  "t": "Mutuelles santé : pourquoi payons-nous toujours plus cher ? | Cash Investigation",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
+  "d": "2026-12-08"
+ },
  "AeDg27fIyIQ": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -3002,6 +3065,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "aWn4ZkEYTBU": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 8 février 2018 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "aY5c86itMO0": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -3175,6 +3245,13 @@
   "r": "série Créatures de légendes (cryptozoologie)",
   "t": "Pepie, le serpent géant du Minnesota",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "BFtKtnX8g8c": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 31 janvier 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "bFXJzVh5o1M": {
@@ -3940,6 +4017,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "d5Cyglp2Fhs": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 28 mars 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "D75ngqtIai0": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -4171,6 +4255,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "DQyg7T4RZ-E": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 18 octobre 2018 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "dR23qBgcm8I": {
   "s": "hors-sujet",
   "r": "en anglais ou en catalan, sans sous-titres français",
@@ -4246,6 +4337,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Souveraineté industrielle : avons-nous capitulé ? | DébatDoc",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "DuIASTmdSGw": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Incendie de Crans-Montana : les révélations de l'enquête | Envoyé spécial",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
   "d": "2026-12-08"
  },
  "Dw1hu36W_GQ": {
@@ -4913,6 +5011,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "fA4uByNE20U": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale du 16 novembre 2017 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "fA7FBTFYLxc": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -5212,6 +5317,13 @@
   "r": "format à vérifier (reportage de terrain ou émission de plateau)",
   "t": "QUI VEUT LA PEAU DE LA SÉCURITÉ SOCIALE ?",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "fSSI34SG-uM": {
+  "s": "hors-sujet",
+  "r": "extrait d'une émission déjà au catalogue",
+  "t": "Qui préserve notre nature et notre patrimoine ? - Des racines et des ailes - Documentaire France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
   "d": "2026-12-08"
  },
  "fSWKoVzhsgM": {
@@ -5529,6 +5641,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "GOEE6oJcyYo": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial du jeudi 20 juin 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "GogYqbClQm4": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -5597,6 +5716,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "GEORGE BLANC : La quête de sa 3e étoile MICHELIN - 66 MINUTES - M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "gTkVdN4VTLo": {
+  "s": "hors-sujet",
+  "r": "extrait d'une émission déjà au catalogue",
+  "t": "Les paysages oubliés et la vie cachée d’un parc naturel ! | Documentaire | France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
   "d": "2026-12-08"
  },
  "Guc6FZ-rTKc": {
@@ -6271,6 +6397,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "IdVZ7x1CK8M": {
+  "s": "doute",
+  "r": "autre montage possible d'une émission déjà listée",
+  "t": "Que découvrir entre la Vendée et le pays nantais ? | Documentaire | France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
  "IeIrzY9-NbQ": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -6936,6 +7069,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "K3j-VIG0Rcg": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 13 septembre 2018 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "k6Z1yqrITCc": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -7468,6 +7608,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "l0skgMgWaFQ": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Ils se battent pour protéger leurs ainés des abus de faiblesse | Envoyé spécial Intégrale",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
+  "d": "2026-12-08"
+ },
  "L0Vr0h2ZU5o": {
   "s": "doute",
   "r": "nature à vérifier : émission de décryptage (Doktor Whatson) ou websérie (fiction ou documentaire ?)",
@@ -7683,6 +7830,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "LA CONSTITUTION EST ELLE UN DANGER OU UNE ARME DÉMOCRATIQUE ?",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "liTvuHTLVJQ": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 21 février 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "lIwHZehq6Ww": {
@@ -7951,6 +8105,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "M0OAALb9WPo": {
+  "s": "doute",
+  "r": "émission spéciale, format à vérifier (débat possible)",
+  "t": "Envoyé spécial. Glyphosate : comment s'en sortir ? - 17 janvier 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "m2SGjZqcA0o": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -7991,6 +8152,13 @@
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
   "t": "Souffrance éternelle",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "M5xfzdAn48Q": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 11 avril 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "M6nXL8s01sI": {
@@ -8945,6 +9113,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "odBcFiRuHcA": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 6 juin 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "oEiLwNjxqfc": {
   "s": "hors-sujet",
   "r": "Public Sénat : séance, budget, congrès, débat (titre)",
@@ -9482,6 +9657,13 @@
   "r": "LCP : séance, audition, émission politique (titre)",
   "t": "Faut-il revenir aux classiques pour comprendre notre époque ? | Le banquet",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "pJcTBz-hIaA": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 11 octobre 2018 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "pJRyXZP5OIk": {
@@ -10065,6 +10247,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "QRH6RfhPOZQ": {
+  "s": "hors-sujet",
+  "r": "extrait d'une émission déjà au catalogue",
+  "t": "Pourquoi la Toscane est inoubliable ? | Documentaire | France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
  "QsJt5FeBzmA": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -10520,6 +10709,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "RqwrHRqgmnk": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Intelligence artificielle : Elles ont été victimes de montages sexuels truqués | Envoyé spécial",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
+  "d": "2026-12-08"
+ },
  "RR3ebXnOX0g": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -10616,6 +10812,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "ET S'IL Y AVAIT UNE RÉVOLUTION MONDIALE ?",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "RXc5JSchHa4": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Ministère de l'intérieur : trois semaines sous tension à Beauvau | Envoyé spécial Intégrale",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
   "d": "2026-12-08"
  },
  "RXNcevGTmUo": {
@@ -10819,6 +11022,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Table ronde sur la dissuasion nucléaire française à l'Assemblée nationale l 1/04/2026",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "senFuU1Ki8A": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Les secrets d'un sous-marin nucléaire lanceur d'engins | Envoyé spécial Intégrale",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
   "d": "2026-12-08"
  },
  "SExgkQ0HiOc": {
@@ -11043,6 +11253,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "Émilie Sonvico vs Mahjouba Oubtil : Championnat du monde IBA 2026 | TVMONACO",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "svkfE3WTPwU": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Ils se battent pour vivre, se loger, rouler | Envoyé Spécial intégrale",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
   "d": "2026-12-08"
  },
  "SvlnjWvHJYg": {
@@ -11288,6 +11505,13 @@
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
   "t": "Traquée par le mal",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "TFaj1hQyxBw": {
+  "s": "doute",
+  "r": "autre montage possible d'une émission déjà listée",
+  "t": "Complément d'enquête. ADN pour tous : la foire aux tests - 25 avril 2018 (France 2)",
+  "c": "UCPplJEsqnAH_8s8qvyI3BEw",
   "d": "2026-12-08"
  },
  "tfH7MP_-smI": {
@@ -11815,6 +12039,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "UL-47YdeW_Y": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 25 avril 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "uLpcwpVy2HU": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -12074,6 +12305,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "v3vON5bfhVo": {
+  "s": "hors-sujet",
+  "r": "extrait d'une émission déjà au catalogue",
+  "t": "Pourquoi tout le monde adore Rocamadour ? - Des racines et des ailes - Documentaire France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
  "v5kvrJBFRHc": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -12142,6 +12380,13 @@
   "r": "description absente",
   "t": "Pompiers de l'urgence",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "Varvw0zzU5o": {
+  "s": "doute",
+  "r": "autre montage possible d'une émission déjà listée",
+  "t": "Les secrets cachés du Sud de la France ! - Intégrale",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
   "d": "2026-12-08"
  },
  "VB0ztL_K5Pg": {
@@ -12403,6 +12648,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "vTFl3CaWBrA": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de 9 novembre 2017 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "VTFXXV_3x9Q": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
@@ -12655,6 +12907,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "WEQ_AdmvfyU": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial de jeudi 16 mai 2019 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "WfnrGTjl8fY": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -12744,6 +13003,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "COMMENT LES SERVICES PUBLICS ONT ÉTÉ SACRIFIÉS",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "wjZCS7mO0Ak": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 7 février (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "WK4DNGyXcTo": {
@@ -12926,6 +13192,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "« LE MACRONISME EST LA CAUSE, ET L’EXTRÊME DROITE LA CONSÉQUENCE » - EDOUARD LOUIS",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "WUjmQUW4KOE": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "\"Complément d’enquête\". L'intégrale du 23 novembre 2017 (France 2)",
+  "c": "UCPplJEsqnAH_8s8qvyI3BEw",
   "d": "2026-12-08"
  },
  "WUNEJp219G8": {
@@ -13208,6 +13481,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "XEsnt6D1wUk": {
+  "s": "doute",
+  "r": "rétrospective de la saison (best-of)",
+  "t": "L'année de Complément d'enquête - 27 juin 2019 (France 2)",
+  "c": "UCPplJEsqnAH_8s8qvyI3BEw",
+  "d": "2026-12-08"
+ },
  "XEy_sCl-VDI": {
   "s": "doute",
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
@@ -13388,6 +13668,13 @@
   "r": "même format qu'un doute en cours (Grande Galerie / ovnis)",
   "t": "Ovnis enquetes inédites | Ovnis géants au Texas | Episode complet",
   "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
+ "XTDMSEqBtGM": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 4 octobre 2018 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "XurG_wdF3YU": {
@@ -13586,6 +13873,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "y8RiDKTla_Q": {
+  "s": "hors-sujet",
+  "r": "doublon",
+  "t": "Pourquoi il ne faut pas manquer les paysages du pays catalan ! | Documentaire | France TV",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
  "yAS6t4ubnKY": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -13670,6 +13964,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "YHHLJ7aoX-U": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Incendies : retour sur un été hors norme pour les pompiers | Envoyé spécial Intégrale",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
+  "d": "2026-12-08"
+ },
  "YhVH9_PYITQ": {
   "s": "hors-sujet",
   "r": "FRANCE 24 : débat / replay / magazine (titre)",
@@ -13696,6 +13997,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "BURN OUT GÉNÉRALISÉ : C’EST LA SOCIÉTÉ QUI EST MALADE",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "YJM9ClMe50c": {
+  "s": "attente",
+  "r": "langue à vérifier (titre français, métadonnées non françaises)",
+  "t": "Iran : comment Cécile Kohler et Jacques Paris ont survécu à 1 277 jours de détention |Envoyé spécial",
+  "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
   "d": "2026-12-08"
  },
  "YKPIX9vZyY0": {
@@ -13740,6 +14048,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "ymI8Qw8YxGQ": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 12 octobre 2017 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
  "YMTM-RwgBRw": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -13752,6 +14067,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "DAVID CASTELLO-LOPES : \"DEPUIS QUAND UN JOURNALISTE ÇA FAIT DE L'HUMOUR ?\"",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "Yo-109vCulM": {
+  "s": "hors-sujet",
+  "r": "doublon",
+  "t": "Pourquoi les châteaux français sont classés au patrimoine mondial ? - Des racines et des ailes - Doc",
+  "c": "UCRWhwFtif1T5mpFokTUnu6g",
   "d": "2026-12-08"
  },
  "YPbnPaZFh0k": {
@@ -14067,6 +14389,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "CÔTE D’AZUR : le nouveau paradis des ULTRA-RICHES | ZONE INTERDITE | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "ZCvaNm5pLkQ": {
+  "s": "doute",
+  "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
+  "t": "Envoyé spécial. L'intégrale de jeudi 13 décembre 2018 (France 2)",
+  "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
  "zDrEfsrxliY": {

@@ -1,0 +1,19 @@
+title: Le goût de l'Île-de-France
+description: Le magazine Des racines et des ailes parcourt l'Île-de-France, région étendue mais méconnue, et ses trésors historiques et architecturaux.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ patrimoine-musees, architecture ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: A6CKn20AMAY, durationSec: 7365 }
+    uploadedAt: 2018-11-22
+    views: 187288
+    likes: 1052
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: En Normandie, du Perche au Cotentin
+description: Partez à la découverte de la Normandie, de ses paysages riches et de ses acteurs passionnés !
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ patrimoine-musees, paysages-milieux ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: FBXOh8KKu5A, durationSec: 6865 }
+    uploadedAt: 2025-10-24
+    views: 123064
+    likes: 1194
+    status: disponible
+    checkedAt: 2026-12-08

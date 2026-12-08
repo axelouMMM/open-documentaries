@@ -1,0 +1,19 @@
+title: Au fil de la Durance
+description: La Durance est la plus importante rivière de la Provence et l’un des grands axes naturels du sud-est de la France.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ lacs-rivieres, patrimoine-musees ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: xrLrDQs8wpQ, durationSec: 6634 }
+    uploadedAt: 2026-02-22
+    views: 33668
+    likes: 333
+    status: disponible
+    checkedAt: 2026-12-08

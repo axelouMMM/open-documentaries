@@ -1,0 +1,19 @@
+title: Mon village en France
+description: Découvrez "Mon village en France", un documentaire captivant qui met en lumière la vie, le patrimoine et les initiatives de passionnés dans plusieurs villages français.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ patrimoine-musees, monde-rural ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: R9RdoK_MtXg, durationSec: 6058 }
+    uploadedAt: 2026-07-19
+    views: 2712
+    likes: 47
+    status: disponible
+    checkedAt: 2026-12-08

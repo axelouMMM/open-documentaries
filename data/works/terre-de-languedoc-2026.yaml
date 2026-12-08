@@ -1,0 +1,19 @@
+title: Terre de Languedoc
+description: Au cœur du Languedoc, entre mer et montagne, Des racines et des ailes vous emmène à la découverte d’un patrimoine d’une grande diversité.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ patrimoine-musees, paysages-milieux ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: h5s5vXP1GAQ, durationSec: 6562 }
+    uploadedAt: 2026-02-17
+    views: 16630
+    likes: 232
+    status: disponible
+    checkedAt: 2026-12-08

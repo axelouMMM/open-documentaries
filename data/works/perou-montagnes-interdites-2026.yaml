@@ -1,0 +1,19 @@
+title: "Pérou : montagnes interdites"
+description: Le voyage entre l'océan Pacifique et la forêt amazonienne est ponctué d'obstacles naturels. Sur le chemin, il faut franchir des sommets de plus de 6000 mètres d'altitude et parcourir des routes considérées comme les plus dangereuses d'Amérique latine.
+format: unitaire
+approaches: [ immersion ]
+categories: [ routes-autoroutes, montagnes ]
+tags: []
+countries: []
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCnNGZXwY6tdDFODRdxOr-5w
+    language: VF
+    videos:
+      - { id: UuFD-OnaUnM, durationSec: 3035 }
+    uploadedAt: 2026-03-27
+    views: 36959
+    likes: 178
+    status: disponible
+    checkedAt: 2026-12-08

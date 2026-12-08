@@ -1,0 +1,19 @@
+title: La France en héritage
+description: Le magazine Des racines et des ailes explore l'héritage médiéval de la France et ceux qui le préservent.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ moyen-age, patrimoine-musees ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: 0brfntOpgwY, durationSec: 6548 }
+    uploadedAt: 2026-01-05
+    views: 26575
+    likes: 350
+    status: disponible
+    checkedAt: 2026-12-08

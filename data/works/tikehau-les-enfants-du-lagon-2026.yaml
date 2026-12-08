@@ -1,0 +1,19 @@
+title: "Tikehau : les enfants du lagon"
+description: Bienvenue à Tikehau, un atoll de Polynésie française où la vie s'organise au rythme de l'océan et des traditions.
+format: unitaire
+approaches: [ immersion ]
+categories: [ littoraux-iles, peuples-traditions ]
+tags: []
+countries: []
+zones: [ oceanie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCRWhwFtif1T5mpFokTUnu6g
+    language: VF
+    videos:
+      - { id: m3V_BQDXCkM, durationSec: 3088 }
+    uploadedAt: 2026-11-12
+    views: 39984
+    likes: 284
+    status: disponible
+    checkedAt: 2026-12-08

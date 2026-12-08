@@ -1,0 +1,19 @@
+title: Avec les commandos Marine
+description: C’est un univers secret. Celui des forces spéciales françaises et des commandos Marine. Ils protègent l’ensemble des zones maritimes françaises, le deuxième plus grand territoire marin au monde. Des mers pillées, attaquées, menacées qu’il faut défendre sans relâche.
+format: unitaire
+approaches: [ immersion ]
+categories: [ marine-militaire, operations-exterieures ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCvGiiF7ZvZAPPog9uwqlqtQ
+    language: VF
+    videos:
+      - { id: aFDgSrTgr6k, durationSec: 3263 }
+    uploadedAt: 2026-10-16
+    views: 522617
+    likes: 3022
+    status: disponible
+    checkedAt: 2026-12-08
