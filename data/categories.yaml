@@ -1419,6 +1419,19 @@
           label: { fr: Patrimoine militaire & bunkers }
         - slug: patrimoine-des-regions-de-france
           label: { fr: Patrimoine des régions de France }
+          children:
+            - slug: patrimoine-bretagne-normandie
+              label: { fr: Patrimoine de Bretagne & de Normandie }
+            - slug: patrimoine-du-sud-ouest
+              label: { fr: Patrimoine du Sud-Ouest & d'Occitanie }
+            - slug: patrimoine-du-sud-est
+              label: { fr: "Patrimoine de Provence, des Alpes & du Rhône" }
+            - slug: patrimoine-du-centre-et-de-la-loire
+              label: { fr: "Patrimoine du Centre, de la Loire & de Bourgogne" }
+            - slug: patrimoine-du-nord-et-de-l-est
+              label: { fr: "Patrimoine du Nord, de l'Est & d'Île-de-France" }
+            - slug: tour-de-france-du-patrimoine
+              label: { fr: Tour de France du patrimoine }
     - slug: gastronomie
       label: { fr: Gastronomie }
       children:
@@ -1616,8 +1629,38 @@
               label: { fr: Îles des Caraïbes }
             - slug: iles-de-l-ocean-indien
               label: { fr: Îles de l'océan Indien }
+              children:
+                - slug: madagascar
+                  label: { fr: Madagascar }
+                - slug: maurice-et-rodrigues
+                  label: { fr: Maurice & Rodrigues }
+                - slug: la-reunion-et-mayotte
+                  label: { fr: La Réunion & Mayotte }
+                - slug: seychelles-et-maldives
+                  label: { fr: Seychelles & Maldives }
+                - slug: sri-lanka
+                  label: { fr: Sri Lanka }
+                - slug: zanzibar
+                  label: { fr: Zanzibar }
+                - slug: terres-australes
+                  label: { fr: "Terres australes : Kerguelen, Crozet" }
             - slug: iles-du-pacifique
               label: { fr: Îles du Pacifique }
+              children:
+                - slug: polynesie-francaise
+                  label: { fr: Polynésie française }
+                - slug: nouvelle-caledonie
+                  label: { fr: Nouvelle-Calédonie }
+                - slug: ile-de-paques
+                  label: { fr: Île de Pâques }
+                - slug: clipperton-et-iles-isolees
+                  label: { fr: Clipperton & îles isolées }
+                - slug: nouvelle-zelande
+                  label: { fr: Nouvelle-Zélande }
+                - slug: archipels-menaces-par-le-climat
+                  label: { fr: Archipels menacés par le climat }
+                - slug: autres-archipels-du-pacifique
+                  label: { fr: "Tonga, Hawaï, Galápagos & autres archipels" }
             - slug: iles-d-asie
               label: { fr: Îles d'Asie }
         - slug: deserts
@@ -1956,6 +1999,21 @@
           label: { fr: Villes du Canada }
         - slug: villes-d-europe
           label: { fr: Villes d'Europe }
+          children:
+            - slug: villes-d-italie
+              label: { fr: "Villes d'Italie : Rome, Venise, Naples" }
+            - slug: villes-d-espagne-et-du-portugal
+              label: { fr: Villes d'Espagne & du Portugal }
+            - slug: londres-et-iles-britanniques
+              label: { fr: "Londres, Dublin & îles Britanniques" }
+            - slug: villes-du-benelux
+              label: { fr: Villes de Belgique & des Pays-Bas }
+            - slug: villes-d-europe-centrale-et-de-l-est
+              label: { fr: Villes d'Europe centrale & de l'Est }
+            - slug: villes-nordiques
+              label: { fr: Villes nordiques }
+            - slug: istanbul-et-moscou
+              label: { fr: "Istanbul, Moscou & Saint-Pétersbourg" }
         - slug: villes-d-asie
           label: { fr: Villes d'Asie }
         - slug: villes-du-moyen-orient-et-d-afrique
