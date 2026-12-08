@@ -1,0 +1,23 @@
+title: Soliman le Magnifique
+description: Le sultan Soliman a régné 46 ans sur l'Empire ottoman, de 1520 à 1566, et en a assuré l'expansion au Moyen-Orient et en Europe jusqu'aux portes de Vienne.
+format: unitaire
+approaches: [ portrait ]
+categories: [ empire-ottoman ]
+tags: [ secrets d'histoire, soliman, istanbul ]
+productionYear: 2012
+countries: [ FR ]
+period:
+  start: 1520
+  end: 1566
+zones: [ moyen-orient, europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: 4xRPzpmL3I0, durationSec: 4980 }
+    uploadedAt: 2026-09-04
+    views: 379262
+    likes: 2768
+    status: disponible
+    checkedAt: 2026-12-08

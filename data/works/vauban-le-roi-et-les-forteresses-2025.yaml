@@ -1,0 +1,19 @@
+title: Vauban, le roi et les forteresses
+description: Sébastien Le Prestre de Vauban, personnage méconnu du XVIIe siècle, a fortifié le royaume de Louis XIV. Portrait de l'ingénieur militaire.
+format: unitaire
+approaches: [ portrait ]
+categories: [ grand-siecle, armees-defense, architecture ]
+tags: [ secrets d'histoire, vauban, fortifications, louis xiv ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: HT7D4XhyO7U, durationSec: 6148 }
+    uploadedAt: 2025-04-24
+    views: 310471
+    likes: 3628
+    status: disponible
+    checkedAt: 2026-12-08

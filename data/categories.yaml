@@ -73,6 +73,10 @@
           label: { fr: Vikings }
         - slug: empire-carolingien
           label: { fr: Empire carolingien }
+        - slug: guerre-de-cent-ans
+          label: { fr: Guerre de Cent Ans }
+        - slug: legendes-arthuriennes
+          label: { fr: Légendes arthuriennes }
     - slug: epoque-moderne
       label: { fr: Époque moderne }
       children:
@@ -84,6 +88,12 @@
           label: { fr: Renaissance }
         - slug: siecle-des-lumieres
           label: { fr: Siècle des Lumières }
+        - slug: guerres-de-religion
+          label: { fr: Guerres de religion }
+        - slug: grand-siecle
+          label: { fr: Grand Siècle }
+        - slug: revolution-americaine
+          label: { fr: Révolution américaine }
     - slug: xixe-siecle
       label: { fr: XIXe siècle }
       children:
@@ -93,6 +103,10 @@
           label: { fr: Colonisation }
         - slug: revolution-industrielle
           label: { fr: Révolution industrielle }
+        - slug: restauration
+          label: { fr: Restauration & monarchie de Juillet }
+        - slug: second-empire
+          label: { fr: Second Empire }
     - slug: xxe-siecle
       label: { fr: XXe siècle }
       children:
@@ -135,6 +149,17 @@
       label: { fr: Amérique précolombienne }
     - slug: esclavage-traites
       label: { fr: Esclavage & traites }
+    - slug: monarchies
+      label: { fr: Monarchies & cours royales }
+      children:
+        - slug: monarchie-francaise
+          label: { fr: Monarchie française }
+        - slug: monarchie-britannique
+          label: { fr: Monarchie britannique }
+    - slug: empire-ottoman
+      label: { fr: Empire ottoman }
+    - slug: enigmes-historiques
+      label: { fr: Énigmes historiques }
 
 - slug: geopolitique
   label: { fr: Géopolitique }
@@ -256,6 +281,8 @@
           label: { fr: Musiques électroniques }
         - slug: pop-new-wave
           label: { fr: Pop & new wave }
+        - slug: classique-opera
+          label: { fr: Classique & opéra }
     - slug: peinture-arts-visuels
       label: { fr: Peinture & arts visuels }
       children:
@@ -271,6 +298,10 @@
       label: { fr: Mode & design }
     - slug: photographie
       label: { fr: Photographie }
+    - slug: theatre
+      label: { fr: Théâtre }
+    - slug: sculpture
+      label: { fr: Sculpture }
 
 - slug: nature-environnement
   label: { fr: Nature & environnement }

@@ -1,0 +1,19 @@
+title: Jean de La Fontaine, l'homme à fables
+description: À la découverte de l'un des monuments de la littérature du Grand Siècle, Jean de La Fontaine, dont les vers sont encore récités par des générations d'écoliers.
+format: unitaire
+approaches: [ portrait ]
+categories: [ litterature, grand-siecle ]
+tags: [ secrets d'histoire, la fontaine, fables ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: KJHm1r2mJew, durationSec: 6175 }
+    uploadedAt: 2025-08-07
+    views: 177652
+    likes: 2194
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,20 @@
+title: Jeanne d'Arc, au nom de Dieu
+description: La vie de Jeanne d'Arc, dont on croit tout connaître, et les nombreuses légendes et controverses que son destin a fait naître.
+format: unitaire
+approaches: [ portrait ]
+categories: [ guerre-de-cent-ans ]
+tags: [ secrets d'histoire, jeanne d'arc, orléans, charles vii ]
+productionYear: 2015
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: 13rvkpeADk8, durationSec: 6675 }
+    uploadedAt: 2026-08-14
+    views: 167080
+    likes: 1665
+    status: disponible
+    checkedAt: 2026-12-08

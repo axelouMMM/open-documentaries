@@ -1,0 +1,19 @@
+title: Raphaël, le prodige de la Renaissance
+description: "Peintre virtuose, architecte audacieux, poète : le destin exceptionnel de Raphaël, enfant chéri de la Renaissance."
+format: unitaire
+approaches: [ portrait ]
+categories: [ renaissance, peinture-arts-visuels ]
+tags: [ secrets d'histoire, raphaël, rome, vatican ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: Pu4sX4J-UjI, durationSec: 6833 }
+    uploadedAt: 2025-04-04
+    views: 253257
+    likes: 3335
+    status: disponible
+    checkedAt: 2026-12-08

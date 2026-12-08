@@ -1,0 +1,19 @@
+title: Agatha Christie, l'étrange reine du crime
+description: Stéphane Bern fait découvrir l'une des plus grandes romancières de l'histoire, Agatha Christie, avec la visite privée de son domaine et le récit d'une vie marquée par une disparition restée mystérieuse.
+format: unitaire
+approaches: [ portrait ]
+categories: [ litterature ]
+tags: [ secrets d'histoire, agatha christie, roman policier, angleterre ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: tt5BCVikogU, durationSec: 6124 }
+    uploadedAt: 2025-02-27
+    views: 516350
+    likes: 7360
+    status: disponible
+    checkedAt: 2026-12-08

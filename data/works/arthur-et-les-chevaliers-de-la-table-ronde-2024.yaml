@@ -1,0 +1,20 @@
+title: Arthur et les chevaliers de la Table ronde
+description: Avec historiens, archéologues et spécialistes, Secrets d'Histoire explore les origines historiques du mythe arthurien, de la forêt de Brocéliande aux sites associés à la légende.
+format: unitaire
+approaches: [ enquete ]
+categories: [ legendes-arthuriennes, mythologies ]
+tags: [ secrets d'histoire, roi arthur, brocéliande, graal ]
+productionYear: 2024
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: GvWo3_2tbQU, durationSec: 6704 }
+    uploadedAt: 2026-10-16
+    views: 268475
+    likes: 2080
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Léonard de Vinci, le génie sans frontières
+description: "Peintre virtuose, ingénieur visionnaire, architecte, botaniste, anatomiste : Léonard de Vinci, figure emblématique de la Renaissance."
+format: unitaire
+approaches: [ portrait ]
+categories: [ renaissance, peinture-arts-visuels ]
+tags: [ secrets d'histoire, léonard de vinci ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: saT-jvZCDcM, durationSec: 7867 }
+    uploadedAt: 2025-11-13
+    views: 275300
+    likes: 2300
+    status: disponible
+    checkedAt: 2026-12-08

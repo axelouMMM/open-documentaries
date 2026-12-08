@@ -1,0 +1,20 @@
+title: "Henri IV : le roi de cœur"
+description: La vie du roi Henri IV, qui ramena la stabilité dans un royaume de France déchiré par les guerres de religion.
+format: unitaire
+approaches: [ portrait ]
+categories: [ monarchie-francaise, guerres-de-religion ]
+tags: [ secrets d'histoire, henri iv, édit de nantes ]
+productionYear: 2009
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: uoY27UCZXe4, durationSec: 5363 }
+    uploadedAt: 2026-04-29
+    views: 124784
+    likes: 1412
+    status: disponible
+    checkedAt: 2026-12-08

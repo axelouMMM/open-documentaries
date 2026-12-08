@@ -1,0 +1,19 @@
+title: "Louis XIV : le roi est mort, vive le roi !"
+description: Entre guerres et rayonnement culturel, Louis XIV a placé le royaume au cœur de la politique européenne. Récit de son règne et de sa fin.
+format: unitaire
+approaches: [ portrait ]
+categories: [ monarchie-francaise, grand-siecle ]
+tags: [ secrets d'histoire, louis xiv, versailles ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: Pv2-AFeh0B4, durationSec: 5999 }
+    uploadedAt: 2023-01-25
+    views: 1635704
+    likes: 10732
+    status: disponible
+    checkedAt: 2026-12-08

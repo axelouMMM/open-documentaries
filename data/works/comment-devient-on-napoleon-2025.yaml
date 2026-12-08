@@ -1,0 +1,19 @@
+title: Comment devient-on Napoléon ?
+description: De l'Arc de Triomphe au dôme des Invalides, Secrets d'Histoire retrace la grande épopée de Napoléon Ier, empereur des Français.
+format: unitaire
+approaches: [ portrait ]
+categories: [ empire-napoleonien ]
+tags: [ secrets d'histoire, napoléon ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: 4hx5-6C2MtA, durationSec: 7241 }
+    uploadedAt: 2025-10-16
+    views: 213448
+    likes: 2090
+    status: disponible
+    checkedAt: 2026-12-08
