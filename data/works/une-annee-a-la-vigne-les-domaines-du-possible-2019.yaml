@@ -1,0 +1,22 @@
+title: Une année à la vigne, les domaines du possible
+description: Série documentaire de la RTS en quatre épisodes qui suit, saison après saison, le travail de vignerons romands pendant une année.
+format: serie
+approaches: [ immersion ]
+categories: [ vin-viticulture ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCQyyY2Izw8hin7c8T5YY4sg
+    language: VF
+    videos:
+      - { id: kMVTunLqa58, title: Une année à la vigne - Les domaines du possible (1/4) - Hiver, durationSec: 2731 }
+      - { id: T72GR4V_cVc, title: Une année à la vigne - Les domaines du possible (2/4) - Printemps, durationSec: 2621 }
+      - { id: INHNF9p2B-Y, title: Une année à la vigne - Les domaines du possible (3/4) – Eté, durationSec: 2490 }
+      - { id: hoo8A4Ubhaw, title: Une année à la vigne - Les domaines du possible (4/4) – Automne, durationSec: 2572 }
+    uploadedAt: 2019-08-05
+    views: 26567
+    likes: 255
+    status: disponible
+    checkedAt: 2026-12-08

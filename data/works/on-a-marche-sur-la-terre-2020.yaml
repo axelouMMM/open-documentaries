@@ -1,0 +1,22 @@
+title: On a marché sur la terre
+description: "Série documentaire de la RTS en quatre épisodes : trois vidéastes parcourent l'Europe à la rencontre d'initiatives écologiques (géothermie, ferry électrique, biogaz, pêche responsable…) pour préparer leur film."
+format: serie
+approaches: [ immersion ]
+categories: [ ecologie ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCQyyY2Izw8hin7c8T5YY4sg
+    language: VF
+    videos:
+      - { id: O2P3fWwrNrc, title: "COLLAPSOLOGIE, E-FERRY, GEOTHERMIE", durationSec: 3109 }
+      - { id: QdJtJHY0v1s, title: "BIOGAZ, PÊCHE RESPONSABLE, MAISONS EN CARTON", durationSec: 3093 }
+      - { id: oNXceo1FqeU, title: "SKI BIO, MOZZARELLA ANTI-MAFIA ET TRAITEMENT DE L'EAU", durationSec: 3064 }
+      - { id: QC1gVrUl-jc, title: "STÉRILISATION VOLONTAIRE, SERVEURS RESPONSABLES, COMMUNAUTÉS", durationSec: 3049 }
+    uploadedAt: 2020-04-21
+    views: 15026
+    likes: 355
+    status: disponible
+    checkedAt: 2026-12-08

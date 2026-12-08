@@ -1,0 +1,24 @@
+title: Une seule planète
+description: "Série de la RTS en six épisodes : des familles romandes relèvent le défi de réduire leur empreinte carbone (alimentation, mobilité, logement, objets), accompagnées par des spécialistes."
+format: serie
+approaches: [ immersion ]
+categories: [ ecologie, consommation ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCQyyY2Izw8hin7c8T5YY4sg
+    language: VF
+    videos:
+      - { id: 58yZjCwpT9c, title: Une seule planète épisode 1 - La révélation du bilan, durationSec: 3111 }
+      - { id: Yd7d8dvlbp4, title: Une seule planète épisode 2 – Sur la voie du changement, durationSec: 3124 }
+      - { id: fxLNCcw44Y0, title: Une seule planète épisode 3 - Des changements durables?, durationSec: 3118 }
+      - { id: HsFX9j4QbLE, title: La révélation du bilan, durationSec: 3149 }
+      - { id: QqY4jhAr29E, title: Sur la voie du changement, durationSec: 3150 }
+      - { id: IGfReWTITAA, title: "Une seule planète - épisode 6 : Des changements durables ?", durationSec: 3147 }
+    uploadedAt: 2019-01-29
+    views: 18101
+    likes: 222
+    status: disponible
+    checkedAt: 2026-12-08

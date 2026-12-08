@@ -1,0 +1,21 @@
+title: La Haute route, six jours de randonnée à ski
+description: Documentaire de la RTS en trois parties sur la traversée de la Haute route, de Chamonix à Zermatt, en six jours de randonnée à ski.
+format: serie
+approaches: [ immersion ]
+categories: [ montagnes, loisirs-tourisme ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCQyyY2Izw8hin7c8T5YY4sg
+    language: VF
+    videos:
+      - { id: vJVs0wIt7Pg, title: La Haute route - Six jours de randonnée à ski (1/3), durationSec: 2663 }
+      - { id: 80NU2KNMApk, title: La Haute route - Six jours de randonnée à ski (2/3), durationSec: 2630 }
+      - { id: TIMUtTS16Y8, title: La Haute route - Six jours de randonnée à ski (3/3), durationSec: 2527 }
+    uploadedAt: 2020-01-30
+    views: 270863
+    likes: 1453
+    status: disponible
+    checkedAt: 2026-12-08

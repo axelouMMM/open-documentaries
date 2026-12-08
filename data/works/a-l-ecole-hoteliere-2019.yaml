@@ -1,0 +1,23 @@
+title: À l'école hôtelière
+description: Feuilleton documentaire de la RTS en cinq épisodes qui suit une volée d'étudiants de l'École hôtelière de Lausanne, de leurs débuts en année préparatoire jusqu'au stage pratique.
+format: serie
+approaches: [ immersion ]
+categories: [ education, loisirs-tourisme ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCQyyY2Izw8hin7c8T5YY4sg
+    language: VF
+    videos:
+      - { id: zZ2Qx9bUViU, title: A l'école hôtelière (1/5) – Les débuts, durationSec: 2821 }
+      - { id: wzB0pX8WCi8, title: A l'école hôtelière (2/5) – Le stress du stage, durationSec: 2856 }
+      - { id: ZHXNKcMS9_Y, title: "A l’école hôtelière (3/5) - Pression, travail, succès", durationSec: 2855 }
+      - { id: weUbt_xalm8, title: A l'école hôtelière (4/5) – Fin de semestre, durationSec: 2866 }
+      - { id: v3Ju8ru-xc4, title: A l'école hôtelière (5/5) - Le stage pratique, durationSec: 2876 }
+    uploadedAt: 2019-03-22
+    views: 436564
+    likes: 3810
+    status: disponible
+    checkedAt: 2026-12-08
