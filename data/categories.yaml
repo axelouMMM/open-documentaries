@@ -372,6 +372,33 @@
           label: { fr: Violences faites aux enfants }
         - slug: escroqueries
           label: { fr: Escroqueries et fraudes }
+          children:
+            - slug: arnaques-travaux-depannage
+              label: { fr: Arnaques aux travaux & au dépannage }
+            - slug: arnaques-immobilieres
+              label: { fr: Arnaques immobilières & au logement }
+            - slug: arnaques-automobiles
+              label: { fr: Arnaques à la voiture & au permis }
+            - slug: arnaques-sentimentales
+              label: { fr: Arnaques sentimentales }
+            - slug: arnaques-en-ligne-usurpation
+              label: { fr: "Arnaques en ligne, au téléphone & usurpation d'identité" }
+            - slug: abus-de-faiblesse-seniors
+              label: { fr: Abus de faiblesse & arnaques aux seniors }
+            - slug: escroqueries-financieres
+              label: { fr: Escroqueries financières & placements }
+            - slug: fraude-sociale-fiscale
+              label: { fr: Fraude sociale & fiscale }
+            - slug: fraudes-alimentaires
+              label: { fr: Fraudes alimentaires }
+            - slug: fraudes-sante
+              label: { fr: Fraudes dans la santé }
+            - slug: charlatans-pseudo-medecines
+              label: { fr: "Charlatans, gourous & pseudo-médecines" }
+            - slug: imposteurs-faussaires
+              label: { fr: "Imposteurs, mythomanes & faussaires" }
+            - slug: arnaques-a-la-charite
+              label: { fr: Arnaques à la charité & à la détresse }
     - slug: politique
       label: { fr: Politique }
       children:
