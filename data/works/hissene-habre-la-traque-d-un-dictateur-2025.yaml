@@ -17,3 +17,12 @@ versions:
     likes: 1641
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: msZbFcabu_I, durationSec: 3469 }
+    uploadedAt: 2018-11-29
+    views: 2546810
+    likes: 11262
+    status: disponible
+    checkedAt: 2026-12-08

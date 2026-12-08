@@ -17,3 +17,12 @@ versions:
     likes: 1027
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: HoOCk_2ujsQ, durationSec: 3946 }
+    uploadedAt: 2018-10-15
+    views: 424870
+    likes: 1683
+    status: disponible
+    checkedAt: 2026-12-08
