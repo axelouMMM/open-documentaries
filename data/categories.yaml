@@ -308,6 +308,22 @@
               label: { fr: "Crimes familiaux (parricides, infanticides…)" }
             - slug: empoisonnements
               label: { fr: Empoisonnements }
+            - slug: crimes-passionnels-conjugaux
+              label: { fr: Crimes passionnels & conjugaux }
+            - slug: meurtres-crapuleux
+              label: { fr: Meurtres crapuleux & mobiles financiers }
+            - slug: crimes-sexuels
+              label: { fr: Viols & crimes sexuels }
+            - slug: tueries-de-masse
+              label: { fr: Tueries de masse & fusillades }
+            - slug: police-scientifique-adn
+              label: { fr: "Police scientifique, ADN & preuves" }
+            - slug: affaires-d-etat-morts-suspectes
+              label: { fr: Affaires d'État & morts suspectes }
+            - slug: grandes-affaires-d-autrefois
+              label: { fr: Grandes affaires criminelles d'autrefois }
+            - slug: crimes-de-mineurs
+              label: { fr: Crimes commis par des adolescents }
         - slug: prisons
           label: { fr: Prisons }
         - slug: crime-organise
@@ -370,6 +386,17 @@
               label: { fr: Violences & dérives policières }
         - slug: violences-faites-aux-enfants
           label: { fr: Violences faites aux enfants }
+          children:
+            - slug: pedocriminalite-inceste
+              label: { fr: "Pédocriminalité, inceste & abus sexuels" }
+            - slug: maltraitance-protection-de-l-enfance
+              label: { fr: Maltraitance & protection de l'enfance }
+            - slug: enfants-voles-adoptions-forcees
+              label: { fr: Enfants volés & adoptions forcées }
+            - slug: meurtres-disparitions-d-enfants
+              label: { fr: Meurtres & disparitions d'enfants }
+            - slug: enfants-soldats-exploitation
+              label: { fr: Enfants soldats & exploitation des enfants }
         - slug: escroqueries
           label: { fr: Escroqueries et fraudes }
           children:
@@ -583,6 +610,17 @@
       children:
         - slug: violences-faites-aux-femmes
           label: { fr: Violences faites aux femmes }
+          children:
+            - slug: violences-conjugales-feminicides
+              label: { fr: Violences conjugales & féminicides }
+            - slug: viols-agressions-sexuelles
+              label: { fr: "Viols, agressions sexuelles & soumission chimique" }
+            - slug: harcelement-sexuel-metoo
+              label: { fr: "Harcèlement sexuel, #MeToo & affaires" }
+            - slug: violences-faites-aux-femmes-dans-le-monde
+              label: { fr: Excision & violences faites aux femmes dans le monde }
+            - slug: violences-gynecologiques
+              label: { fr: Violences gynécologiques & obstétricales }
         - slug: feminisme-droits-des-femmes
           label: { fr: Féminisme & droits des femmes }
         - slug: avortement-contraception
