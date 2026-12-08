@@ -1,6 +1,6 @@
 - date: 2026-12-08
   type: verif
-  text: "Vérification des doublons : 78 fiches fusionnées avec une fiche existante (même film mis en ligne sous un autre titre). Les compteurs annoncés par certains lots précédents peuvent donc dépasser le nombre de fiches restantes."
+  text: "Vérification des doublons : 84 fiches fusionnées avec une fiche existante (même film mis en ligne sous un autre titre). Les compteurs annoncés par certains lots précédents peuvent donc dépasser le nombre de fiches restantes."
 - date: 2026-12-08
   type: scan
   text: "DAM - Documentaires Auto / Moto : 94 reportages (routes, police de la route, automobile) + série L'autoroute des vacances + 18 versions"
@@ -39,7 +39,6 @@
     - deux-roues-a-paris-la-police-en-embuscade-2021
     - paris-la-folie-des-deux-roues-2020
     - la-chasse-aux-carjackers-2019
-    - paris-insecurite-routiere-2017
     - delits-routiers-le-tribunal-des-chauffards-2024
     - chocs-frontaux-motards-projetes-les-moyens-extremes-de-sauvetage-2026
     - mariages-sur-l-autoroute-2017
@@ -118,7 +117,6 @@
     - bangkok-sous-l-eau-la-catastrophe-que-le-monde-2025
     - bangladesh-quand-les-inondations-bouleversent-des-millions-de-vies-2026
     - bangladesh-submerge-par-les-eaux-un-pays-en-premiere-2026
-    - biomasse-subventions-et-deforestation-la-face-cachee-de-l-2025
     - bresil-entre-deforestation-barrages-et-resistance-des-peuples-2025
     - camargue-en-peril-la-biodiversite-peut-elle-encore-etre-2025
     - canada-ses-especes-sont-elles-vouees-a-disparaitre-a-2025
@@ -1517,7 +1515,6 @@
     - au-bout-c-est-la-mer-le-fleuve-san-2025
     - le-gange-2-500-km-au-coeur-du-fleuve-2026
     - le-japon-mysterieux-kyoto-entre-temples-et-montagnes-2024
-    - le-japon-secret-les-iles-meconnues-et-mysterieuses-2026
     - au-bout-c-est-la-mer-le-magdalena-colombie-2023
     - le-maroc-authentique-le-tresor-cache-du-maghreb-2025
     - au-bout-c-est-la-mer-le-mississipi-2023
@@ -4026,7 +4023,6 @@
     - loyers-impayes-squats-le-cauchemar-des-proprietaires-2025
     - maison-infestee-ces-habitants-sont-a-bout-2025
     - maladie-chronique-autisme-tetraplegie-ils-ont-peur-de-la-2026
-    - malaisie-au-coeur-d-un-pays-sous-tension-religieuse-2026
     - mamans-en-fauteuil-roulant-leur-quotidien-difficile-2025
     - marins-pecheurs-sauveteurs-ils-risquent-leur-vie-dans-une-2026
     - marseille-ces-concierges-face-au-mepris-des-residents-au-2025
@@ -5971,7 +5967,6 @@
     - l-avocat-de-la-terreur-2025
     - jaipur-maharadjahs-enfants-des-rues-et-pierres-precieuses-2020
     - japon-dans-le-monde-ultra-secret-des-sumos-2025
-    - jaures-l-insoumis-qui-tenaillait-la-republique-2025
     - java-les-heros-du-soufre-2025
     - je-suis-un-cadiou-l-histoire-d-un-captif-2024
     - jean-jaures-est-vivant-2021
@@ -9337,7 +9332,6 @@
     - cambodge-les-tresors-oublies-de-la-civilisation-khmere-2026
     - cameroun-la-guerre-de-la-viande-de-brousse-2026
     - canada-le-dernier-sanctuaire-2026
-    - clovis-la-naissance-d-une-dynastie-2026
     - le-camp-des-milles-2026
     - comment-les-fleurs-ont-survecu-a-l-extinction-des-dinosaures-2026
     - coree-du-nord-les-secrets-de-la-dynastie-kim-2026
