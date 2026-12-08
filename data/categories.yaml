@@ -545,6 +545,30 @@
       children:
         - slug: violences-faites-aux-femmes
           label: { fr: Violences faites aux femmes }
+        - slug: feminisme-droits-des-femmes
+          label: { fr: Féminisme & droits des femmes }
+        - slug: avortement-contraception
+          label: { fr: Avortement & contraception }
+        - slug: sante-des-femmes
+          label: { fr: Santé des femmes }
+        - slug: figures-feminines-de-l-histoire
+          label: { fr: Grandes figures féminines de l'histoire }
+        - slug: epouses-de-dictateurs
+          label: { fr: Épouses de dictateurs & premières dames }
+        - slug: femmes-en-prison-criminelles
+          label: { fr: Femmes en prison & femmes criminelles }
+        - slug: condition-des-femmes-dans-le-monde
+          label: { fr: Condition des femmes dans le monde }
+        - slug: femmes-soldats-combattantes
+          label: { fr: Femmes soldats & combattantes }
+        - slug: femmes-et-sport
+          label: { fr: Femmes & sport }
+        - slug: beaute-image-du-corps
+          label: { fr: "Beauté, corps & image de soi" }
+        - slug: femmes-au-travail
+          label: { fr: Femmes au travail & entrepreneuses }
+        - slug: precarite-des-femmes
+          label: { fr: Femmes SDF & précarité }
     - slug: sexualite
       label: { fr: Sexualité }
       children:
@@ -832,6 +856,27 @@
       label: { fr: Sculpture }
     - slug: patrimoine-musees
       label: { fr: Patrimoine & musées }
+      children:
+        - slug: versailles
+          label: { fr: Château de Versailles }
+        - slug: musees-collections
+          label: { fr: Musées & collections }
+        - slug: monuments-de-paris
+          label: { fr: Monuments de Paris }
+        - slug: souterrains-lieux-abandonnes
+          label: { fr: "Souterrains, catacombes & lieux abandonnés" }
+        - slug: encheres-antiquites
+          label: { fr: "Enchères, antiquités & brocante" }
+        - slug: vols-trafic-d-art
+          label: { fr: Vols & trafic d'œuvres d'art }
+        - slug: restauration-sauvegarde
+          label: { fr: Restauration & sauvegarde du patrimoine }
+        - slug: patrimoine-religieux
+          label: { fr: "Églises, monastères & patrimoine religieux" }
+        - slug: patrimoine-militaire-bunkers
+          label: { fr: Patrimoine militaire & bunkers }
+        - slug: patrimoine-des-regions-de-france
+          label: { fr: Patrimoine des régions de France }
     - slug: gastronomie
       label: { fr: Gastronomie }
       children:
