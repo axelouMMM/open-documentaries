@@ -1,0 +1,19 @@
+title: Zoo de Lyon, 450 animaux en pleine ville
+description: "Le zoo de Lyon, l'un des plus anciens de France, a bien changé depuis sa création. Dix-sept soigneurs s'y relaient jour et nuit pour s'occuper de 450 animaux. Réalisation : Éric Loiget."
+format: unitaire
+approaches: [ immersion ]
+categories: [ zoos-conservation ]
+tags: [ zoo, lyon, soigneurs ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: ofuLWBlQvXc, durationSec: 3119 }
+    uploadedAt: 2025-11-19
+    views: 788
+    likes: 8
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,44 @@
+title: Quand le monde bascule
+description: "Série historique consacrée aux grands tournants de l'après-1945 : de la Libération à Hiroshima, de la création d'Israël à l'Inde de Gandhi, de Suez à Cuba, du Printemps de Prague à Mai 68 et à l'arrivée de la gauche au pouvoir en 1981. Chaque épisode revient sur un événement à l'aide d'archives."
+format: serie
+approaches: [ archives, vulgarisation ]
+categories: [ xxe-siecle, guerre-froide, decolonisation ]
+tags: [ apres-guerre, xxe siecle, guerre froide, mai 68, ve republique ]
+productionYear: 2012
+countries: []
+period:
+  start: 1944
+  end: 1995
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: 802ZenDTVP0, title: 1. Du débarquement au 8 mai 1945, durationSec: 3206 }
+      - { id: 2a6L1w83nyw, title: 2. Hiroshima et Nagasaki, durationSec: 2938 }
+      - { id: mI-bq9rPbRI, title: 3. La création de l'État d'Israël, durationSec: 2944 }
+      - { id: RGpKaFxB7uI, title: 4. L'Inde de Gandhi, durationSec: 3159 }
+      - { id: Wmhy5icvAF0, title: 6. La dissidence après Staline en URSS, durationSec: 3122 }
+      - { id: hO1eBwKea6Y, title: 7. La crise de Suez, durationSec: 2957 }
+      - { id: YjzYNZ7Cu8E, title: 8. Le traité de Rome, durationSec: 2993 }
+      - { id: fV17DgxtgaY, title: 9. La Ve République, durationSec: 3102 }
+      - { id: JKFx2QnhHGU, title: 10. La crise de Cuba et les années Kennedy, durationSec: 3067 }
+      - { id: 1p9eyGT4vWc, title: 11. Les guerres israélo-arabes, durationSec: 3168 }
+      - { id: XWq4IM0_e5E, title: 12. Le Printemps de Prague, durationSec: 2950 }
+      - { id: CbvPS7fRGTI, title: 13. Martin Luther King et la lutte pour les droits civiques, durationSec: 3042 }
+      - { id: o51wIN9bj_g, title: 14. La conquête de l'espace, durationSec: 2966 }
+      - { id: ZgX6DHe71IQ, title: "15. Année 68 : le Mai français", durationSec: 3094 }
+      - { id: jIdoB48jFOY, title: 16. La fin des années faciles, durationSec: 3116 }
+      - { id: avZU3ChDQQc, title: 17. Terrorisme et nationalisme, durationSec: 3145 }
+      - { id: 09Em0-guWuM, title: 18. La fin de la guerre du Vietnam, durationSec: 3045 }
+      - { id: Jdo0iBqZ364, title: 19. L'alternance et les années Mitterrand, durationSec: 3169 }
+      - { id: PtTJR2fsaEc, title: L'ONU après la guerre froide, durationSec: 3242 }
+      - { id: 3ayLcb3-BVQ, title: La vie à l'ère numérique, durationSec: 3133 }
+      - { id: oOEUjknlwAs, title: Réduire les gaz à effet de serre, durationSec: 3124 }
+    uploadedAt: 2023-09-20
+    views: 361609
+    likes: 2775
+    status: disponible
+    checkedAt: 2026-12-08
+    missingEpisodes: [ 5 ]

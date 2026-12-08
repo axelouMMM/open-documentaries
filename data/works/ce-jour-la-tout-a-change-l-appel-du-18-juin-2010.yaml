@@ -1,0 +1,23 @@
+title: "Ce jour-là, tout a changé : l'appel du 18 juin"
+description: En pleine débâcle, Charles de Gaulle, tout juste promu général, gagne Londres pour demander l'aide de Churchill. Apprenant que Pétain demande l'armistice, il lance son appel. Récit des heures qui ont tout changé.
+format: unitaire
+approaches: [ docu-fiction ]
+categories: [ campagne-de-france-1940, resistance ]
+tags: [ de gaulle, appel du 18 juin, churchill, londres ]
+productionYear: 2010
+countries: []
+period:
+  start: 1940
+  end: 1940
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: RRzLyIA6E4Y, durationSec: 3073 }
+    uploadedAt: 2026-01-24
+    views: 3292
+    likes: 32
+    status: disponible
+    checkedAt: 2026-12-08

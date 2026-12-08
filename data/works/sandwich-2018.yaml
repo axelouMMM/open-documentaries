@@ -1,0 +1,20 @@
+title: Sandwich
+description: Après avoir vécu en ne consommant que des produits français, Benjamin Carle tente de fabriquer lui-même, de A à Z, tous les ingrédients d'un simple sandwich, du blé de la farine jusqu'au pain.
+format: unitaire
+approaches: [ immersion ]
+categories: [ agriculture-alimentation, artisanat-savoir-faire ]
+tags: [ benjamin carle, sandwich, fait maison, alimentation ]
+productionYear: 2018
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: HyVJ5JR7DVQ, durationSec: 5478 }
+    uploadedAt: 2026-07-08
+    views: 338
+    likes: 3
+    status: disponible
+    checkedAt: 2026-12-08

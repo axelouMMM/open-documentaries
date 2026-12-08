@@ -1,0 +1,22 @@
+title: La bataille de Dunkerque
+description: Des vétérans racontent comment, à bord de bateaux sans défense, ils ont traversé la Manche pour évacuer les soldats bloqués à Dunkerque en 1940.
+format: unitaire
+approaches: [ archives ]
+categories: [ campagne-de-france-1940 ]
+tags: [ dunkerque, operation dynamo, veterans ]
+countries: []
+period:
+  start: 1940
+  end: 1940
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: xVazTItA9fE, durationSec: 3201 }
+    uploadedAt: 2024-07-27
+    views: 6020
+    likes: 81
+    status: disponible
+    checkedAt: 2026-12-08

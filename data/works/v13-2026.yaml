@@ -1,0 +1,25 @@
+title: V13
+description: "Série sur le procès des attentats du 13 novembre 2015 à Paris et Saint-Denis : la traque manquée d'Abdelhamid Abaaoud, l'enquête qui relie les cellules de Paris et de Bruxelles, la salle d'audience construite pour ce procès hors normes."
+format: serie
+approaches: [ enquete ]
+categories: [ terrorisme, justice-tribunaux ]
+tags: [ 13 novembre, bataclan, attentats de bruxelles, proces ]
+countries: [ FR ]
+period:
+  start: 2015
+  end: 2022
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: Jxo6_iaMGQo, title: 1. Ce que nous redoutions depuis longtemps, durationSec: 3034 }
+      - { id: 8nusImHqIC4, title: 3. Une enquête qui fait un million de pages, durationSec: 3063 }
+      - { id: H4ruJZ3SVGM, title: 4. Ce procès n'est comparable à rien, durationSec: 3020 }
+    uploadedAt: 2026-11-14
+    views: 199604
+    likes: 648
+    status: disponible
+    checkedAt: 2026-12-08
+    missingEpisodes: [ 2 ]

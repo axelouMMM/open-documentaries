@@ -1,0 +1,20 @@
+title: Cyber Guérilla 2.0
+description: Internet est devenu un champ de bataille où s'affrontent hackers, services de renseignement, organisations criminelles et experts en cybersécurité, des attaques contre les banques à celles contre les infrastructures.
+format: unitaire
+approaches: [ enquete ]
+categories: [ cybersecurite ]
+tags: [ hackers, dark web, cyberattaques, renseignement ]
+productionYear: 2016
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: TCEkvUX5RKY, durationSec: 2626 }
+    uploadedAt: 2026-07-01
+    views: 173668
+    likes: 1746
+    status: disponible
+    checkedAt: 2026-12-08

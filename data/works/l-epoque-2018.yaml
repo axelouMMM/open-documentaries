@@ -1,0 +1,20 @@
+title: L'Époque
+description: Dans les mois qui suivent les attentats de Paris, une jeunesse prend la nuit. Le film donne la parole à cette génération qui cherche sa place dans un monde qu'elle ne comprend pas et veut en changer les règles.
+format: unitaire
+approaches: [ immersion ]
+categories: [ jeunesse ]
+tags: [ paris, nuit, generation, apres-attentats ]
+productionYear: 2018
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: kOg-4x8iZGY, durationSec: 5111 }
+    uploadedAt: 2026-01-21
+    views: 775
+    likes: 38
+    status: disponible
+    checkedAt: 2026-12-08

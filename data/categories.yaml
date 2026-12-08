@@ -56,6 +56,9 @@
       label: { fr: Météorologie }
     - slug: paleontologie
       label: { fr: Paléontologie & espèces disparues }
+      children:
+        - slug: dinosaures
+          label: { fr: Dinosaures }
 
 - slug: histoire
   label: { fr: Histoire }
@@ -138,6 +141,10 @@
           label: { fr: Totalitarismes }
         - slug: entre-deux-guerres
           label: { fr: Entre-deux-guerres }
+        - slug: ve-republique
+          label: { fr: Ve République }
+        - slug: construction-europeenne
+          label: { fr: Construction européenne }
     - slug: guerre
       label: { fr: Guerre }
       children:
@@ -249,6 +256,8 @@
           label: { fr: Police & maintien de l'ordre }
         - slug: violences-faites-aux-enfants
           label: { fr: Violences faites aux enfants }
+        - slug: tueurs-en-serie
+          label: { fr: Tueurs en série }
     - slug: politique
       label: { fr: Politique }
       children:
@@ -306,6 +315,10 @@
           label: { fr: Natation }
         - slug: equitation
           label: { fr: Équitation }
+        - slug: course-a-pied
+          label: { fr: Course à pied et trail }
+        - slug: sport-automobile
+          label: { fr: Sport automobile }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
     - slug: femmes
@@ -334,6 +347,11 @@
       label: { fr: Loisirs & tourisme }
     - slug: droits-humains
       label: { fr: Droits humains & dissidence }
+      children:
+        - slug: traite-des-etres-humains
+          label: { fr: Traite des êtres humains }
+    - slug: chasse
+      label: { fr: Chasse }
 
 - slug: economie
   label: { fr: Économie }
@@ -349,6 +367,8 @@
       children:
         - slug: peche
           label: { fr: Pêche }
+        - slug: vin-viticulture
+          label: { fr: Vin et viticulture }
     - slug: fiscalite
       label: { fr: Fiscalité & évasion fiscale }
     - slug: pensee-economique
@@ -399,6 +419,8 @@
       label: { fr: Patrimoine & musées }
     - slug: gastronomie
       label: { fr: Gastronomie }
+    - slug: tatouage
+      label: { fr: Tatouage }
 
 - slug: nature-environnement
   label: { fr: Nature & environnement }
@@ -408,6 +430,9 @@
       children:
         - slug: oceans-vie-marine
           label: { fr: Océans & vie marine }
+          children:
+            - slug: cetaces
+              label: { fr: Cétacés }
         - slug: insectes
           label: { fr: Insectes }
         - slug: oiseaux
@@ -436,6 +461,8 @@
           label: { fr: Parasites }
         - slug: comportement-animal
           label: { fr: Comportement animal }
+        - slug: zoos-conservation
+          label: { fr: Zoos et conservation }
     - slug: climat
       label: { fr: Climat }
     - slug: ecologie
@@ -443,6 +470,8 @@
       children:
         - slug: renaturation
           label: { fr: Renaturation & retour du sauvage }
+        - slug: biodiversite
+          label: { fr: Biodiversité }
     - slug: paysages-milieux
       label: { fr: Paysages & milieux naturels }
       children:

@@ -1,0 +1,22 @@
+title: Méga Mécanique
+description: "En Australie, des équipes de mécaniciens, d'électriciens et de chaudronniers interviennent sur des machines géantes qui tournent jour et nuit : terminal charbonnier de Newcastle, équipements miniers et ferroviaires, remplacement d'un réacteur d'Airbus A330 à Brisbane."
+format: serie
+approaches: [ immersion ]
+categories: [ ingenierie, travail ]
+tags: [ australie, maintenance, mecanique, industrie lourde ]
+productionYear: 2019
+countries: []
+zones: [ oceanie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: Fm0SDSAMhKE, title: Opération maintenance, durationSec: 2849 }
+      - { id: MhQDxJhohGg, title: Mission sous haute tension, durationSec: 2850 }
+      - { id: K091BdNVPro, title: Un réacteur de six tonnes sur un A330, durationSec: 2850 }
+    uploadedAt: 2026-09-12
+    views: 236390
+    likes: 934
+    status: disponible
+    checkedAt: 2026-12-08

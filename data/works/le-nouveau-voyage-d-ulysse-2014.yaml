@@ -1,0 +1,21 @@
+title: Le nouveau voyage d'Ulysse
+description: "Série documentaire qui fait le tour du bassin méditerranéen pour se demander comment profiter des ressources sans nuire à l'environnement : le défi de l'énergie, puis les menaces qui pèsent sur la biodiversité."
+format: serie
+approaches: [ enquete ]
+categories: [ ecologie, energie, biodiversite ]
+tags: [ mediterranee, developpement durable ]
+productionYear: 2014
+countries: []
+zones: [ europe, afrique, moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCKJMRXzevfAXL_HpnflmBFg
+    language: VF
+    videos:
+      - { id: WHgebL3K31c, title: "L'énergie, le défi", durationSec: 3121 }
+      - { id: UvXhaGYl97w, title: La biodiversité menacée, durationSec: 3021 }
+    uploadedAt: 2022-10-02
+    views: 1893
+    likes: 23
+    status: disponible
+    checkedAt: 2026-12-08
