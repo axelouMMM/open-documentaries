@@ -1,0 +1,49 @@
+# Configuration du scanner. Voir scanner/README.md.
+
+# Rythme : un 429 de YouTube bloque l'IP plusieurs heures. On reste très en dessous.
+pacing:
+  # Pause aléatoire entre deux vidéos (secondes).
+  detailsPauseSec: [15, 25]
+  # Pause aléatoire entre deux chaînes pendant le listing (secondes).
+  listPauseSec: [4, 8]
+  # Nombre maximum de fiches détaillées par exécution.
+  maxDetailsPerRun: 80
+  # Écart minimum entre deux exécutions de « details » (minutes).
+  minGapMinutes: 60
+  # Refroidissement imposé après un 429 / page anti-bot (heures).
+  cooldownHours: 6
+
+# Arguments ajoutés à chaque appel yt-dlp.
+# lang=fr : sans ça, YouTube renvoie des titres traduits en anglais.
+ytdlp:
+  extraArgs: ['--extractor-args', 'youtube:lang=fr', '--sleep-requests', '1.5']
+
+# Pré-tri par titre (expressions régulières, insensibles à la casse).
+# Uniquement des formats qui ne sont JAMAIS des documentaires.
+# Un format douteux ne va pas ici : il est soumis au tri humain.
+titles:
+  global:
+    - '\bbande[- ]annonce\b'
+    - '\btrailer\b'
+  channels:
+    # LCP : émissions politiques et séances
+    UCHGFbA0KWBgf6gMbyUCZeCQ:
+      - "Lundi C'est Politique"
+      - "Monday's Politics"
+      - 'Chaque voix compte'
+      - 'Every Voice Counts'
+      - 'grand oral'
+      - '\b\d{2}/\d{2}/\d{4}\b'
+    # TVMonaco : magazines
+    UCruc0IJTMxi0aeMLEBBMfTw:
+      - 'HOT TRACK'
+      - 'MONACO EFFECT'
+    # Off Investigation : entretiens et revues d'actualité
+    UCEFGCs68E9Vr5te5qZuJsbg:
+      - 'Mondialités'
+      - 'Global (Affairs|News)'
+      - 'World Affairs'
+      - 'CERCLE OFF'
+    # Science & Vie TV : conférences
+    UCjcb1y2tnESxL19A2OX_APA:
+      - '#FDLS'
