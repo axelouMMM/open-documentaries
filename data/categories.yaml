@@ -466,6 +466,27 @@
           label: { fr: Retraite }
     - slug: education
       label: { fr: Éducation }
+      children:
+        - slug: ecole-college-lycee
+          label: { fr: "École, collège & lycée" }
+        - slug: universites-grandes-ecoles
+          label: { fr: Universités & grandes écoles }
+        - slug: apprentissage-formation-pro
+          label: { fr: Apprentissage & formation professionnelle }
+        - slug: decrochage-echec-scolaire
+          label: { fr: "Décrochage, échec scolaire & illettrisme" }
+        - slug: handicap-inclusion-scolaire
+          label: { fr: "Handicap, troubles dys & inclusion scolaire" }
+        - slug: enfants-surdoues
+          label: { fr: Enfants surdoués & HPI }
+        - slug: pedagogies-alternatives
+          label: { fr: Pédagogies alternatives & école du futur }
+        - slug: internats-ecoles-strictes
+          label: { fr: Internats & écoles à la discipline stricte }
+        - slug: ecole-d-autrefois
+          label: { fr: L'école d'autrefois }
+        - slug: ecole-dans-le-monde
+          label: { fr: L'école dans le monde }
     - slug: migrations
       label: { fr: Migrations }
       children:
@@ -486,6 +507,23 @@
           label: { fr: Opioïdes & héroïne }
     - slug: logement
       label: { fr: Logement & villes }
+      children:
+        - slug: mal-logement-sans-abri
+          label: { fr: Mal-logement & sans-abri }
+        - slug: expulsions-loyers-impayes
+          label: { fr: "Expulsions, huissiers & loyers impayés" }
+        - slug: conflits-de-voisinage
+          label: { fr: Conflits de voisinage & copropriétés }
+        - slug: banlieues-grands-ensembles
+          label: { fr: "Banlieues, cités & grands ensembles" }
+        - slug: crise-du-logement
+          label: { fr: Crise du logement & accès à la propriété }
+        - slug: renovation-energetique
+          label: { fr: Rénovation énergétique & passoires thermiques }
+        - slug: habitat-alternatif
+          label: { fr: "Habitat alternatif : van, cabane & autoconstruction" }
+        - slug: nuisibles-maisons-infestees
+          label: { fr: Nuisibles & maisons infestées }
     - slug: armees-defense
       label: { fr: Armées & défense }
       children:
@@ -643,6 +681,21 @@
       children:
         - slug: pauvrete
           label: { fr: Pauvreté et précarité }
+          children:
+            - slug: sans-abri-sdf
+              label: { fr: SDF & sans-abri }
+            - slug: surendettement
+              label: { fr: Surendettement & dettes }
+            - slug: nouveaux-pauvres-precarite
+              label: { fr: Précarité & nouveaux pauvres en France }
+            - slug: bidonvilles-favelas
+              label: { fr: Bidonvilles & favelas }
+            - slug: pauvrete-aux-etats-unis
+              label: { fr: Pauvreté aux États-Unis }
+            - slug: charite-solidarite
+              label: { fr: "Charité, solidarité & associations" }
+            - slug: pauvrete-dans-le-monde
+              label: { fr: Pauvreté dans le monde }
     - slug: vieillesse
       label: { fr: Vieillesse & dépendance }
     - slug: services-publics
