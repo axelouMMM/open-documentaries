@@ -1,7 +1,9 @@
 ---
+import Sidebar from '../components/Sidebar.astro';
 import Base from '../layouts/Base.astro';
+import { siteData } from '../lib/site';
 ---
 <Base>
-  <p slot="sidebar">sidebar</p>
+  <Sidebar slot="sidebar" data={siteData()} />
   <div class="content"><h1>Catalogue (temporaire)</h1></div>
 </Base>

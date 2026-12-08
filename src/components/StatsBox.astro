@@ -1,0 +1,12 @@
+---
+import { t } from '../i18n/fr';
+import { ymd, type SiteData } from '../lib/site';
+
+interface Props { data: SiteData }
+const { data } = Astro.props;
+---
+<div class="stats bevel">
+  <b>{data.visibleCount.toLocaleString('fr-FR')}</b> {t('stats.docs')} · <b>{data.catalog.channels.length}</b> {t('stats.channels')}<br />
+  {t('stats.lastScan')} <b>{data.lastScan ? ymd(data.lastScan) : '—'}</b><br />
+  +<b>{data.addedThisWeek}</b> {t('stats.thisWeek')}
+</div>

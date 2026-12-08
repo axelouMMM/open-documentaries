@@ -1,0 +1,25 @@
+---
+import { t, type I18nKey } from '../i18n/fr';
+import { ymd, type SiteData } from '../lib/site';
+
+interface Props { data: SiteData }
+const { data } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const entries = data.changelog.slice(0, 5);
+---
+<section class="changelog bevel" aria-labelledby="changelog-title">
+  <h2 class="panel-t" id="changelog-title"><span>{t('changelog.title')}</span><span aria-hidden="true">⟳</span></h2>
+  {entries.length === 0 ? (
+    <p class="t" style="padding: 6px 10px">{t('changelog.empty')}</p>
+  ) : (
+    <ol>
+      {entries.map((e) => (
+        <li>
+          <div class="d"><time datetime={ymd(e.date)}>{ymd(e.date)}</time><span class={`k ${e.type}`}>{t(`changelog.type.${e.type}` as I18nKey)}</span></div>
+          <div class="t">{e.text}</div>
+        </li>
+      ))}
+    </ol>
+  )}
+  <a class="more" href={`${base}nouveautes/`}>{t('changelog.all')}</a>
+</section>

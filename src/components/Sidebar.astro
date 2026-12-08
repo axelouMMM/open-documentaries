@@ -1,0 +1,28 @@
+---
+import { t } from '../i18n/fr';
+import { ancestorsOf } from '../lib/categories';
+import type { SiteData } from '../lib/site';
+import CategoryTree from './CategoryTree.astro';
+import ChangelogPanel from './ChangelogPanel.astro';
+import StatsBox from './StatsBox.astro';
+
+interface Props { data: SiteData; current?: string | null }
+const { data, current = null } = Astro.props;
+const open = new Set(current ? [...ancestorsOf(current, data.flat), current] : []);
+---
+<details class="sidebar-toggle" open>
+  <summary class="bevel">{t('sidebar.toggle')}</summary>
+  <nav class="tree bevel" aria-labelledby="tree-title">
+    <h2 class="panel-t" id="tree-title"><span>{t('sidebar.categories')}</span><span aria-hidden="true">▤</span></h2>
+    <div class="body">
+      <CategoryTree nodes={data.catalog.tree} flat={data.flat} counts={data.counts} current={current} open={open} />
+    </div>
+  </nav>
+  <StatsBox data={data} />
+  <ChangelogPanel data={data} />
+</details>
+<script>
+  // Collapsed by default on small screens, always open on desktop.
+  const d = document.querySelector<HTMLDetailsElement>('.sidebar-toggle');
+  if (d && window.matchMedia('(max-width: 800px)').matches) d.open = false;
+</script>

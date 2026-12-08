@@ -1,0 +1,31 @@
+---
+import Sidebar from '../components/Sidebar.astro';
+import { t, type I18nKey } from '../i18n/fr';
+import Base from '../layouts/Base.astro';
+import { siteData, ymd } from '../lib/site';
+
+const data = siteData();
+const base = import.meta.env.BASE_URL;
+const titles = new Map(data.catalog.works.map((w) => [w.slug, w.title]));
+---
+<Base title={t('changelog.title')}>
+  <Sidebar slot="sidebar" data={data} />
+  <h1 class="panel-t"><span>{t('changelog.pageTitle')}</span></h1>
+  <div class="content changelog" style="margin-top: 0">
+    {data.changelog.length === 0 ? <p>{t('changelog.empty')}</p> : (
+      <ol>
+        {data.changelog.map((e) => (
+          <li>
+            <div class="d"><time datetime={ymd(e.date)}>{ymd(e.date)}</time><span class={`k ${e.type}`}>{t(`changelog.type.${e.type}` as I18nKey)}</span></div>
+            <div class="t">{e.text}</div>
+            {e.works.length > 0 && (
+              <ul>
+                {e.works.map((s) => <li style="border: 0; padding: 1px 0"><a href={`${base}doc/${s}/`}>{titles.get(s) ?? s}</a></li>)}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ol>
+    )}
+  </div>
+</Base>

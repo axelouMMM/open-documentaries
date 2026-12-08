@@ -1,0 +1,39 @@
+---
+import type { FlatNode } from '../lib/categories';
+import { urlPathOf } from '../lib/categories';
+import type { CategoryNode } from '../lib/schema';
+
+interface Props {
+  nodes: CategoryNode[];
+  flat: Map<string, FlatNode>;
+  counts: Map<string, number>;
+  current: string | null;
+  /** slugs to render open: current node and its ancestors */
+  open: Set<string>;
+}
+
+const { nodes, flat, counts, current, open } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<ul>
+  {nodes.map((n) => {
+    const count = counts.get(n.slug) ?? 0;
+    const href = `${base}c/${urlPathOf(n.slug, flat)}/`;
+    const cls = count === 0 ? 'empty' : undefined;
+    const link = (
+      <a class="node" href={href} aria-current={n.slug === current ? 'page' : undefined}>
+        {flat.get(n.slug)?.label} <span class="n">{count}</span>
+      </a>
+    );
+    return n.children.length > 0 ? (
+      <li class={cls}>
+        <details open={open.has(n.slug)}>
+          <summary><span class="twisty" aria-hidden="true"></span>{link}</summary>
+          <Astro.self nodes={n.children} flat={flat} counts={counts} current={current} open={open} />
+        </details>
+      </li>
+    ) : (
+      <li class:list={['leaf', cls]}><span class="twisty" aria-hidden="true"></span>{link}</li>
+    );
+  })}
+</ul>
