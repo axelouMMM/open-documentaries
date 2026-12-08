@@ -669,6 +669,26 @@
       children:
         - slug: seconde-main
           label: { fr: Occasion et seconde main }
+        - slug: pouvoir-d-achat-systeme-d
+          label: { fr: "Pouvoir d'achat, bons plans & système D" }
+        - slug: discount-low-cost
+          label: { fr: "Discount, déstockage & low cost" }
+        - slug: soldes-black-friday
+          label: { fr: "Soldes, Black Friday & promotions" }
+        - slug: noel-et-fetes-commerciales
+          label: { fr: Noël & fêtes commerciales }
+        - slug: cosmetiques-parfums-beaute
+          label: { fr: "Cosmétiques, parfums & beauté" }
+        - slug: regimes-minceur-bien-etre
+          label: { fr: "Régimes, minceur & marché du bien-être" }
+        - slug: produits-dangereux-defauts
+          label: { fr: Produits dangereux & défauts de fabrication }
+        - slug: obsolescence-gaspillage
+          label: { fr: Obsolescence programmée & gâchis }
+        - slug: consommation-responsable
+          label: { fr: Consommation responsable & sobriété }
+        - slug: bricolage-maison-electromenager
+          label: { fr: "Bricolage, maison & électroménager" }
     - slug: grande-distribution
       label: { fr: Grande distribution }
     - slug: salons-foires
