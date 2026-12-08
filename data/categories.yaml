@@ -294,6 +294,20 @@
           children:
             - slug: erreurs-judiciaires
               label: { fr: Erreurs judiciaires & condamnations contestées }
+            - slug: grands-proces
+              label: { fr: Grands procès }
+            - slug: crimes-de-guerre-justice-internationale
+              label: { fr: "Crimes de guerre, traque des criminels & justice internationale" }
+            - slug: peine-de-mort
+              label: { fr: Peine de mort }
+            - slug: justice-des-mineurs
+              label: { fr: Justice des mineurs }
+            - slug: metiers-de-la-justice
+              label: { fr: "Juges, avocats, huissiers : métiers de la justice" }
+            - slug: audiences-tribunaux
+              label: { fr: Audiences & comparutions au quotidien }
+            - slug: justice-civile-familiale
+              label: { fr: "Justice civile & familiale (divorces, voisinage, héritages)" }
         - slug: police-maintien-de-l-ordre
           label: { fr: Police & maintien de l'ordre }
         - slug: violences-faites-aux-enfants
