@@ -1,0 +1,22 @@
+title: "Pearl Harbor : le radar avait détecté les avions japonais !"
+description: Lors de l'attaque japonaise de Pearl Harbor, la surprise est totale. Pourtant, Roosevelt s'attendait à une attaque et un radar avait repéré les avions. Enquête sur un traumatisme américain.
+format: unitaire
+approaches: [ enquete, archives ]
+categories: [ guerre-du-pacifique ]
+tags: [ pearl harbor, roosevelt, 1941 ]
+countries: []
+period:
+  start: 1941
+  end: 1941
+zones: [ amerique-du-nord, asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 3kz6Fj-IQa0, durationSec: 4629 }
+    uploadedAt: 2026-10-17
+    views: 138351
+    likes: 545
+    status: disponible
+    checkedAt: 2026-12-08

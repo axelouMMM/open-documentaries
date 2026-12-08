@@ -1,0 +1,22 @@
+title: "Vercors 1944 : la forteresse de la Résistance française"
+description: "Juillet 1944 : depuis 1942, le plateau du Vercors, forteresse naturelle, est devenu un bastion de la Résistance. Récit de son écrasement par les Allemands."
+format: unitaire
+approaches: [ archives ]
+categories: [ resistance ]
+tags: [ vercors, maquis, 1944 ]
+countries: []
+period:
+  start: 1942
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: KY61-slVSB0, durationSec: 3484 }
+    uploadedAt: 2026-10-13
+    views: 53445
+    likes: 226
+    status: disponible
+    checkedAt: 2026-12-08

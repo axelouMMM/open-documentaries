@@ -1,0 +1,24 @@
+title: Megastadium
+description: "Série sur les grands stades du football européen, deux par épisode : Wembley et l'Allianz Arena, Johan Cruyff Arena et Parken, Gazprom Arena et stade olympique de Bakou, Hampden Park et Aviva Stadium, Bucarest et Puskás Arena, Rome et San Mamés."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ ingenierie, football ]
+tags: [ stades, architecture, euro 2020 ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 75b4xOp5EnU, title: Rome et Bilbao, durationSec: 3125 }
+      - { id: x7lNcjxgosY, title: Saint-Pétersbourg et Bakou, durationSec: 3011 }
+      - { id: Q5lLG11VzsQ, title: Amsterdam et Copenhague, durationSec: 3074 }
+      - { id: FNsW45PiG_k, title: Londres et Munich, durationSec: 3043 }
+      - { id: 2jutiwczMnQ, title: Bucarest et Budapest, durationSec: 3090 }
+      - { id: AhlHc-0m9YA, title: Glasgow et Dublin, durationSec: 3054 }
+    uploadedAt: 2026-06-19
+    views: 21537
+    likes: 394
+    status: disponible
+    checkedAt: 2026-12-08

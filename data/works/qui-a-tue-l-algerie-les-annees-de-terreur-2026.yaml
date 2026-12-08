@@ -1,0 +1,22 @@
+title: Qui a tué l'Algérie ? Enquête sur les années de terreur
+description: "La décennie noire algérienne : effondrement politique, montée du terrorisme islamiste, manipulations du pouvoir et blessures encore ouvertes d'une guerre civile."
+format: unitaire
+approaches: [ enquete, archives ]
+categories: [ terrorisme, afrique ]
+tags: [ algérie, décennie noire, gia ]
+countries: []
+period:
+  start: 1991
+  end: 2002
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: VF5dbYkrymY, durationSec: 4625 }
+    uploadedAt: 2026-05-30
+    views: 1280429
+    likes: 5387
+    status: disponible
+    checkedAt: 2026-12-08

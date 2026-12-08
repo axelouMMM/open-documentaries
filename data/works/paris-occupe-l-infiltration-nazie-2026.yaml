@@ -1,0 +1,22 @@
+title: "Paris occupé : l'infiltration nazie"
+description: Le 14 juin 1940, les Allemands entrent dans Paris. La croix gammée flotte sur la tour Eiffel et la capitale devient un enjeu de la propagande nazie.
+format: unitaire
+approaches: [ archives ]
+categories: [ seconde-guerre-mondiale, regime-de-vichy ]
+tags: [ occupation, paris, propagande ]
+countries: []
+period:
+  start: 1940
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: V-fDClqJoLk, durationSec: 3143 }
+    uploadedAt: 2026-09-07
+    views: 1124775
+    likes: 3621
+    status: disponible
+    checkedAt: 2026-12-08

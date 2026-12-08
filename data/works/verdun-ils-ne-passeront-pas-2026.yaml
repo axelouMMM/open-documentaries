@@ -1,0 +1,22 @@
+title: Verdun, ils ne passeront pas
+description: "De février à décembre 1916, armées française et allemande s'affrontent près de 300 jours pour quelques collines : l'une des batailles les plus marquantes de la Première Guerre mondiale. Version longue."
+format: unitaire
+approaches: [ archives ]
+categories: [ premiere-guerre-mondiale ]
+tags: [ verdun, 1916 ]
+countries: []
+period:
+  start: 1916
+  end: 1916
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: KespeIrHUN0, durationSec: 4867 }
+    uploadedAt: 2026-07-26
+    views: 240534
+    likes: 1698
+    status: disponible
+    checkedAt: 2026-12-08

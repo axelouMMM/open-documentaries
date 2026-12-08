@@ -1,0 +1,22 @@
+title: "Provence, août 1944 : l'autre débarquement"
+description: "Le 15 août 1944, deux mois après la Normandie, les Alliés débarquent en Provence. Nom de code : Dragoon. Objectif : prendre Toulon et Marseille puis remonter vers le nord."
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation ]
+tags: [ opération dragoon, provence, toulon ]
+countries: []
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: HEGPvXrLDdM, durationSec: 3104 }
+    uploadedAt: 2026-11-09
+    views: 37275
+    likes: 199
+    status: disponible
+    checkedAt: 2026-12-08

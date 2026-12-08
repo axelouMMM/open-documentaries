@@ -502,6 +502,8 @@
       label: { fr: Inventions }
     - slug: accidents-technologiques
       label: { fr: Accidents & catastrophes technologiques }
+    - slug: robotique
+      label: { fr: Robotique }
 
 - slug: sante
   label: { fr: Santé }
@@ -530,6 +532,8 @@
       label: { fr: Industrie pharmaceutique & dispositifs médicaux }
     - slug: grossesse-naissance
       label: { fr: Grossesse & naissance }
+    - slug: histoire-de-la-medecine
+      label: { fr: Histoire de la médecine }
 
 - slug: religions-croyances
   label: { fr: Religions & croyances }
