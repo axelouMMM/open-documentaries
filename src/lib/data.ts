@@ -121,8 +121,21 @@ export function validateCatalog(c: Catalog): string[] {
 
   const channelSet = new Set(c.channels.map((ch) => ch.id));
   const workSet = new Set<string>();
+  const videoOwner = new Map<string, string>();
   for (const w of c.works) {
     workSet.add(w.slug);
+    for (const v of w.versions) {
+      for (const vid of v.videos) {
+        const owner = videoOwner.get(vid.id);
+        if (owner !== undefined) {
+          problems.push(
+            owner === w.slug
+              ? `works/${w.slug}.yaml : vidéo « ${vid.id} » listée plusieurs fois`
+              : `works/${w.slug}.yaml : vidéo « ${vid.id} » déjà présente dans works/${owner}.yaml`,
+          );
+        } else videoOwner.set(vid.id, w.slug);
+      }
+    }
     for (const cat of w.categories) {
       if (!categorySet.has(cat)) problems.push(`works/${w.slug}.yaml : catégorie inconnue « ${cat} »`);
     }

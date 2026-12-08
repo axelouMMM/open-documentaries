@@ -53,6 +53,7 @@ describe('loadCatalog — invalid data', () => {
     ['slug-categorie-duplique', 'histoire'],
     ['unitaire-deux-videos', 'doc-deux'],
     ['fichier-slug-invalide', 'Mon Doc'],
+    ['video-dupliquee', 'DUPLIQUEE01'],
   ];
 
   test.each(cases)('%s raises a CatalogError naming %s', (dir, needle) => {
