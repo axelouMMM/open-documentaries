@@ -1,0 +1,20 @@
+title: Léon, au-delà de l'or
+description: "Filmé par son propre père, Léon Marchand ouvre ses portes pendant l'année charnière qui suit ses titres olympiques : le récit d'un champion de 23 ans qui doit retrouver le goût de la compétition. Seul le dernier épisode est disponible."
+format: serie
+approaches: [ portrait ]
+categories: [ natation ]
+tags: [ léon marchand, jeux olympiques ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCh4o9ioiqbUveUrCLP8Wv6A
+    language: VF
+    videos:
+      - { id: u0GZVtZ7thM, title: Épisode 3, durationSec: 2479 }
+    uploadedAt: 2026-08-09
+    views: 351764
+    likes: 11549
+    status: disponible
+    checkedAt: 2026-12-08
+    missingEpisodes: [ 1, 2 ]

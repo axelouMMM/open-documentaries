@@ -1,0 +1,20 @@
+title: Vendée Globe, seuls autour du monde
+description: "Avaries, accidents, coups de pression et exploits : la série suit six skippers du Vendée Globe, Jérémie Beyou, Conrad Colman, Clarisse Crémer, Violette Dorange, Pip Hare et Thomas Ruyant. Seul le dernier épisode est disponible."
+format: serie
+approaches: [ immersion ]
+categories: [ sports-nautiques ]
+tags: [ vendée globe, voile, course au large ]
+countries: [ FR ]
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCh4o9ioiqbUveUrCLP8Wv6A
+    language: VF
+    videos:
+      - { id: 8NUsuNxBYHo, title: Entrer dans la légende, durationSec: 2653 }
+    uploadedAt: 2026-10-25
+    views: 67256
+    likes: 717
+    status: disponible
+    checkedAt: 2026-12-08
+    missingEpisodes: [ 1, 2, 3, 4, 5 ]

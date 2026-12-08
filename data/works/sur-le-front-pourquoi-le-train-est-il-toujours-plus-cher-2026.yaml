@@ -1,0 +1,19 @@
+title: "Sur le front : pourquoi le train est-il toujours plus cher ?"
+description: En France, le prix des billets de train augmente alors que l'Espagne expérimente des trains régionaux gratuits. Pourquoi est-il souvent moins cher de voyager en avion ?
+format: unitaire
+approaches: [ enquete ]
+categories: [ ferroviaire, services-publics ]
+tags: [ hugo clément, sncf, prix des billets ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UClGvEUx13urexHOyrGpAqMA
+    language: VF
+    videos:
+      - { id: f5rnM-XbhCs, durationSec: 3078 }
+    uploadedAt: 2026-04-05
+    views: 313091
+    likes: 5039
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: "Riviera 76 : le Woodstock français"
+description: "Été 1976 : les promoteurs de Woodstock veulent recréer le festival sur le circuit du Castellet. Joe Cocker, Jimmy Cliff ou Magma y jouent pendant trois jours. L'histoire oubliée et chaotique de Riviera 76."
+format: unitaire
+approaches: [ archives ]
+categories: [ rock-punk ]
+tags: [ riviera 76, festival, castellet ]
+countries: [ FR ]
+period:
+  start: 1976
+  end: 1976
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCh4o9ioiqbUveUrCLP8Wv6A
+    language: VF
+    videos:
+      - { id: dqH2jLPEa_w, durationSec: 3626 }
+    uploadedAt: 2026-07-31
+    views: 101373
+    likes: 1976
+    status: disponible
+    checkedAt: 2026-12-08

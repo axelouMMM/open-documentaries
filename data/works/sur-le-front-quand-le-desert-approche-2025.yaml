@@ -1,0 +1,19 @@
+title: "Sur le front : quand le désert approche"
+description: Hugo Clément enquête sur les pluies de sable venues du Sahara qui s'abattent sur la France et rencontre ceux qui tentent de retarder l'avancée du désert.
+format: unitaire
+approaches: [ enquete ]
+categories: [ climat, paysages-milieux ]
+tags: [ hugo clément, désertification, sahara ]
+countries: [ FR ]
+zones: [ europe, afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UClGvEUx13urexHOyrGpAqMA
+    language: VF
+    videos:
+      - { id: U_yOBlI0_W0, durationSec: 3137 }
+    uploadedAt: 2025-04-28
+    views: 193817
+    likes: 1616
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,20 @@
+title: "Sur le front : comment échapper à la canicule en ville ?"
+description: Comment sauver les arbres en ville ? Qu'est-ce qui fait le plus baisser la température ? Existe-t-il une alternative à la climatisation ? Hugo Clément enquête sur l'adaptation des villes aux canicules.
+format: unitaire
+approaches: [ enquete ]
+categories: [ climat, logement ]
+tags: [ hugo clément, canicule, îlots de chaleur ]
+productionYear: 2023
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UClGvEUx13urexHOyrGpAqMA
+    language: VF
+    videos:
+      - { id: X1O3wCVxvUo, durationSec: 3118 }
+    uploadedAt: 2026-09-04
+    views: 30996
+    likes: 260
+    status: disponible
+    checkedAt: 2026-12-08

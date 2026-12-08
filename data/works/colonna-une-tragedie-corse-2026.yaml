@@ -1,0 +1,21 @@
+title: Colonna, une tragédie corse
+description: À travers la trajectoire d'Yvan Colonna, militant nationaliste condamné pour l'assassinat du préfet Claude Érignac, la série raconte par la voix de ses protagonistes soixante ans de malentendus entre la Corse et l'État.
+format: serie
+approaches: [ enquete, archives ]
+categories: [ histoire-regionale, terrorisme, politique ]
+tags: [ corse, yvan colonna, préfet érignac, nationalisme ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCh4o9ioiqbUveUrCLP8Wv6A
+    language: VF
+    videos:
+      - { id: GU6rF3kzsJI, title: Épisode 1, durationSec: 2699 }
+      - { id: ssmFM_SJzyw, title: Épisode 2, durationSec: 2842 }
+      - { id: fiU6v_cUDBU, title: Épisode 3, durationSec: 2636 }
+    uploadedAt: 2026-06-13
+    views: 170887
+    likes: 1592
+    status: disponible
+    checkedAt: 2026-12-08

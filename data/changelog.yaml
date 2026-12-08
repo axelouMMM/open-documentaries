@@ -1,5 +1,56 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — France Télévisions et Sur le front
+  works:
+    - affaire-lola-le-vrai-visage-de-dahbia-benkired-2026
+    - vendee-globe-seuls-autour-du-monde-2026
+    - bilal-hassani-l-histoire-intime-d-un-artiste-singulier-2026
+    - la-classe-dehors-2026
+    - cia-les-guerres-secretes-de-l-apres-11-septembre-2026
+    - narcorama-2026
+    - la-fabrique-du-mensonge-brigitte-macron-2026
+    - dans-l-enfer-de-l-utmb-2026
+    - l-ete-98-le-dernier-avant-internet-2026
+    - au-coeur-de-la-justice-des-enfants-2026
+    - immersion-au-coeur-de-burning-man-2026
+    - si-j-etais-sage-femme-2026
+    - les-cercles-du-silence-l-affaire-le-scouarnec-2026
+    - leon-au-dela-de-l-or-2026
+    - les-cowboys-nota-bene-2026
+    - les-gens-du-nord-2026
+    - les-samourais-la-verite-derriere-le-mythe-2026
+    - mbappe-la-diplomatie-du-ballon-rond-2026
+    - renaud-a-coeur-perdu-2026
+    - riviera-76-le-woodstock-francais-2026
+    - colonna-une-tragedie-corse-2026
+    - sur-le-front-alerte-rouge-sur-le-vin-2025
+    - sur-le-front-biocarburants-biogaz-le-grand-enfumage-2025
+    - sur-le-front-cargos-geants-2026
+    - sur-le-front-comment-echapper-a-la-canicule-en-ville-2023
+    - sur-le-front-des-animaux-menaces-tout-pour-les-sauver-2020
+    - sur-le-front-faut-il-interdire-la-chasse-en-enclos-2021
+    - sur-le-front-la-face-cachee-du-recyclage-2021
+    - sur-le-front-la-verite-sur-le-saumon-2026
+    - sur-le-front-la-voiture-a-hydrogene-peut-elle-nous-sauver-2023
+    - sur-le-front-les-petits-secrets-de-nos-telephones-portables-2026
+    - sur-le-front-medicaments-la-bombe-a-retardement-2025
+    - sur-le-front-orages-inondations-sommes-nous-prets-2023
+    - sur-le-front-ou-finissent-nos-vetements-2026
+    - sur-le-front-ou-sont-passes-nos-oiseaux-2025
+    - sur-le-front-parcs-naturels-la-grande-mascarade-2026
+    - sur-le-front-plages-en-france-d-ou-vient-tout-ce-sable-2023
+    - sur-le-front-comment-transformer-nos-maisons-2025
+    - sur-le-front-pourquoi-le-train-est-il-toujours-plus-cher-2026
+    - sur-le-front-quand-le-desert-approche-2025
+    - sur-le-front-qui-se-fait-du-ble-avec-nos-aliments-2023
+    - sur-le-front-de-l-amazonie-2021
+    - sur-le-front-de-nos-glaciers-2021
+    - sur-le-front-des-coraux-2021
+    - sur-le-front-des-dauphins-2021
+    - sur-le-front-des-forets-francaises-2021
+    - sur-le-front-du-pole-nord-2021
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — RMC Découverte et National Geographic
   works:
     - 11-septembre-le-jour-ou-le-monde-a-bascule-2026

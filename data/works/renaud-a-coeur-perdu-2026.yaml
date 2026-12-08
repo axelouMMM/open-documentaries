@@ -1,0 +1,19 @@
+title: Renaud, à cœur perdu
+description: Pour ses 50 ans de carrière, le parcours d'un artiste qui a mis sa vie en chansons et ses chansons dans nos vies, raconté par ses proches les plus intimes.
+format: unitaire
+approaches: [ portrait ]
+categories: [ chanson-francaise ]
+tags: [ renaud ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCh4o9ioiqbUveUrCLP8Wv6A
+    language: VF
+    videos:
+      - { id: md-Q-8KO0Z0, durationSec: 8478 }
+    uploadedAt: 2026-05-15
+    views: 274606
+    likes: 5066
+    status: disponible
+    checkedAt: 2026-12-08

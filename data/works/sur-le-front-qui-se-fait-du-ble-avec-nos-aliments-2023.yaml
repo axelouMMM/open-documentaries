@@ -1,0 +1,20 @@
+title: "Sur le front : qui se fait du blé avec nos aliments ?"
+description: "Pénuries d'un côté, surproduction de l'autre : la France produit de moins en moins de courgettes mais croule sous le blé destiné à l'exportation. Enquête sur notre souveraineté alimentaire."
+format: unitaire
+approaches: [ enquete ]
+categories: [ agriculture-alimentation, mondialisation ]
+tags: [ hugo clément, blé, exportations ]
+productionYear: 2023
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UClGvEUx13urexHOyrGpAqMA
+    language: VF
+    videos:
+      - { id: T753L_rvNAE, durationSec: 3117 }
+    uploadedAt: 2026-09-18
+    views: 167686
+    likes: 962
+    status: disponible
+    checkedAt: 2026-12-08

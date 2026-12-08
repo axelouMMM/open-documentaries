@@ -1,0 +1,20 @@
+title: Sur le front des forêts françaises
+description: "La forêt française s'étend, mais surtout grâce à des plantations : des champs d'arbres plutôt que des forêts naturelles. Enquête sur l'industrialisation de la forêt."
+format: unitaire
+approaches: [ enquete ]
+categories: [ forets ]
+tags: [ hugo clément, sylviculture, monoculture ]
+productionYear: 2021
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UClGvEUx13urexHOyrGpAqMA
+    language: VF
+    videos:
+      - { id: RB42WnBV3Mk, durationSec: 3125 }
+    uploadedAt: 2026-08-20
+    views: 36961
+    likes: 522
+    status: disponible
+    checkedAt: 2026-12-08

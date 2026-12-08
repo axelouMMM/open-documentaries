@@ -1,0 +1,21 @@
+title: Narcorama
+description: "Plongée dans l'écosystème de la drogue à Marseille : une fresque sociale et historique sur la façon dont la drogue circule dans la ville, de la French Connection aux narcotrafiquants d'aujourd'hui. Deux épisodes sur six sont disponibles."
+format: serie
+approaches: [ enquete, archives ]
+categories: [ crime-organise, drogues-addictions ]
+tags: [ marseille, french connection, narcotrafic ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCh4o9ioiqbUveUrCLP8Wv6A
+    language: VF
+    videos:
+      - { id: oFuamtm9VNw, title: Comment Marseille est devenue le terrain des narcos, durationSec: 2768 }
+      - { id: HFkeTDtgnfU, title: Les Trente Glorieuses de la French Connection, durationSec: 2435 }
+    uploadedAt: 2026-10-09
+    views: 736903
+    likes: 2810
+    status: disponible
+    checkedAt: 2026-12-08
+    missingEpisodes: [ 2, 4, 5, 6 ]

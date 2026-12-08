@@ -1,0 +1,19 @@
+title: Les gens du Nord
+description: "Par un tissage de témoignages et d'archives en partie colorisées, l'histoire du Nord racontée par ses habitants : un territoire d'une variété inattendue."
+format: unitaire
+approaches: [ archives ]
+categories: [ histoire-regionale ]
+tags: [ nord, hauts-de-france, mines ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCh4o9ioiqbUveUrCLP8Wv6A
+    language: VF
+    videos:
+      - { id: SgnkTxe_hdg, durationSec: 5559 }
+    uploadedAt: 2026-05-21
+    views: 154136
+    likes: 2131
+    status: disponible
+    checkedAt: 2026-12-08

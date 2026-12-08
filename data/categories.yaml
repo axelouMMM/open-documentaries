@@ -123,6 +123,8 @@
           label: { fr: Restauration & monarchie de Juillet }
         - slug: second-empire
           label: { fr: Second Empire }
+        - slug: far-west
+          label: { fr: Far West & conquête de l'Ouest }
     - slug: xxe-siecle
       label: { fr: XXe siècle }
       children:
@@ -178,6 +180,10 @@
       label: { fr: Empire ottoman }
     - slug: enigmes-historiques
       label: { fr: Énigmes historiques }
+    - slug: histoire-regionale
+      label: { fr: Histoire des régions de France }
+    - slug: japon-feodal
+      label: { fr: Japon féodal & samouraïs }
 
 - slug: geopolitique
   label: { fr: Géopolitique }
@@ -273,6 +279,12 @@
           label: { fr: Cyclisme }
         - slug: handisport
           label: { fr: Handisport }
+        - slug: football
+          label: { fr: Football }
+        - slug: sports-nautiques
+          label: { fr: Sports nautiques & voile }
+        - slug: natation
+          label: { fr: Natation }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
     - slug: femmes
@@ -339,6 +351,8 @@
           label: { fr: Pop & new wave }
         - slug: classique-opera
           label: { fr: Classique & opéra }
+        - slug: chanson-francaise
+          label: { fr: Chanson française }
     - slug: peinture-arts-visuels
       label: { fr: Peinture & arts visuels }
       children:
@@ -459,6 +473,8 @@
           label: { fr: Automobile }
         - slug: ferroviaire
           label: { fr: Trains & ferroviaire }
+        - slug: maritime
+          label: { fr: Transport maritime }
     - slug: inventions
       label: { fr: Inventions }
     - slug: accidents-technologiques

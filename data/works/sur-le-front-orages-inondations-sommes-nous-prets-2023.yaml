@@ -1,0 +1,20 @@
+title: "Sur le front : orages, inondations, sommes-nous prêts ?"
+description: Un Français sur quatre est menacé par les inondations, et les orages sont de plus en plus intenses. Hugo Clément révèle les failles de la prévention.
+format: unitaire
+approaches: [ enquete ]
+categories: [ catastrophes-naturelles, climat ]
+tags: [ hugo clément, inondations, orages ]
+productionYear: 2023
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UClGvEUx13urexHOyrGpAqMA
+    language: VF
+    videos:
+      - { id: f_JZMixNbf8, durationSec: 3133 }
+    uploadedAt: 2026-11-06
+    views: 92789
+    likes: 475
+    status: disponible
+    checkedAt: 2026-12-08
