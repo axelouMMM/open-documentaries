@@ -1,0 +1,19 @@
+title: Poulets de campagne
+description: Reportage de Tout ça (ne nous rendra pas le Congo) qui suit le travail quotidien d'un policier dans la commune rurale de Flobecq.
+format: unitaire
+approaches: [ immersion ]
+categories: [ police-maintien-de-l-ordre, monde-rural ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCNG9VVd57cl3Rcq8cSgpZlQ
+    language: VF
+    videos:
+      - { id: 5OcKhVWVJ4E, durationSec: 3080 }
+    uploadedAt: 2022-09-16
+    views: 78534
+    likes: 726
+    status: disponible
+    checkedAt: 2026-12-08
