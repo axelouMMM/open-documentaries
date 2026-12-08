@@ -1,0 +1,32 @@
+---
+import Sidebar from '../components/Sidebar.astro';
+import { countryLabel, t } from '../i18n/fr';
+import Base from '../layouts/Base.astro';
+import { siteData } from '../lib/site';
+
+const data = siteData();
+const base = import.meta.env.BASE_URL;
+const counts = new Map<string, number>();
+for (const i of data.index) for (const c of i.channels) counts.set(c, (counts.get(c) ?? 0) + 1);
+const channels = [...data.catalog.channels].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+---
+<Base title={t('channels.title')}>
+  <Sidebar slot="sidebar" data={data} />
+  <h1 class="panel-t"><span>{t('channels.title')}</span><span style="font-weight: 400">{channels.length}</span></h1>
+  <div class="content">
+    <p>{t('channels.intro')}</p>
+    {channels.length === 0 ? <p>{t('channels.empty')}</p> : (
+      <table class="facts">
+        <tbody>
+          {channels.map((c) => (
+            <tr>
+              <td><a href={`${base}?chaine=${c.id}`}>{c.name}</a></td>
+              <td class="label">{countryLabel(c.country)}</td>
+              <td class="label">{counts.get(c.id) ?? 0} {(counts.get(c.id) ?? 0) === 1 ? t('catalog.count.one') : t('catalog.count.many')}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    )}
+  </div>
+</Base>

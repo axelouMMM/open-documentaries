@@ -1,0 +1,47 @@
+---
+import Sidebar from '../components/Sidebar.astro';
+import { REPO_URL, t } from '../i18n/fr';
+import Base from '../layouts/Base.astro';
+import { siteData } from '../lib/site';
+
+const data = siteData();
+---
+<Base title={t('about.title')}>
+  <Sidebar slot="sidebar" data={data} />
+  <h1 class="panel-t"><span>{t('about.title')}</span></h1>
+  <div class="content">
+    <p>
+      <strong>open-documentaries</strong> est une bibliothèque open-source de documentaires de qualité,
+      disponibles gratuitement sur YouTube, en français (VF) ou sous-titrés en français (VOSTFR).
+      Sa particularité : une classification très fine, avec des catégories sur plusieurs niveaux et de nombreux filtres.
+    </p>
+
+    <h2>Ce qui entre dans le catalogue</h2>
+    <ul>
+      <li>Une durée d’au moins <strong>40 minutes</strong> (pour une série : la durée totale).</li>
+      <li>Une publication par une <a href={`${import.meta.env.BASE_URL}chaines/`}>chaîne approuvée</a>, dont le documentaire est le métier — pas de reposts.</li>
+      <li>Une qualité vidéo d’au moins <strong>720p</strong>.</li>
+      <li>Une version française, ou des sous-titres français ajoutés par la chaîne (les sous-titres automatiques de YouTube ne comptent pas).</li>
+      <li>Un vrai documentaire : pas de conférence, de débat, de podcast filmé ni de compilation.</li>
+    </ul>
+
+    <h2>Comment le catalogue est tenu à jour</h2>
+    <p>
+      La curation est faite par un humain, avec l’aide de Claude (Anthropic) : des recherches régulières proposent de
+      nouveaux documentaires, qui ne sont ajoutés qu’après validation. Chaque mise à jour apparaît dans les
+      <a href={`${import.meta.env.BASE_URL}nouveautes/`}>nouveautés</a>.
+      Aucune note n’est attribuée : le catalogue sert à trouver, pas à classer.
+    </p>
+
+    <h2>Open-source</h2>
+    <p>
+      Le code et les données sont sur <a href={REPO_URL} rel="noopener">GitHub</a>.
+      Code sous licence MIT ; données du catalogue sous licence CC BY-SA 4.0.
+      Les vidéos restent la propriété de leurs auteurs et sont hébergées par YouTube ;
+      le lecteur intégré utilise le mode « confidentialité renforcée » (youtube-nocookie.com).
+    </p>
+
+    <h2>Crédits</h2>
+    <p>Logo : Tux, créé par Larry Ewing avec The GIMP, ici avec un pot de pop-corn.</p>
+  </div>
+</Base>
