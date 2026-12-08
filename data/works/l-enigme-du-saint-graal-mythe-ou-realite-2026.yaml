@@ -1,0 +1,19 @@
+title: "L'énigme du Saint Graal : mythe ou réalité ?"
+description: "Enquête sur l'un des objets les plus connus et les plus mystérieux de l'histoire : Le saint-Graal. Depuis des siècles, le Saint Graal fascine historiens, croyants et aventuriers du monde entier. Objet sacré, coupe du Christ, trésor caché ou simple légende médiévale… le mystère reste entier."
+format: unitaire
+approaches: [ enquete ]
+categories: [ legendes-arthuriennes, christianisme ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCH-kpxfF4TUEuGqUBj6HVRg
+    language: VF
+    videos:
+      - { id: 8-h7rXHnBtY, durationSec: 3210 }
+    uploadedAt: 2026-06-01
+    views: 84959
+    likes: 585
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Alcatraz, la prison de l'enfer
+description: La prison d'Alcatraz a enfermé les pires criminels de l'histoire des États-Unis, dans des conditions carcérales que certains ont qualifiées d'inhumaines.
+format: unitaire
+approaches: [ enquete ]
+categories: [ prisons ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCH-kpxfF4TUEuGqUBj6HVRg
+    language: VF
+    videos:
+      - { id: Q0a_V-2-u80, durationSec: 3135 }
+    uploadedAt: 2026-10-20
+    views: 58935
+    likes: 273
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "La Joconde : le mystère de Mona Lisa"
+description: "La Joconde. Le Louvre a accueilli neuf millions de visiteurs l'année dernière, et beaucoup ne viennent que pour elle, peinte par l'un des plus grands artistes de l'histoire : Léonard de Vinci. Un visage qui paraît presque vivant, un sourire énigmatique, un regard dont on jure qu'il vous suit."
+format: unitaire
+approaches: [ enquete ]
+categories: [ peinture-arts-visuels, renaissance ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCH-kpxfF4TUEuGqUBj6HVRg
+    language: VF
+    videos:
+      - { id: w2ZHG7phaS8, durationSec: 3157 }
+    uploadedAt: 2026-10-06
+    views: 46657
+    likes: 179
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,23 @@
+title: Constructions fatales
+description: "Crash d'avion, accidents de montagnes russes, ruptures de barrages, effondrements d'immeubles et de ponts : retour sur les catastrophes causées par des défauts de conception ou de construction, et sur ce qu'elles ont changé."
+format: serie
+approaches: [ enquete ]
+categories: [ accidents-technologiques, ingenierie ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCH-kpxfF4TUEuGqUBj6HVRg
+    language: VF
+    videos:
+      - { id: 7dNCLYVZ-uc, title: Le Boeing Qui a Perdu le Contrôle, durationSec: 3105 }
+      - { id: N6LSojG8Urc, title: Le pires Accidents de Montagnes Russes, durationSec: 3028 }
+      - { id: PPkiuCikzQs, title: Les Pires Ruptures de Barrages, durationSec: 3134 }
+      - { id: tTxzNEA9YSQ, title: Les Pires Effondrements d'Immeubles, durationSec: 3088 }
+      - { id: KEuPA6Ic10s, title: Les Pires Effondrements de Ponts, durationSec: 3107 }
+    uploadedAt: 2026-09-21
+    views: 200918
+    likes: 876
+    status: disponible
+    checkedAt: 2026-12-08

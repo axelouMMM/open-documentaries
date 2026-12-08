@@ -1,0 +1,19 @@
+title: À la recherche du trésor perdu des Templiers
+description: Aucune légende n'a suscité autant de convoitises que celle du trésor des Templiers. Depuis plus de sept cents ans, la fortune amassée par ces moines-soldats alimente les recherches et les spéculations. Leurs biens sont saisis dans la journée, et se révèlent moins considérables qu'espéré. La légende naît de cet écart.
+format: unitaire
+approaches: [ enquete ]
+categories: [ templiers, enigmes-historiques ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCH-kpxfF4TUEuGqUBj6HVRg
+    language: VF
+    videos:
+      - { id: Tia63w0pNhM, durationSec: 3154 }
+    uploadedAt: 2026-10-27
+    views: 74893
+    likes: 346
+    status: disponible
+    checkedAt: 2026-12-08
