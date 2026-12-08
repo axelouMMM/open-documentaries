@@ -1,0 +1,19 @@
+title: "Urgences : ils attendent des heures pour soigner leur enfant"
+description: Aux urgences pédiatriques, chaque minute compte, mais le manque de personnel complique de plus en plus la prise en charge des enfants. En pleine épidémie saisonnière de bronchiolite, les salles d’attente débordent et certains parents patientent plusieurs heures avant de voir un médecin.
+format: unitaire
+approaches: [ immersion ]
+categories: [ systeme-de-sante ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC-0wSz-p4M32k0zH4llzp8A
+    language: VF
+    videos:
+      - { id: cGk_rW3B67A, durationSec: 3845 }
+    uploadedAt: 2026-11-15
+    views: 139086
+    likes: 667
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Paris : au cœur de la délinquance nocturne"
+description: À Paris, la délinquance a explosé ces dernières années. Les criminels sont de plus en plus organisés, rendant la situation de plus en plus complexe.
+format: unitaire
+approaches: [ immersion ]
+categories: [ police-maintien-de-l-ordre ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC-0wSz-p4M32k0zH4llzp8A
+    language: VF
+    videos:
+      - { id: 6wtBem-q8mA, durationSec: 3128 }
+    uploadedAt: 2025-03-14
+    views: 293299
+    likes: 1658
+    status: disponible
+    checkedAt: 2026-12-08
