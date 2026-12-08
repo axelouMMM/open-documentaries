@@ -1,0 +1,22 @@
+title: "1918 : la seconde bataille de la Marne"
+description: "De mars à juillet 1918, l'Allemagne lance cinq offensives pour percer les lignes alliées. Chars, aviation et renseignement : comment les Alliés l'ont stoppée aux portes de Paris."
+format: unitaire
+approaches: [ archives ]
+categories: [ premiere-guerre-mondiale ]
+tags: [ bataille de la marne, 1918, offensive allemande ]
+countries: []
+period:
+  start: 1918
+  end: 1918
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: RQNOzw0gFCA, durationSec: 3237 }
+    uploadedAt: 2026-10-08
+    views: 102407
+    likes: 518
+    status: disponible
+    checkedAt: 2026-12-08

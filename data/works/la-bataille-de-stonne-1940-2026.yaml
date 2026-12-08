@@ -1,0 +1,22 @@
+title: La bataille de Stonne, le plus important affrontement de 1940
+description: "Du 15 au 17 mai 1940, l'armée française affronte la Wehrmacht à Stonne : l'une des plus importantes et des plus sanglantes batailles de la campagne de l'Ouest."
+format: unitaire
+approaches: [ archives ]
+categories: [ campagne-de-france-1940 ]
+tags: [ stonne, ardennes, chars ]
+countries: []
+period:
+  start: 1940
+  end: 1940
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: NBO47w2TmTY, durationSec: 3092 }
+    uploadedAt: 2026-10-02
+    views: 150293
+    likes: 571
+    status: disponible
+    checkedAt: 2026-12-08

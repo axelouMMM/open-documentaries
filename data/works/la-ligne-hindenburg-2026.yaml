@@ -1,0 +1,22 @@
+title: "La ligne Hindenburg : l'imprenable défense allemande de 1918"
+description: En 1917, les Allemands édifient d'Arras à Soissons une puissante ligne de fortifications, la ligne Hindenburg. Récit de son assaut en 1918.
+format: unitaire
+approaches: [ archives ]
+categories: [ premiere-guerre-mondiale ]
+tags: [ ligne hindenburg, saint-quentin, fortifications ]
+countries: []
+period:
+  start: 1917
+  end: 1918
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: iWubQkqdVm4, durationSec: 3152 }
+    uploadedAt: 2026-09-24
+    views: 207908
+    likes: 807
+    status: disponible
+    checkedAt: 2026-12-08

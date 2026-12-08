@@ -1,0 +1,22 @@
+title: "12 septembre 1944 : Dompaire, le choc des titans"
+description: Près de Dompaire, dans les Vosges, les chars de la 2e DB tombent sur d'importantes forces blindées allemandes prêtes à fondre sur les lignes alliées. Récit d'une bataille de trente-six heures.
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation ]
+tags: [ 2e db, leclerc, chars, vosges ]
+countries: []
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: vYNo3E5p2NE, durationSec: 3933 }
+    uploadedAt: 2026-09-12
+    views: 129151
+    likes: 473
+    status: disponible
+    checkedAt: 2026-12-08

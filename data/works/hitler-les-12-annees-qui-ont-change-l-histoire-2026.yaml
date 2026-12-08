@@ -1,0 +1,22 @@
+title: "Hitler : les 12 années qui ont changé l'histoire du monde"
+description: De l'Allemagne fragilisée par la crise des années 1930 à la chute de Berlin en 1945, comment Hitler a pris le pouvoir et entraîné l'Europe dans la guerre.
+format: unitaire
+approaches: [ archives ]
+categories: [ totalitarismes, seconde-guerre-mondiale ]
+tags: [ hitler, nazisme, troisième reich ]
+countries: []
+period:
+  start: 1933
+  end: 1945
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: Lrpw-nh_Amc, durationSec: 4964 }
+    uploadedAt: 2026-10-23
+    views: 3060314
+    likes: 9826
+    status: disponible
+    checkedAt: 2026-12-08

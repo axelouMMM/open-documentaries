@@ -1,5 +1,56 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — agrégateurs (imineo)
+  works:
+    - 12-septembre-1944-dompaire-le-choc-des-titans-2026
+    - 17-octobre-1961-le-documentaire-clandestin-2026
+    - 1914-1918-la-bataille-sanglante-des-vosges-2026
+    - 1918-les-marines-americains-au-bois-belleau-2026
+    - 1940-comment-la-france-s-est-effondree-2026
+    - 24-heures-avec-la-securite-secrete-du-president-2026
+    - 300-ans-sous-l-ocean-le-tresor-des-corsaires-2026
+    - airbus-a400m-l-avion-militaire-pompier-de-l-air-2026
+    - al-qaida-le-jour-ou-tout-a-commence-2026
+    - alienor-d-aquitaine-la-femme-la-plus-puissante-du-moyen-age-2026
+    - angela-merkel-la-physicienne-devenue-femme-la-plus-puissante-2026
+    - aout-1944-le-siege-de-marseille-2026
+    - australie-les-derniers-combattants-nomades-2026
+    - hampden-park-et-aviva-stadium-2026
+    - 1918-la-seconde-bataille-de-la-marne-2026
+    - bresil-zika-l-etrange-epidemie-2026
+    - bunker-cities-les-nouvelles-villes-forteresses-2026
+    - cambodge-les-tresors-oublies-de-la-civilisation-khmere-2026
+    - cameroun-la-guerre-de-la-viande-de-brousse-2026
+    - canada-le-dernier-sanctuaire-2026
+    - clovis-la-naissance-d-une-dynastie-2026
+    - le-camp-des-milles-2026
+    - comment-les-fleurs-ont-survecu-a-l-extinction-des-dinosaures-2026
+    - coree-du-nord-les-secrets-de-la-dynastie-kim-2026
+    - d-day-les-premieres-heures-du-debarquement-2026
+    - dalida-les-secrets-d-une-femme-2026
+    - de-gaulle-l-homme-qui-a-sauve-la-france-2026
+    - des-carolingiens-aux-capetiens-2026
+    - dunkerque-400-000-soldats-allies-pris-au-piege-2026
+    - elisabeth-ii-les-crises-qui-ont-marque-son-regne-2026
+    - equitation-francaise-400-ans-d-histoire-2026
+    - famille-royale-la-mission-secrete-du-prince-harry-2026
+    - georges-marchais-ascension-et-chute-2026
+    - guerre-14-18-les-chiens-du-diable-2026
+    - guerre-d-algerie-maurice-audin-la-disparition-2026
+    - heros-ou-traitre-la-verite-sur-philippe-petain-2026
+    - hitler-les-12-annees-qui-ont-change-l-histoire-2026
+    - irma-l-un-des-plus-violents-ouragans-de-l-histoire-2026
+    - juifs-d-algerie-juifs-arabes-en-terre-d-islam-2026
+    - karl-von-den-steinen-iles-marquises-2026
+    - klaus-barbie-l-homme-qui-incarnait-la-terreur-2026
+    - kyys-la-chamane-une-enigme-vieille-de-300-ans-2026
+    - la-bataille-de-stonne-1940-2026
+    - la-fin-du-clan-assad-2026
+    - la-legende-des-hydravions-2026
+    - la-ligne-hindenburg-2026
+    - la-veritable-histoire-des-premiers-jeux-olympiques-2026
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — BLAST, Science & Vie et Public Sénat
   works:
     - juges-serie-blast-2026

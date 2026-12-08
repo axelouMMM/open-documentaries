@@ -1,0 +1,22 @@
+title: "D-Day : les premières heures du Débarquement"
+description: Le 6 juin 1944, plus de 150 000 soldats alliés débarquent en Normandie. Sur Omaha Beach, l'opération tourne presque au désastre.
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation ]
+tags: [ d-day, omaha beach, normandie ]
+countries: []
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: ULJ31So7AAU, durationSec: 4000 }
+    uploadedAt: 2026-10-19
+    views: 42785
+    likes: 193
+    status: disponible
+    checkedAt: 2026-12-08

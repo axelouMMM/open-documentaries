@@ -1,0 +1,22 @@
+title: "Août 1944 : le siège de Marseille"
+description: "15 août 1944 : les Alliés lancent l'opération Dragoon en Provence. Dès le lendemain, l'armée B française du général de Lattre marche sur Marseille. Récit de la libération de la ville."
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation ]
+tags: [ opération dragoon, marseille, de lattre ]
+countries: []
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: yiksc3yACpw, durationSec: 3311 }
+    uploadedAt: 2026-11-19
+    views: 41427
+    likes: 226
+    status: disponible
+    checkedAt: 2026-12-08

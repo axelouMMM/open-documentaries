@@ -1,0 +1,22 @@
+title: "1914-1918 : la bataille sanglante des Vosges"
+description: Pendant quatre ans, Allemands et Français se sont battus dans le sud du massif des Vosges pour contrôler la trouée de Belfort.
+format: unitaire
+approaches: [ archives ]
+categories: [ premiere-guerre-mondiale ]
+tags: [ vosges, belfort, front ]
+countries: []
+period:
+  start: 1914
+  end: 1918
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: AEGITYaGhhg, durationSec: 3006 }
+    uploadedAt: 2026-10-15
+    views: 234397
+    likes: 1046
+    status: disponible
+    checkedAt: 2026-12-08

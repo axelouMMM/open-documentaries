@@ -1,0 +1,22 @@
+title: "Al-Qaïda : le jour où tout a commencé"
+description: Comment Al-Qaïda puis Daech ont-ils émergé et transformé la géopolitique mondiale ? Une enquête qui remonte à 1979, à la guerre d'Afghanistan et au parcours d'Oussama Ben Laden.
+format: unitaire
+approaches: [ enquete, archives ]
+categories: [ terrorisme, moyen-orient ]
+tags: [ al-qaïda, daech, ben laden ]
+countries: []
+period:
+  start: 1979
+  end: 2015
+zones: [ moyen-orient, asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: KZiC7av6wAg, durationSec: 5840 }
+    uploadedAt: 2026-10-10
+    views: 1267231
+    likes: 6233
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Brésil : Zika, l'étrange épidémie"
+description: Le virus Zika s'est répandu au Brésil, détruisant le cerveau de fœtus. Enquête sur une épidémie qui a sidéré le monde.
+format: unitaire
+approaches: [ enquete ]
+categories: [ epidemies ]
+tags: [ zika, brésil, microcéphalie ]
+countries: []
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: 7OyWhAf37Ik, durationSec: 3111 }
+    uploadedAt: 2026-07-11
+    views: 26341
+    likes: 395
+    status: disponible
+    checkedAt: 2026-12-08

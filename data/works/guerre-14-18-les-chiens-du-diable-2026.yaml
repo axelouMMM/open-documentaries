@@ -1,0 +1,22 @@
+title: "Guerre 14-18 : les Chiens du diable"
+description: "Bois Belleau, juin 1918 : les Marines américains stoppent l'avancée allemande près de Paris. Surnommés les « Chiens du diable », ils rendent la victoire possible. Gilles Lagin s'attache à préserver leur mémoire."
+format: unitaire
+approaches: [ archives ]
+categories: [ premiere-guerre-mondiale ]
+tags: [ bois belleau, marines, mémoire ]
+countries: []
+period:
+  start: 1918
+  end: 1918
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: fmMQ7aCdqUk, durationSec: 3149 }
+    uploadedAt: 2026-07-01
+    views: 18554
+    likes: 386
+    status: disponible
+    checkedAt: 2026-12-08

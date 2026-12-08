@@ -1,0 +1,19 @@
+title: "300 ans sous l'océan : le trésor des corsaires"
+description: "En 1995, deux plongeurs amateurs découvrent des canons au large de Saint-Malo : une frégate corsaire du XVIIIe siècle, point de départ d'une grande fouille sous-marine."
+format: unitaire
+approaches: [ enquete ]
+categories: [ archeologie, piraterie ]
+tags: [ saint-malo, corsaires, épave ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: CFrohsovbB8, durationSec: 3178 }
+    uploadedAt: 2026-11-21
+    views: 24865
+    likes: 132
+    status: disponible
+    checkedAt: 2026-12-08

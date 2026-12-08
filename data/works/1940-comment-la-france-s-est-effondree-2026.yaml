@@ -1,0 +1,22 @@
+title: "1940 : comment la France s'est effondrée en quelques semaines"
+description: À l'été 1940, l'armée française est débordée, les réfugiés envahissent les routes et le gouvernement doit choisir entre poursuivre la guerre ou demander l'armistice.
+format: unitaire
+approaches: [ archives ]
+categories: [ campagne-de-france-1940 ]
+tags: [ exode, armistice, débâcle ]
+countries: []
+period:
+  start: 1940
+  end: 1940
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: yESOgtVzt-w, durationSec: 3153 }
+    uploadedAt: 2026-09-27
+    views: 863546
+    likes: 2275
+    status: disponible
+    checkedAt: 2026-12-08

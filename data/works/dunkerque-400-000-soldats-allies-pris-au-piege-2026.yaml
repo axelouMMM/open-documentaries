@@ -1,0 +1,22 @@
+title: "Dunkerque : 400 000 soldats alliés pris au piège"
+description: Du 28 mai au 4 juin 1940, 400 000 soldats alliés, surtout français et britanniques, sont encerclés dans la poche de Dunkerque face aux chars allemands.
+format: unitaire
+approaches: [ archives ]
+categories: [ campagne-de-france-1940 ]
+tags: [ dunkerque, opération dynamo ]
+countries: []
+period:
+  start: 1940
+  end: 1940
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: oKieorZYamE, durationSec: 3942 }
+    uploadedAt: 2026-11-08
+    views: 29966
+    likes: 132
+    status: disponible
+    checkedAt: 2026-12-08

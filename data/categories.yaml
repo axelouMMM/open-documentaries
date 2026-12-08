@@ -32,6 +32,8 @@
           label: { fr: Biologie cellulaire }
         - slug: microbiologie
           label: { fr: Microbiologie }
+        - slug: botanique
+          label: { fr: Botanique & plantes }
     - slug: psychologie
       label: { fr: Psychologie }
       children:
@@ -89,6 +91,8 @@
           label: { fr: Guerre de Cent Ans }
         - slug: legendes-arthuriennes
           label: { fr: Légendes arthuriennes }
+        - slug: merovingiens
+          label: { fr: Mérovingiens }
     - slug: epoque-moderne
       label: { fr: Époque moderne }
       children:
@@ -154,6 +158,12 @@
               label: { fr: Bataille de l'Atlantique }
             - slug: camps-nazis
               label: { fr: Camps nazis }
+            - slug: campagne-de-france-1940
+              label: { fr: Campagne de France (1940) }
+            - slug: debarquements-liberation
+              label: { fr: Débarquements & Libération }
+            - slug: regime-de-vichy
+              label: { fr: Régime de Vichy & collaboration }
         - slug: guerre-froide
           label: { fr: Guerre froide }
           children:
@@ -164,6 +174,8 @@
           children:
             - slug: guerre-d-indochine
               label: { fr: Guerre d'Indochine }
+            - slug: guerre-d-algerie
+              label: { fr: Guerre d'Algérie }
         - slug: espionnage
           label: { fr: Espionnage }
     - slug: archeologie
@@ -292,6 +304,8 @@
           label: { fr: Sports nautiques & voile }
         - slug: natation
           label: { fr: Natation }
+        - slug: equitation
+          label: { fr: Équitation }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
     - slug: femmes

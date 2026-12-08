@@ -1,0 +1,22 @@
+title: "1918 : les Marines américains face à l'enfer du bois Belleau"
+description: "Juin 1918 : alors que l'armée allemande menace Paris, les Marines américains entrent pour la première fois dans l'histoire du front européen lors de la bataille du bois Belleau."
+format: unitaire
+approaches: [ archives ]
+categories: [ premiere-guerre-mondiale ]
+tags: [ bois belleau, marines, états-unis ]
+countries: []
+period:
+  start: 1918
+  end: 1918
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: u5ptIkapb3E, durationSec: 3044 }
+    uploadedAt: 2026-11-29
+    views: 62826
+    likes: 210
+    status: disponible
+    checkedAt: 2026-12-08

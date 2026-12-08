@@ -1,0 +1,22 @@
+title: Irma, l'un des plus violents ouragans de l'histoire
+description: En 2017, l'ouragan Irma frappe Saint-Martin avec des vents dépassant 360 km/h, laissant un paysage de désolation.
+format: unitaire
+approaches: [ archives ]
+categories: [ catastrophes-naturelles ]
+tags: [ ouragan irma, saint-martin, antilles ]
+countries: []
+period:
+  start: 2017
+  end: 2017
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+    language: VF
+    videos:
+      - { id: c01sil5HwFY, durationSec: 4466 }
+    uploadedAt: 2026-08-30
+    views: 60432
+    likes: 245
+    status: disponible
+    checkedAt: 2026-12-08
