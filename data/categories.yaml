@@ -359,6 +359,17 @@
       label: { fr: Asie }
     - slug: russie
       label: { fr: Russie & ex-URSS }
+      children:
+        - slug: poutine-et-le-kremlin
+          label: { fr: Poutine & le Kremlin }
+        - slug: guerre-hybride-desinformation
+          label: { fr: "Guerre hybride, espions & désinformation" }
+        - slug: histoire-russe-et-sovietique
+          label: { fr: Histoire russe & soviétique }
+        - slug: societe-russe-aujourd-hui
+          label: { fr: Société russe aujourd'hui }
+        - slug: tchetchenie-et-caucase
+          label: { fr: Tchétchénie & Caucase }
     - slug: etats-unis
       label: { fr: États-Unis }
       children:
@@ -431,6 +442,17 @@
               label: { fr: Affaires canadiennes }
             - slug: tueurs-en-serie
               label: { fr: Tueurs en série }
+              children:
+                - slug: michel-fourniret-monique-olivier
+                  label: { fr: Michel Fourniret & Monique Olivier }
+                - slug: tueurs-en-serie-francais
+                  label: { fr: Tueurs en série en France }
+                - slug: tueurs-en-serie-americains
+                  label: { fr: Tueurs en série aux États-Unis }
+                - slug: tueurs-en-serie-belges-et-suisses
+                  label: { fr: Tueurs en série en Belgique & en Suisse }
+                - slug: figures-et-mythes-du-tueur-en-serie
+                  label: { fr: Figures & mythes du tueur en série }
             - slug: disparitions-criminelles
               label: { fr: Disparitions }
             - slug: enlevements-prises-d-otages
@@ -1339,6 +1361,17 @@
       children:
         - slug: chateaux-forteresses
           label: { fr: Châteaux et forteresses }
+          children:
+            - slug: chateaux-de-la-loire
+              label: { fr: Châteaux de la Loire }
+            - slug: forteresses-citadelles-chateaux-forts
+              label: { fr: "Forteresses, citadelles & châteaux forts" }
+            - slug: chateaux-d-europe
+              label: { fr: "Châteaux d'Europe : Neuschwanstein, Schönbrunn…" }
+            - slug: chateaux-des-regions-de-france
+              label: { fr: Châteaux des régions de France }
+            - slug: vivre-travailler-restaurer-un-chateau
+              label: { fr: "Vivre, travailler & restaurer un château" }
         - slug: edifices-religieux
           label: { fr: Cathédrales et édifices religieux }
         - slug: merveilles-architecturales-anciennes
@@ -1722,6 +1755,21 @@
           children:
             - slug: voyages-en-train
               label: { fr: Voyages en train à travers le monde }
+              children:
+                - slug: trains-d-europe
+                  label: { fr: Trains d'Europe }
+                - slug: trains-d-asie
+                  label: { fr: Trains d'Asie }
+                - slug: trains-des-ameriques
+                  label: { fr: Trains des Amériques }
+                - slug: trains-d-afrique
+                  label: { fr: Trains d'Afrique }
+                - slug: trains-d-oceanie
+                  label: { fr: Trains d'Océanie }
+                - slug: transsiberien-et-russie
+                  label: { fr: Transsibérien & Russie }
+                - slug: trains-de-legende
+                  label: { fr: Trains de légende & de record }
             - slug: sncf-tgv
               label: { fr: "SNCF, TGV & trains du quotidien en France" }
             - slug: gares
