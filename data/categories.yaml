@@ -158,6 +158,21 @@
           label: { fr: Entre-deux-guerres }
         - slug: ve-republique
           label: { fr: Ve République }
+          children:
+            - slug: charles-de-gaulle
+              label: { fr: Charles de Gaulle }
+            - slug: francois-mitterrand
+              label: { fr: François Mitterrand }
+            - slug: jacques-chirac
+              label: { fr: Jacques Chirac }
+            - slug: nicolas-sarkozy
+              label: { fr: Nicolas Sarkozy }
+            - slug: autres-presidents-ve
+              label: { fr: "Pompidou, Giscard & présidents de la Ve" }
+            - slug: mai-68
+              label: { fr: Mai 68 }
+            - slug: affaires-scandales-de-la-ve
+              label: { fr: Affaires & scandales de la Ve République }
         - slug: construction-europeenne
           label: { fr: Construction européenne }
     - slug: guerre
@@ -663,6 +678,15 @@
       children:
         - slug: djihadisme
           label: { fr: Djihadisme }
+          children:
+            - slug: daech-etat-islamique
+              label: { fr: Daech & État islamique }
+            - slug: al-qaida-ben-laden
+              label: { fr: Al-Qaïda & Ben Laden }
+            - slug: djihadistes-francais-radicalisation
+              label: { fr: Djihadistes français & radicalisation }
+            - slug: djihad-au-sahel-et-en-afrique
+              label: { fr: Djihad au Sahel & en Afrique }
         - slug: attentats-du-13-novembre
           label: { fr: Attentats du 13 novembre 2015 }
         - slug: attentats-en-france
@@ -905,6 +929,15 @@
       children:
         - slug: agroalimentaire-malbouffe
           label: { fr: Industrie agroalimentaire & malbouffe }
+          children:
+            - slug: plats-industriels-surgeles
+              label: { fr: "Plats industriels, surgelés & ultra-transformés" }
+            - slug: labels-etiquettes-tromperies
+              label: { fr: "Labels, étiquettes & tromperies" }
+            - slug: sucre-sel-additifs
+              label: { fr: "Sucre, sel & additifs" }
+            - slug: slow-food-alternatives
+              label: { fr: Slow food & alternatives à l'industrie }
         - slug: peche
           label: { fr: Pêche }
         - slug: vin-viticulture
