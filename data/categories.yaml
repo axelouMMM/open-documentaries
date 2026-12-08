@@ -924,6 +924,43 @@
       label: { fr: Portraits de villes }
     - slug: peuples-traditions
       label: { fr: Peuples & traditions }
+      children:
+        - slug: autochtones-des-ameriques
+          label: { fr: Amérindiens & peuples d'Amazonie }
+        - slug: peuples-du-grand-nord
+          label: { fr: "Inuit, Samis & peuples du Grand Nord" }
+        - slug: peuples-d-oceanie
+          label: { fr: "Aborigènes, Maoris & peuples d'Océanie" }
+        - slug: peuples-de-l-himalaya
+          label: { fr: Peuples de l'Himalaya }
+        - slug: peuples-d-afrique
+          label: { fr: Peuples & tribus d'Afrique }
+        - slug: peuples-d-asie
+          label: { fr: "Peuples d'Asie (Mongolie, Indonésie, Inde…)" }
+        - slug: peuples-du-moyen-orient
+          label: { fr: Bédouins & peuples du Moyen-Orient }
+        - slug: peuples-nomades
+          label: { fr: Peuples nomades & éleveurs itinérants }
+        - slug: cowboys-gauchos
+          label: { fr: Cow-boys & gauchos }
+        - slug: gitans-roms-gens-du-voyage
+          label: { fr: "Gitans, Roms & gens du voyage" }
+        - slug: amish-mennonites-communautes-fermees
+          label: { fr: "Amish, Mennonites & communautés fermées" }
+        - slug: rites-de-passage
+          label: { fr: "Rites de passage, mariages & funérailles" }
+        - slug: chamanes-guerisseurs
+          label: { fr: "Chamanes, guérisseurs & médecines traditionnelles" }
+        - slug: jeux-sports-traditionnels
+          label: { fr: "Jeux, danses & sports traditionnels" }
+        - slug: cohabitation-hommes-animaux
+          label: { fr: "Hommes & animaux : traditions de cohabitation" }
+        - slug: cultures-creoles-metissees
+          label: { fr: Cultures créoles & afro-descendantes }
+        - slug: traditions-d-europe
+          label: { fr: Traditions & minorités d'Europe }
+        - slug: rencontres-chez-l-habitant
+          label: { fr: Rencontres chez l'habitant }
     - slug: artisanat-savoir-faire
       label: { fr: Artisanat & savoir-faire }
     - slug: voyage-destinations
