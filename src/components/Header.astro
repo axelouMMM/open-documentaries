@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/logo.png';
+import { REPO_URL, t } from '../i18n/fr';
+
+const base = import.meta.env.BASE_URL;
+const q = Astro.url.searchParams.get('q') ?? '';
+---
+<header class="site-header bevel">
+  <a class="brand" href={base}>
+    <Image src={logo} alt={t('logo.alt')} width={49} height={58} densities={[1, 2]} loading="eager" />
+    <span>
+      <span class="wordmark">open<i>-documentaries</i><span class="cur" aria-hidden="true"></span></span>
+      <span class="tagline" style="display:block">{t('tagline')}</span>
+    </span>
+  </a>
+  <form class="search inset" role="search" action={base} method="get">
+    <b aria-hidden="true">&gt;</b>
+    <label for="search" class="sr-only">{t('search.label')}</label>
+    <input id="search" name="q" type="search" placeholder={t('search.placeholder')} value={q} autocomplete="off" />
+    <kbd aria-hidden="true">/</kbd>
+  </form>
+  <nav class="top">
+    <a class="btn bevel" href={`${base}chaines/`}>{t('nav.channels')}</a>
+    <a class="btn bevel" href={`${base}a-propos/`}>{t('nav.about')}</a>
+    <a class="btn bevel" href={REPO_URL} rel="noopener">{t('nav.github')}</a>
+  </nav>
+</header>
