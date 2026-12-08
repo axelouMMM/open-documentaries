@@ -1,0 +1,19 @@
+title: "Planète Blanche : la vie au bout du Monde"
+description: Au cœur des pôles et des toundras, des explorateurs, scientifiques et naturalistes nous emmènent dans un voyage fascinant à travers les mondes glacés de l’Arctique et de l’Antarctique.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ voyages, regions-polaires ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6cv9H4UkMmZuSF7xhozUxw
+    language: VF
+    videos:
+      - { id: 2nAeLDeUJRM, durationSec: 4451 }
+    uploadedAt: 2025-10-05
+    views: 1295
+    likes: 26
+    status: disponible
+    checkedAt: 2026-12-08

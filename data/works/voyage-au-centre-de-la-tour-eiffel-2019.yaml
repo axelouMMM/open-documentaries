@@ -1,0 +1,19 @@
+title: Voyage au centre de la tour Eiffel
+description: La Tour Eiffel est un espace de vie et de loisirs gigantesque... ... Mais c'est aussi un espace de travail, où 34 ouvriers, du peintre aux serruriers, en passant par les mécaniciens et les plombiers s'affairent 24 heures sur 24, 7 jours sur 7, 365 jours par an.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ voyages ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6cv9H4UkMmZuSF7xhozUxw
+    language: VF
+    videos:
+      - { id: 23djj4R8CVA, durationSec: 3304 }
+    uploadedAt: 2019-04-21
+    views: 7933
+    likes: 59
+    status: disponible
+    checkedAt: 2026-12-08

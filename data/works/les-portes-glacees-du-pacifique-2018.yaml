@@ -8,6 +8,15 @@ countries: []
 zones: [ poles ]
 addedAt: 2026-12-08
 versions:
+  - channel: UC6cv9H4UkMmZuSF7xhozUxw
+    language: VF
+    videos:
+      - { id: ANS-QuykfZM, durationSec: 3110 }
+    uploadedAt: 2022-11-12
+    views: 34977
+    likes: 481
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
     language: VF
     videos:

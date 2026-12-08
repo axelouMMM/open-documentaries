@@ -1,0 +1,19 @@
+title: "TransOccitan : De Marseille à la Val Maira"
+description: C'est l'histoire d'un train qui traverse le pays d'Oc de Bayonne jusqu’en Italie, égrenant les noms de ces villes furtives, Bordeaux, Périgueux, Toulouse, Carcassonne, Sète, Montpellier, Arles, Marseille, La Ciotat, Nice.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ voyages ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6cv9H4UkMmZuSF7xhozUxw
+    language: VF
+    videos:
+      - { id: jtC2Cths7Qk, durationSec: 3048 }
+    uploadedAt: 2019-11-17
+    views: 3127
+    likes: 32
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Compostelle : les défis du Camino Francés"
+description: Un voyage, une aventure, une expérience. Créé au début du 9ème siècle, le pèlerinage de Compostelle est l’une des marches les plus longues et les plus célèbres d’Europe.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ voyages, christianisme ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6cv9H4UkMmZuSF7xhozUxw
+    language: VF
+    videos:
+      - { id: fgh0c5JkxuA, durationSec: 2722 }
+    uploadedAt: 2026-09-09
+    views: 4903
+    likes: 60
+    status: disponible
+    checkedAt: 2026-12-08

@@ -8,6 +8,15 @@ countries: []
 zones: [ amerique-latine ]
 addedAt: 2026-12-08
 versions:
+  - channel: UC6cv9H4UkMmZuSF7xhozUxw
+    language: VF
+    videos:
+      - { id: DewvGb_Mh_Q, durationSec: 3066 }
+    uploadedAt: 2016-07-30
+    views: 27525
+    likes: 226
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UCJ9tHJbCa8ZoMbapfJLy0ZQ
     language: VF
     videos:
