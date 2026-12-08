@@ -143,6 +143,17 @@
           label: { fr: Décolonisation }
         - slug: totalitarismes
           label: { fr: Totalitarismes }
+          children:
+            - slug: nazisme
+              label: { fr: Nazisme & IIIe Reich }
+            - slug: fascisme-italien
+              label: { fr: Fascisme italien }
+            - slug: stalinisme-urss
+              label: { fr: "Stalinisme, Goulag & URSS" }
+            - slug: maoisme-chine-communiste
+              label: { fr: Maoïsme & Chine communiste }
+            - slug: khmers-rouges
+              label: { fr: Khmers rouges }
         - slug: entre-deux-guerres
           label: { fr: Entre-deux-guerres }
         - slug: ve-republique
@@ -174,7 +185,19 @@
             - slug: debarquements-liberation
               label: { fr: Débarquements & Libération }
             - slug: regime-de-vichy
-              label: { fr: Régime de Vichy & collaboration }
+              label: { fr: "Occupation, Vichy & collaboration" }
+            - slug: chute-du-reich-1945
+              label: { fr: "1945 : chute du Reich & fin de la guerre" }
+            - slug: guerre-aerienne-bombardements
+              label: { fr: Guerre aérienne & bombardements }
+            - slug: guerre-navale-1939-1945
+              label: { fr: Guerre navale }
+            - slug: massacres-crimes-de-guerre-1939-1945
+              label: { fr: Massacres & crimes de guerre }
+            - slug: prisonniers-de-guerre-evasions
+              label: { fr: Prisonniers de guerre & évasions }
+            - slug: spoliations-pillages-nazis
+              label: { fr: Spoliations & pillages d'œuvres d'art }
         - slug: guerre-froide
           label: { fr: Guerre froide }
           children:
@@ -280,7 +303,7 @@
             - slug: affaires-non-elucidees
               label: { fr: Affaires non élucidées & cold cases }
             - slug: braquages-evasions
-              label: { fr: Braquages, cambriolages & évasions }
+              label: { fr: "Braquages, cambriolages & évasions" }
             - slug: crimes-familiaux
               label: { fr: "Crimes familiaux (parricides, infanticides…)" }
             - slug: empoisonnements

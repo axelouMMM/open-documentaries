@@ -75,3 +75,12 @@ describe('countByNode', () => {
     expect(c.get('histoire')).toBe(0);
   });
 });
+
+describe('categoryNodeSchema', () => {
+  test('rejette un libellé coupé par une virgule YAML non protégée', async () => {
+    const { categoryNodeSchema } = await import('../../src/lib/schema');
+    // `label: { fr: Occupation, Vichy & collaboration }` est lu comme deux clés par YAML
+    const broken = { slug: 'x', label: { fr: 'Occupation', 'Vichy & collaboration': null } };
+    expect(categoryNodeSchema.safeParse(broken).success).toBe(false);
+  });
+});

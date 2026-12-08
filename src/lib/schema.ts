@@ -100,7 +100,7 @@ export type CategoryNode = { slug: string; label: { fr: string }; children: Cate
 export const categoryNodeSchema: z.ZodType<CategoryNode, unknown> = z.lazy(() =>
   z.object({
     slug: slugSchema,
-    label: z.object({ fr: z.string().min(1) }),
+    label: z.object({ fr: z.string().min(1) }).strict(),
     children: z.array(categoryNodeSchema).default([]),
   }),
 );
