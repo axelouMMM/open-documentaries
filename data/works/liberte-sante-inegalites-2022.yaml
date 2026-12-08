@@ -1,0 +1,20 @@
+title: Liberté, santé, inégalités
+description: Six à huit millions de Français vivent dans un désert médical. Enquête sur les inégalités d'accès aux soins et sur un système où la qualité des soins n'est pas la même pour tous.
+format: unitaire
+approaches: [ enquete ]
+categories: [ systeme-de-sante, inegalites ]
+tags: [ cash investigation, déserts médicaux, hôpital ]
+productionYear: 2022
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC9gcw8-7IzzaosI4c0KCP0g
+    language: VF
+    videos:
+      - { id: 219vEwaVBG0, durationSec: 6207 }
+    uploadedAt: 2026-09-24
+    views: 101965
+    likes: 531
+    status: disponible
+    checkedAt: 2026-12-08

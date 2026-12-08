@@ -1,0 +1,20 @@
+title: Au secours, mon patron est un algorithme
+description: "Repas livrés en un clic, courses à la demande : Google, Facebook ou Uber ont révolutionné nos vies. Enquête sur les travailleurs invisibles qui font tourner ces plateformes et les algorithmes qui les dirigent."
+format: unitaire
+approaches: [ enquete ]
+categories: [ travail, informatique ]
+tags: [ cash investigation, uber, plateformes, ubérisation ]
+productionYear: 2019
+countries: [ FR ]
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC9gcw8-7IzzaosI4c0KCP0g
+    language: VF
+    videos:
+      - { id: 6k3RakDDRT8, durationSec: 7442 }
+    uploadedAt: 2026-10-15
+    views: 55772
+    likes: 391
+    status: disponible
+    checkedAt: 2026-12-08

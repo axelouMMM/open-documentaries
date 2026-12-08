@@ -209,6 +209,10 @@
       children:
         - slug: extreme-droite
           label: { fr: Extrême droite }
+        - slug: lobbying
+          label: { fr: Lobbying & conflits d'intérêts }
+        - slug: corruption
+          label: { fr: Corruption & affaires }
     - slug: medias-information
       label: { fr: Médias & information }
     - slug: travail
@@ -224,12 +228,17 @@
       children:
         - slug: alcool
           label: { fr: Alcool }
+        - slug: tabac
+          label: { fr: Tabac }
     - slug: logement
       label: { fr: Logement & villes }
     - slug: armees-defense
       label: { fr: Armées & défense }
     - slug: sport
       label: { fr: Sport }
+      children:
+        - slug: dopage
+          label: { fr: Dopage }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
     - slug: femmes
@@ -250,6 +259,10 @@
       label: { fr: Jeunesse }
     - slug: inegalites
       label: { fr: Inégalités & pauvreté }
+    - slug: vieillesse
+      label: { fr: Vieillesse & dépendance }
+    - slug: services-publics
+      label: { fr: Services publics }
 
 - slug: economie
   label: { fr: Économie }
@@ -262,10 +275,17 @@
       label: { fr: Mondialisation }
     - slug: agriculture-alimentation
       label: { fr: Agriculture & alimentation }
+      children:
+        - slug: peche
+          label: { fr: Pêche }
     - slug: fiscalite
       label: { fr: Fiscalité & évasion fiscale }
     - slug: pensee-economique
       label: { fr: Pensée économique }
+    - slug: marketing-publicite
+      label: { fr: Marketing & publicité }
+    - slug: banques-assurances
+      label: { fr: Banques & assurances }
 
 - slug: arts-culture
   label: { fr: Arts & culture }
@@ -358,6 +378,14 @@
       label: { fr: Énergie }
     - slug: militantisme-ecologiste
       label: { fr: Militantisme écologiste }
+    - slug: pollutions
+      label: { fr: Pollutions & produits toxiques }
+    - slug: greenwashing
+      label: { fr: Greenwashing }
+    - slug: eau
+      label: { fr: Eau }
+    - slug: catastrophes-naturelles
+      label: { fr: Catastrophes naturelles }
 
 - slug: technologie
   label: { fr: Technologie }
@@ -371,6 +399,8 @@
           label: { fr: Cybersécurité & hackers }
         - slug: logiciel-libre
           label: { fr: Logiciel libre }
+        - slug: donnees-personnelles
+          label: { fr: Données personnelles & surveillance }
     - slug: ingenierie
       label: { fr: Ingénierie & grands chantiers }
     - slug: transports
@@ -397,6 +427,10 @@
       label: { fr: Santé mentale }
     - slug: nutrition
       label: { fr: Nutrition }
+    - slug: systeme-de-sante
+      label: { fr: Système de santé }
+    - slug: industrie-pharmaceutique
+      label: { fr: Industrie pharmaceutique & dispositifs médicaux }
 
 - slug: religions-croyances
   label: { fr: Religions & croyances }

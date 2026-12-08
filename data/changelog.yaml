@@ -1,5 +1,51 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — Cash Investigation
+  works:
+    - paradis-fiscaux-le-casse-du-siecle-2016
+    - agriculture-ou-sont-passes-les-milliards-de-l-europe-2025
+    - alcool-les-strategies-pour-nous-faire-boire-2021
+    - alerte-sur-le-bio-2023
+    - au-secours-mon-patron-est-un-algorithme-2019
+    - ca-se-passe-comme-ca-chez-mcdonald-s-2025
+    - cannabis-la-multinationale-du-blanchiment-2019
+    - cash-impact-les-nouvelles-revelations-des-panama-papers-2017
+    - cash-investigation-10-ans-de-revelations-2023
+    - climat-le-grand-bluff-des-multinationales-2016
+    - dopage-ca-roule-toujours-2016
+    - dsk-enquete-sur-un-homme-d-influence-2021
+    - egalite-hommes-femmes-balance-ton-salaire-2020
+    - ehpad-l-heure-des-comptes-2025
+    - entreprises-mecenat-associations-les-liaisons-dangereuses-2022
+    - hold-up-sur-la-secu-a-qui-profite-la-fraude-2022
+    - implants-tous-cobayes-2018
+    - industrie-du-tabac-la-grande-manipulation-2014
+    - l-eau-scandale-dans-nos-tuyaux-2018
+    - le-monde-merveilleux-des-ultra-riches-2023
+    - le-scandale-de-l-evasion-fiscale-2013
+    - les-recoltes-de-la-honte-2013
+    - les-secrets-inavouables-de-nos-telephones-portables-2014
+    - liberte-sante-inegalites-2022
+    - luxe-les-dessous-chocs-2018
+    - marches-publics-le-grand-derapage-2016
+    - marketing-les-strategies-secretes-2015
+    - multinationales-hold-up-sur-nos-fruits-et-legumes-2019
+    - nos-donnees-personnelles-valent-de-l-or-2021
+    - nos-tres-cheres-banques-2021
+    - peche-industrielle-gros-poissons-en-eaux-troubles-2019
+    - pesticides-notre-sante-en-danger-2018
+    - plastique-la-grande-intox-2018
+    - produits-chimiques-nos-enfants-en-danger-2016
+    - quand-les-actionnaires-s-en-prennent-a-vos-emplois-2014
+    - qui-profite-de-nos-impots-2019
+    - razzia-sur-le-bois-les-promesses-en-kit-des-geants-du-meuble-2017
+    - cyber-arnaques-etat-et-entreprises-nous-protegent-ils-vraiment-2026
+    - secheresses-inondations-qui-va-payer-la-facture-2022
+    - services-publics-liberte-egalite-rentabilite-2020
+    - societes-hlm-loyer-modere-pour-business-demesure-2019
+    - superprofits-les-multinationales-s-habillent-en-vert-2023
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — Secrets d'Histoire
   works:
     - agatha-christie-l-etrange-reine-du-crime-2025

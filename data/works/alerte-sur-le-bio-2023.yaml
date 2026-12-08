@@ -1,0 +1,20 @@
+title: Alerte sur le bio
+description: "Bio ne veut pas dire sans pesticides : des centaines de substances restent autorisées. Enquête sur ce que contiennent vraiment les fruits et légumes bio, vendus plus cher au nom de la santé."
+format: unitaire
+approaches: [ enquete ]
+categories: [ agriculture-alimentation, pollutions ]
+tags: [ cash investigation, bio, pesticides, labels ]
+productionYear: 2023
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC9gcw8-7IzzaosI4c0KCP0g
+    language: VF
+    videos:
+      - { id: I4wJ7MjDg0M, durationSec: 5955 }
+    uploadedAt: 2026-06-11
+    views: 523238
+    likes: 8000
+    status: disponible
+    checkedAt: 2026-12-08
