@@ -775,6 +775,23 @@
           label: { fr: Forêts }
         - slug: littoraux-iles
           label: { fr: Littoraux & îles }
+          children:
+            - slug: cotes-de-france
+              label: { fr: Côtes de France }
+            - slug: iles-francaises-de-l-atlantique
+              label: { fr: "Îles de l'Atlantique français (Ré, Oléron, Ouessant…)" }
+            - slug: iles-de-mediterranee
+              label: { fr: Îles de Méditerranée }
+            - slug: iles-de-l-atlantique-et-mers-du-nord
+              label: { fr: Îles de l'Atlantique & des mers du Nord }
+            - slug: iles-des-caraibes
+              label: { fr: Îles des Caraïbes }
+            - slug: iles-de-l-ocean-indien
+              label: { fr: Îles de l'océan Indien }
+            - slug: iles-du-pacifique
+              label: { fr: Îles du Pacifique }
+            - slug: iles-d-asie
+              label: { fr: Îles d'Asie }
         - slug: deserts
           label: { fr: Déserts }
         - slug: zones-humides
