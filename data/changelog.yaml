@@ -1,5 +1,10 @@
 - date: 2026-12-08
   type: scan
+  text: "Mediapart : « Un palais pour Poutine » (VOSTFR) ; émissions et entretiens écartés"
+  works:
+    - un-palais-pour-poutine-2021
+- date: 2026-12-08
+  type: scan
   text: "France 3 Paris Île-de-France : 6 documentaires (talk-shows, débats et directs écartés)"
   works:
     - attentats-de-janvier-2015-un-proces-hors-norme-2021
