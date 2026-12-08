@@ -970,6 +970,23 @@
       children:
         - slug: montagnes
           label: { fr: Montagnes }
+          children:
+            - slug: alpes
+              label: { fr: Alpes }
+            - slug: pyrenees
+              label: { fr: Pyrénées }
+            - slug: moyennes-montagnes-francaises
+              label: { fr: "Jura, Vosges, Massif central & moyennes montagnes" }
+            - slug: himalaya-tibet
+              label: { fr: Himalaya & Tibet }
+            - slug: andes-patagonie
+              label: { fr: Andes & Patagonie }
+            - slug: alpinisme-ascensions
+              label: { fr: Alpinisme & ascensions }
+            - slug: secours-et-accidents-en-montagne
+              label: { fr: Secours & accidents en montagne }
+            - slug: vivre-en-montagne
+              label: { fr: "Vivre en montagne : paysans & villages" }
         - slug: glaciers
           label: { fr: Glaciers }
         - slug: lacs-rivieres
@@ -1070,6 +1087,21 @@
           label: { fr: Transport maritime }
         - slug: routes-autoroutes
           label: { fr: Routes et autoroutes }
+          children:
+            - slug: autoroutes-francaises
+              label: { fr: Autoroutes de France }
+            - slug: securite-routiere
+              label: { fr: Sécurité routière & accidents }
+            - slug: routes-dangereuses-du-monde
+              label: { fr: Routes les plus dangereuses du monde }
+            - slug: chantiers-et-gestion-des-routes
+              label: { fr: "Construction, chantiers & gestion des routes" }
+            - slug: departs-en-vacances
+              label: { fr: Départs en vacances & trafic estival }
+            - slug: routes-touristiques
+              label: { fr: Routes touristiques & road trips }
+            - slug: deux-roues-motards
+              label: { fr: Deux-roues & motards }
     - slug: inventions
       label: { fr: Inventions }
     - slug: accidents-technologiques
