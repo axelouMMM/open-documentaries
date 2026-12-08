@@ -358,6 +358,17 @@
           label: { fr: Guerre en Ukraine }
         - slug: conflit-israelo-palestinien
           label: { fr: Conflit israélo-palestinien }
+          children:
+            - slug: gaza-guerre-israel-hamas
+              label: { fr: Gaza & guerre Israël-Hamas }
+            - slug: jerusalem
+              label: { fr: Jérusalem }
+            - slug: histoire-du-conflit
+              label: { fr: "Histoire du conflit : de 1947 à Oslo" }
+            - slug: societe-et-politique-israeliennes
+              label: { fr: Société & politique israéliennes }
+            - slug: vivre-en-palestine
+              label: { fr: "Vivre en Palestine : Cisjordanie & territoires" }
         - slug: guerre-en-syrie
           label: { fr: Guerre en Syrie }
         - slug: guerre-en-afghanistan
@@ -431,6 +442,19 @@
           label: { fr: "Comprendre les dictatures : propagande & répression" }
     - slug: diplomatie
       label: { fr: Diplomatie }
+      children:
+        - slug: diplomatie-francaise
+          label: { fr: "Diplomatie française : Quai d'Orsay & présidents" }
+        - slug: france-algerie-maroc
+          label: { fr: "France-Algérie, France-Maroc" }
+        - slug: onu-et-ordre-international
+          label: { fr: ONU & ordre international }
+        - slug: grandes-conferences-et-traites
+          label: { fr: "Grandes conférences : Yalta, Paris 1919…" }
+        - slug: otages-et-diplomatie-secrete
+          label: { fr: Otages & diplomatie secrète }
+        - slug: grandes-puissances-rivalites
+          label: { fr: Grandes puissances & nouvelles rivalités }
 
 - slug: societe
   label: { fr: Société }
@@ -561,6 +585,15 @@
               label: { fr: "Police au quotidien : patrouilles & commissariats" }
             - slug: police-de-la-route
               label: { fr: Police de la route & sécurité routière }
+              children:
+                - slug: autoroutes-sous-surveillance
+                  label: { fr: Autoroutes sous surveillance }
+                - slug: periph-deux-roues-rodeos
+                  label: { fr: "Périphérique, deux-roues & rodéos urbains" }
+                - slug: go-fast-courses-poursuites
+                  label: { fr: Go-fast & courses-poursuites }
+                - slug: radars-permis-sanctions
+                  label: { fr: "Radars, permis & sanctions" }
             - slug: police-judiciaire-enquete
               label: { fr: Police judiciaire & police scientifique }
             - slug: unites-d-elite
@@ -970,6 +1003,15 @@
       children:
         - slug: proches-de-criminels
           label: { fr: "Vivre avec un criminel : les proches témoignent" }
+          children:
+            - slug: mon-conjoint-etait-un-meurtrier
+              label: { fr: Mon conjoint était un meurtrier }
+            - slug: mon-parent-etait-un-meurtrier
+              label: { fr: "Mon père, ma mère : un parent meurtrier" }
+            - slug: mon-enfant-est-un-meurtrier
+              label: { fr: Mon enfant est un meurtrier }
+            - slug: mon-frere-ma-soeur
+              label: { fr: "Mon frère, ma sœur : un meurtrier dans la fratrie" }
         - slug: heritages-successions
           label: { fr: Héritages & successions }
         - slug: adoption-placement
@@ -1083,6 +1125,21 @@
       children:
         - slug: parcs-d-attractions
           label: { fr: Parcs d'attractions & de loisirs }
+          children:
+            - slug: disneyland-et-disney
+              label: { fr: Disneyland & Disney }
+            - slug: parc-asterix
+              label: { fr: Parc Astérix }
+            - slug: puy-du-fou
+              label: { fr: Puy du Fou }
+            - slug: autres-parcs-francais
+              label: { fr: "Futuroscope, Nigloland & autres parcs français" }
+            - slug: parcs-europeens
+              label: { fr: "Europa-Park, PortAventura & parcs européens" }
+            - slug: parcs-aquatiques-et-villages-vacances
+              label: { fr: "Parcs aquatiques, campings & villages vacances" }
+            - slug: maneges-securite-business
+              label: { fr: "Manèges : sécurité, technique & business" }
         - slug: campings-camping-cars
           label: { fr: Campings & camping-cars }
         - slug: croisieres-yachts
@@ -1434,6 +1491,19 @@
       label: { fr: Jeux vidéo }
     - slug: mode-design
       label: { fr: Mode & design }
+      children:
+        - slug: haute-couture-et-couturiers
+          label: { fr: Haute couture & grands couturiers }
+        - slug: luxe-maroquinerie-joaillerie
+          label: { fr: "Luxe, maroquinerie & joaillerie" }
+        - slug: lingerie
+          label: { fr: Lingerie }
+        - slug: fast-fashion-envers-de-la-mode
+          label: { fr: Fast fashion & envers de la mode }
+        - slug: design-et-deco
+          label: { fr: Design & déco }
+        - slug: modes-du-monde
+          label: { fr: Modes du monde }
     - slug: photographie
       label: { fr: Photographie }
     - slug: theatre
