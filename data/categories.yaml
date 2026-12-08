@@ -467,6 +467,53 @@
           children:
             - slug: affaires-criminelles-france
               label: { fr: Affaires françaises }
+              children:
+                - slug: affaires-criminelles-france-par-epoque
+                  label: { fr: Affaires françaises par époque }
+                  children:
+                    - slug: affaires-criminelles-france-avant-1960
+                      label: { fr: Affaires criminelles avant 1960 }
+                    - slug: affaires-criminelles-france-annees-1960-1970
+                      label: { fr: Affaires criminelles des années 1960-1970 }
+                    - slug: affaires-criminelles-france-annees-1980
+                      label: { fr: Affaires criminelles des années 1980 }
+                    - slug: affaires-criminelles-france-annees-1990
+                      label: { fr: Affaires criminelles des années 1990 }
+                    - slug: affaires-criminelles-france-annees-2000
+                      label: { fr: Affaires criminelles des années 2000 }
+                    - slug: affaires-criminelles-france-depuis-2010
+                      label: { fr: Affaires criminelles depuis 2010 }
+                - slug: affaires-criminelles-france-par-region
+                  label: { fr: Affaires françaises par région }
+                  children:
+                    - slug: affaires-criminelles-ile-de-france
+                      label: { fr: Affaires criminelles — Île-de-France }
+                    - slug: affaires-criminelles-hauts-de-france
+                      label: { fr: Affaires criminelles — Hauts-de-France }
+                    - slug: affaires-criminelles-grand-est
+                      label: { fr: Affaires criminelles — Grand Est }
+                    - slug: affaires-criminelles-normandie
+                      label: { fr: Affaires criminelles — Normandie }
+                    - slug: affaires-criminelles-bretagne
+                      label: { fr: Affaires criminelles — Bretagne }
+                    - slug: affaires-criminelles-pays-de-la-loire
+                      label: { fr: Affaires criminelles — Pays de la Loire }
+                    - slug: affaires-criminelles-centre-val-de-loire
+                      label: { fr: Affaires criminelles — Centre-Val de Loire }
+                    - slug: affaires-criminelles-bourgogne-franche-comte
+                      label: { fr: Affaires criminelles — Bourgogne-Franche-Comté }
+                    - slug: affaires-criminelles-nouvelle-aquitaine
+                      label: { fr: Affaires criminelles — Nouvelle-Aquitaine }
+                    - slug: affaires-criminelles-occitanie
+                      label: { fr: Affaires criminelles — Occitanie }
+                    - slug: affaires-criminelles-auvergne-rhone-alpes
+                      label: { fr: Affaires criminelles — Auvergne-Rhône-Alpes }
+                    - slug: affaires-criminelles-provence-alpes-cote-d-azur
+                      label: { fr: Affaires criminelles — Provence-Alpes-Côte d'Azur }
+                    - slug: affaires-criminelles-corse
+                      label: { fr: Affaires criminelles — Corse }
+                    - slug: affaires-criminelles-outre-mer
+                      label: { fr: Affaires criminelles — Outre-mer }
             - slug: affaires-criminelles-etats-unis
               label: { fr: Affaires américaines }
             - slug: affaires-criminelles-belgique
