@@ -624,6 +624,23 @@
       label: { fr: Finance & crises }
     - slug: entreprises
       label: { fr: Entreprises & industries }
+      children:
+        - slug: grands-patrons-milliardaires
+          label: { fr: Grands patrons & milliardaires }
+        - slug: histoires-de-marques
+          label: { fr: Histoires de marques & d'entreprises }
+        - slug: industrie-du-luxe
+          label: { fr: Industrie du luxe }
+        - slug: geants-du-numerique
+          label: { fr: Géants du numérique & de la tech }
+        - slug: industrie-francaise
+          label: { fr: Industrie française & made in France }
+        - slug: multinationales-scandales
+          label: { fr: Multinationales & scandales d'entreprises }
+        - slug: creer-son-entreprise
+          label: { fr: Entrepreneurs & création d'entreprise }
+        - slug: business-de-la-mort-et-de-la-dependance
+          label: { fr: "Pompes funèbres, Ehpad & business de la dépendance" }
     - slug: mondialisation
       label: { fr: Mondialisation }
     - slug: agriculture-alimentation
