@@ -1,5 +1,48 @@
 - date: 2026-12-08
   type: scan
+  text: Ajout de 39 reportages gastronomie (750g TV) ; compilations et concours en doute
+  works:
+    - presqu-ile-de-giens-l-ete-d-un-hotel-2026
+    - bresil-l-ile-de-boipeba-et-ses-langoustes-2026
+    - montmartre-bistrots-et-grand-restaurant-d-un-village-dans-2026
+    - corse-un-restaurant-familial-qui-sublime-les-produits-du-2025
+    - brasseries-francaises-de-la-cigale-a-nantes-aux-grandes-2026
+    - restaurants-insolites-des-tables-suspendues-aux-salles-souterraines-2026
+    - apres-serge-vieira-sa-brigade-et-sa-veuve-face-2025
+    - chambord-un-grand-chef-et-les-produits-du-domaine-2025
+    - ecole-mederic-au-coeur-du-lycee-qui-forme-les-2026
+    - bretagne-le-savoir-faire-des-patissiers-2023
+    - luberon-les-produits-gourmands-d-un-marche-provencal-2025
+    - potagers-cette-famille-ne-cuisine-qu-avec-les-legumes-2025
+    - thon-rouge-un-poisson-vendu-a-prix-d-or-2008
+    - noirmoutier-de-la-mer-a-la-table-le-savoir-2025
+    - saint-tropez-un-terroir-qui-seduit-les-grands-cuisiniers-2025
+    - barbecue-plancha-brasero-la-grillade-en-pleine-revolution-2026
+    - rungis-le-marche-nocturne-des-chefs-pendant-les-fetes-2025
+    - bocuse-d-or-paul-marcon-une-histoire-de-famille-2025
+    - las-vegas-des-chefs-francais-face-a-4-000-2026
+    - loire-un-chef-qui-cuisine-les-poissons-du-fleuve-2025
+    - vladimir-mukhin-a-moscou-le-13e-meilleur-restaurant-du-2025
+    - cedric-grolet-les-secrets-du-patissier-star-2026
+    - vin-bio-ou-traditionnel-les-vignerons-face-aux-labels-2026
+    - courchevel-dans-les-cuisines-d-un-hotel-de-luxe-2025
+    - fatema-zora-du-garage-a-l-entreprise-de-patisserie-2026
+    - ile-de-france-une-ferme-qui-fait-decouvrir-le-2025
+    - la-rochelle-un-chef-triplement-etoile-ouvre-une-nouvelle-2026
+    - nancy-le-secret-des-macarons-et-ceux-qui-font-2026
+    - eric-ospital-un-charcutier-basque-et-son-jambon-2026
+    - coeur-paysan-des-supermarches-tenus-par-des-agriculteurs-2025
+    - corse-crustaces-charcuterie-et-secrets-d-un-terroir-2025
+    - dalloyau-dans-les-cuisines-du-plus-ancien-traiteur-de-2025
+    - epices-legumes-ils-font-pousser-leur-propre-nourriture-2025
+    - bouillons-les-restaurants-a-petits-prix-gagnent-la-province-2026
+    - aubrac-les-specialites-d-un-plateau-gourmand-2026
+    - au-pied-de-cochon-dans-les-cuisines-d-une-2026
+    - pain-artisanal-ou-industriel-dans-les-coulisses-des-boulangeries-2026
+    - poulet-ces-restaurateurs-servent-700-repas-par-jour-2026
+    - biarritz-une-semaine-dans-les-cuisines-des-grands-restaurants-2026
+- date: 2026-12-08
+  type: scan
   text: Ajout de 69 reportages société (A DECOUVERT) ; compilations et montages concurrents en doute
   works:
     - galeries-lafayette-printemps-les-grands-magasins-prives-de-touristes-2026
