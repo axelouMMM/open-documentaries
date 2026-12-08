@@ -535,6 +535,8 @@
     - slug: agriculture-alimentation
       label: { fr: Agriculture & alimentation }
       children:
+        - slug: agroalimentaire-malbouffe
+          label: { fr: Industrie agroalimentaire & malbouffe }
         - slug: peche
           label: { fr: Pêche }
         - slug: vin-viticulture
@@ -617,6 +619,27 @@
       label: { fr: Patrimoine & musées }
     - slug: gastronomie
       label: { fr: Gastronomie }
+      children:
+        - slug: chefs-grands-restaurants
+          label: { fr: Chefs & grandes tables }
+        - slug: restaurants-bistrots
+          label: { fr: "Restaurants, bistrots & brasseries" }
+        - slug: fast-food
+          label: { fr: Fast-food & restauration rapide }
+        - slug: boulangerie-patisserie-chocolat
+          label: { fr: "Boulangerie, pâtisserie & chocolat" }
+        - slug: produits-du-terroir
+          label: { fr: "Produits du terroir (fromages, charcuterie, fruits de mer…)" }
+        - slug: cuisines-du-monde
+          label: { fr: Cuisines du monde }
+        - slug: histoire-de-la-cuisine
+          label: { fr: Histoire de la cuisine }
+        - slug: cuisines-du-pouvoir
+          label: { fr: "Cuisines du pouvoir (Élysée, Kremlin, Vatican…)" }
+        - slug: ecoles-concours-salons
+          label: { fr: "Écoles, concours & salons culinaires" }
+        - slug: marches-halles
+          label: { fr: "Marchés, halles & Rungis" }
     - slug: tatouage
       label: { fr: Tatouage }
     - slug: danse
