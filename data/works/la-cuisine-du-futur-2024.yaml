@@ -1,0 +1,19 @@
+title: La cuisine du futur
+description: Dans ce documentaire, la cuisine rencontre la science, c'est dans un laboratoire universitaire que Thierry Marx et Raphaël Haumont font des expériences culinaires.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ gastronomie ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCzyN_JSs95aDgDFrfOxagEw
+    language: VF
+    videos:
+      - { id: gs8vI9NhOlQ, durationSec: 2502 }
+    uploadedAt: 2024-02-13
+    views: 21212
+    likes: 291
+    status: disponible
+    checkedAt: 2026-12-08

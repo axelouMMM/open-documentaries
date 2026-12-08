@@ -1,0 +1,19 @@
+title: "Guides Culinaires : La vérité sur TripAdvisor et le Michelin"
+description: Chaque année, les Français dépensent 900 € au restaurant. Mais entre les 100 000 adresses disponibles, comment ne pas se tromper?
+format: unitaire
+approaches: [ enquete ]
+categories: [ gastronomie, consommation ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCzyN_JSs95aDgDFrfOxagEw
+    language: VF
+    videos:
+      - { id: dfspAeVkUy0, durationSec: 3090 }
+    uploadedAt: 2026-03-17
+    views: 20663
+    likes: 187
+    status: disponible
+    checkedAt: 2026-12-08

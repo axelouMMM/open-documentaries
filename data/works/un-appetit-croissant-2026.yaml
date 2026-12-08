@@ -1,0 +1,19 @@
+title: Un appétit… croissant !
+description: "Le croissant incarne à lui seul la gastronomie française : nature ou au beurre, il est l’incontournable du petit-déjeuner dominical. Il est si français qu’à l’étranger, il crée des fortunes. Des boulangers ont ainsi réussi à conquérir l’Asie ou la Californie et à bâtir de petits empires avec un succès incroyable."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ gastronomie ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCzyN_JSs95aDgDFrfOxagEw
+    language: VF
+    videos:
+      - { id: qFnFRthxgas, durationSec: 3128 }
+    uploadedAt: 2026-05-03
+    views: 64340
+    likes: 480
+    status: disponible
+    checkedAt: 2026-12-08

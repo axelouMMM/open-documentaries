@@ -1,0 +1,19 @@
+title: L'Oignon fait la force
+description: Le documentaire explore le monde des oignons, de leur culture dans diverses régions de France à leur utilisation dans différents plats culinaires. Il souligne l'importance des oignons dans la cuisine française, en particulier dans la célèbre soupe à l'oignon française.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ agriculture-alimentation ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCzyN_JSs95aDgDFrfOxagEw
+    language: VF
+    videos:
+      - { id: iRfzp79IAPQ, durationSec: 3105 }
+    uploadedAt: 2025-12-12
+    views: 16300
+    likes: 225
+    status: disponible
+    checkedAt: 2026-12-08

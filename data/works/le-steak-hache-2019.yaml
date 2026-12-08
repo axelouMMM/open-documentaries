@@ -1,0 +1,19 @@
+title: Le steak haché
+description: Le steak haché représente 25% de la consommation de viande de bœuf en France. Chaque année, les Français en mangent 42 en moyenne. Pour les industriels, c'est un aliment stratégique qui permet de rentabiliser des carcasses plus ou moins qualitatives.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ elevage, agriculture-alimentation ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCzyN_JSs95aDgDFrfOxagEw
+    language: VF
+    videos:
+      - { id: NMWVeA56yJI, durationSec: 3029 }
+    uploadedAt: 2019-09-12
+    views: 397601
+    likes: 3620
+    status: disponible
+    checkedAt: 2026-12-08
