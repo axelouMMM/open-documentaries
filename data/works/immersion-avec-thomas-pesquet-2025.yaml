@@ -1,0 +1,19 @@
+title: Immersion avec Thomas Pesquet pour sa mission à l'ISS
+description: De l'entraînement à la vie à bord de la Station spatiale internationale, la mission de Thomas Pesquet.
+format: unitaire
+approaches: [ immersion ]
+categories: [ conquete-spatiale ]
+tags: [ thomas pesquet, iss, astronaute ]
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: nRFxGll6jrw, durationSec: 5403 }
+    uploadedAt: 2025-01-30
+    views: 393510
+    likes: 3531
+    status: disponible
+    checkedAt: 2026-12-08

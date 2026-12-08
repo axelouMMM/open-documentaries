@@ -1,0 +1,20 @@
+title: Mécanique agricole
+description: "Ensileuses, tracteurs de onze tonnes : les techniciens d'une concession de machines agricoles au cœur des récoltes. Deux épisodes."
+format: serie
+approaches: [ immersion ]
+categories: [ monde-rural, travail ]
+tags: [ machines agricoles, tracteurs, mecaniciens ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: TDhc53RvtP8, title: "Tracteurs, ensileuse... les mécaniciens au cœur de l’agriculture français", durationSec: 3755 }
+      - { id: RLZwG0meSyI, title: Réparation de machines agricole pour assurer la récolte, durationSec: 4429 }
+    uploadedAt: 2026-03-02
+    views: 154408
+    likes: 1680
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Cités englouties : inondations en France"
+description: Les crues et inondations qui ont frappé les villes françaises et les moyens de s'en protéger.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ catastrophes-naturelles, eau ]
+tags: [ inondations, crues ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: 32dUHzFINrc, durationSec: 3989 }
+    uploadedAt: 2018-10-04
+    views: 9235
+    likes: 60
+    status: disponible
+    checkedAt: 2026-12-08

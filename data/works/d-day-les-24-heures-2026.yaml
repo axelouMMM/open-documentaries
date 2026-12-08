@@ -1,0 +1,22 @@
+title: "D-Day : les 24 heures qui ont décidé du destin de l'Europe"
+description: Du décollage des parachutistes à la capture des premiers prisonniers, le 6 juin 1944 heure par heure.
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation ]
+tags: [ 6 juin 1944, normandie, debarquement ]
+countries: [ FR ]
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: Sct9RpKerl0, durationSec: 4487 }
+    uploadedAt: 2026-04-09
+    views: 68059
+    likes: 518
+    status: disponible
+    checkedAt: 2026-12-08

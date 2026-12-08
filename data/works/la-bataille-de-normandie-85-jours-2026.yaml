@@ -1,0 +1,22 @@
+title: La bataille de Normandie, 85 jours d'affrontements
+description: Dès le lendemain du Débarquement, 85 jours de combats d'une violence inouïe entre Alliés et troupes du IIIe Reich.
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation ]
+tags: [ bataille de normandie, poche de falaise ]
+countries: [ FR ]
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: MuKCJFovBwM, durationSec: 3723 }
+    uploadedAt: 2026-04-11
+    views: 111343
+    likes: 783
+    status: disponible
+    checkedAt: 2026-12-08

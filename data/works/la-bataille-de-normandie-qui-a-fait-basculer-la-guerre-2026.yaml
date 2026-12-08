@@ -1,0 +1,31 @@
+title: L'enfer de la bataille de Normandie
+description: La bataille qui a fait basculer la Seconde Guerre mondiale et permis aux Alliés de reprendre la France.
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation ]
+tags: [ bataille de normandie, 1944 ]
+countries: [ FR ]
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: 6XHOlRIbCbQ, durationSec: 4696 }
+    uploadedAt: 2026-04-01
+    views: 231977
+    likes: 1668
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: 7QNR6JEBU7E, durationSec: 4696 }
+    uploadedAt: 2026-08-24
+    views: 187656
+    likes: 965
+    status: disponible
+    checkedAt: 2026-12-08

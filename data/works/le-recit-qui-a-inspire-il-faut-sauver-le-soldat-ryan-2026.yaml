@@ -1,0 +1,22 @@
+title: Le récit authentique qui a inspiré Il faut sauver le soldat Ryan
+description: L'histoire vraie des frères Niland, qui inspira le film de Spielberg, et les combats du Débarquement.
+format: unitaire
+approaches: [ archives ]
+categories: [ debarquements-liberation, cinema ]
+tags: [ soldat ryan, freres niland, spielberg ]
+countries: []
+period:
+  start: 1944
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: WOLG2vVnsSk, durationSec: 4113 }
+    uploadedAt: 2026-03-27
+    views: 105414
+    likes: 1063
+    status: disponible
+    checkedAt: 2026-12-08

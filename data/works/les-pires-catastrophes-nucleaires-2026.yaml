@@ -1,0 +1,19 @@
+title: Les pires catastrophes nucléaires
+description: "Tchernobyl, Windscale, Fukushima : les accidents nucléaires qui ont marqué l'histoire de l'ingénierie. Série « Constructions fatales »."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ accidents-technologiques, energie-nucleaire ]
+tags: [ tchernobyl, windscale, fukushima ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: FlYF81J6q3E, durationSec: 3332 }
+    uploadedAt: 2026-08-20
+    views: 44765
+    likes: 294
+    status: disponible
+    checkedAt: 2026-12-08

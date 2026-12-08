@@ -1,0 +1,19 @@
+title: "Gares de Paris : un patrimoine révélé"
+description: "Entre un et deux millions de voyageurs par jour : l'histoire et les coulisses des grandes gares parisiennes."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ architecture, ferroviaire ]
+tags: [ gare du nord, gare de lyon, paris ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: DisF6vwojKY, durationSec: 3104 }
+    uploadedAt: 2026-06-24
+    views: 24826
+    likes: 297
+    status: disponible
+    checkedAt: 2026-12-08

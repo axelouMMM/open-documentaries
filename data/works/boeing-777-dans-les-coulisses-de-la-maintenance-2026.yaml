@@ -1,0 +1,19 @@
+title: "Boeing 777 : dans les coulisses de la maintenance"
+description: Air France ouvre les portes de ses ateliers de maintenance, où les Boeing 777 sont entièrement révisés.
+format: unitaire
+approaches: [ immersion ]
+categories: [ aviation ]
+tags: [ air france, boeing 777, maintenance ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: yFUwGSLfKr0, durationSec: 3380 }
+    uploadedAt: 2026-08-01
+    views: 131181
+    likes: 842
+    status: disponible
+    checkedAt: 2026-12-08

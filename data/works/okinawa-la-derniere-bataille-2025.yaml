@@ -1,0 +1,22 @@
+title: "Okinawa : la dernière bataille de la Seconde Guerre mondiale"
+description: "Opération Iceberg : le plus grand assaut amphibie de la guerre du Pacifique, aux portes du Japon."
+format: unitaire
+approaches: [ archives ]
+categories: [ guerre-du-pacifique ]
+tags: [ okinawa, operation iceberg, 1945 ]
+countries: [ JP ]
+period:
+  start: 1945
+  end: 1945
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: x7YSGD8yGPw, durationSec: 3144 }
+    uploadedAt: 2025-04-16
+    views: 257921
+    likes: 2397
+    status: disponible
+    checkedAt: 2026-12-08

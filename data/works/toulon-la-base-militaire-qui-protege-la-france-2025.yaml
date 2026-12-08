@@ -1,0 +1,28 @@
+title: Toulon, la base militaire qui protège la France
+description: La base navale de Toulon abrite le fleuron de la Marine nationale et le porte-avions Charles de Gaulle.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ marine-militaire ]
+tags: [ toulon, base navale ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: baFfNSFGeE8, durationSec: 3128 }
+    uploadedAt: 2026-07-14
+    views: 152409
+    likes: 1000
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: UUMTJr9ueG0, durationSec: 3147 }
+    uploadedAt: 2025-01-09
+    views: 339204
+    likes: 2808
+    status: disponible
+    checkedAt: 2026-12-08

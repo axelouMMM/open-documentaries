@@ -1,0 +1,19 @@
+title: "Les Templiers : les secrets des bâtisseurs légendaires"
+description: "Commanderies, forteresses et chapelles : l'ordre du Temple et ses constructions."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ templiers, architecture ]
+tags: [ templiers, commanderies ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: mQZdLEcXsTE, durationSec: 3184 }
+    uploadedAt: 2026-06-30
+    views: 78365
+    likes: 642
+    status: disponible
+    checkedAt: 2026-12-08

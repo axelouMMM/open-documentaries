@@ -1,0 +1,19 @@
+title: Le château le plus visité d'Alsace
+description: Le château du Haut-Kœnigsbourg, forteresse médiévale reconstruite sous Guillaume II.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ chateaux-forteresses, histoire-regionale ]
+tags: [ haut-koenigsbourg, alsace ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: Kt7fEDuHFrc, durationSec: 3137 }
+    uploadedAt: 2024-11-12
+    views: 172700
+    likes: 1906
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,21 @@
+title: Routes sous haute tension
+description: "Californie, Floride, Mexique : vitesse, accidents, voitures blindées et routes mortelles, aux côtés des secours et des forces de l'ordre. Trois épisodes."
+format: serie
+approaches: [ immersion ]
+categories: [ routes-autoroutes, police-maintien-de-l-ordre ]
+tags: [ securite routiere, etats-unis, mexique ]
+countries: []
+zones: [ amerique-du-nord, amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: brIrxBefbEg, title: "FLORIDE : Vitesse, fêtes et accidents", durationSec: 3268 }
+      - { id: RDQU9fsTasU, title: "MEXIQUE : voitures blindées, accidents et routes mortelles", durationSec: 3145 }
+      - { id: Cu8D1z5WbxA, title: "CALIFORNIE : dangers à Hollywood", durationSec: 3112 }
+    uploadedAt: 2026-08-19
+    views: 479596
+    likes: 2384
+    status: disponible
+    checkedAt: 2026-12-08

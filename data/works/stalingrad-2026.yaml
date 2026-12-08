@@ -1,0 +1,22 @@
+title: Stalingrad, au cœur de la bataille aux 2 millions de victimes
+description: "Été 1942, sur les rives de la Volga : la bataille de Stalingrad, tournant de la guerre à l'Est."
+format: unitaire
+approaches: [ archives ]
+categories: [ front-de-l-est ]
+tags: [ stalingrad, volga ]
+countries: [ RU ]
+period:
+  start: 1942
+  end: 1943
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: v8ZhO0RYMfo, durationSec: 4232 }
+    uploadedAt: 2026-05-22
+    views: 374421
+    likes: 2954
+    status: disponible
+    checkedAt: 2026-12-08

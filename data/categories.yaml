@@ -330,6 +330,8 @@
           label: { fr: Opérations extérieures }
         - slug: legion-etrangere
           label: { fr: Légion étrangère }
+        - slug: marine-militaire
+          label: { fr: Marine militaire }
     - slug: sport
       label: { fr: Sport }
       children:
@@ -483,6 +485,11 @@
           label: { fr: Art moderne & contemporain }
     - slug: architecture
       label: { fr: Architecture }
+      children:
+        - slug: chateaux-forteresses
+          label: { fr: Châteaux et forteresses }
+        - slug: edifices-religieux
+          label: { fr: Cathédrales et édifices religieux }
     - slug: litterature
       label: { fr: Littérature }
     - slug: jeux-video
@@ -613,6 +620,9 @@
           label: { fr: Réalité virtuelle & métavers }
     - slug: ingenierie
       label: { fr: Ingénierie & grands chantiers }
+      children:
+        - slug: ouvrages-d-art
+          label: { fr: "Ponts, tunnels et barrages" }
     - slug: transports
       label: { fr: Transports }
       children:
@@ -624,6 +634,8 @@
           label: { fr: Trains & ferroviaire }
         - slug: maritime
           label: { fr: Transport maritime }
+        - slug: routes-autoroutes
+          label: { fr: Routes et autoroutes }
     - slug: inventions
       label: { fr: Inventions }
     - slug: accidents-technologiques

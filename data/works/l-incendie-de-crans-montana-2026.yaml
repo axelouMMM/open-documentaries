@@ -1,0 +1,19 @@
+title: Comment l'incendie de Crans-Montana a-t-il pu se produire ?
+description: "Le soir du Nouvel An, l'incendie d'un bar de la station de Crans-Montana fait de nombreuses victimes : enquête sur l'enchaînement fatal."
+format: unitaire
+approaches: [ enquete ]
+categories: [ accidents-technologiques ]
+tags: [ crans-montana, incendie, suisse ]
+countries: [ CH ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: y5IklsVoL1s, durationSec: 4484 }
+    uploadedAt: 2026-02-17
+    views: 220387
+    likes: 1879
+    status: disponible
+    checkedAt: 2026-12-08

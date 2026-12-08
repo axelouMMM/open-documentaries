@@ -1,0 +1,19 @@
+title: "Empire romain : des origines à la chute"
+description: Avec cinq experts internationaux et des reconstitutions, un voyage à travers l'histoire de l'Empire romain.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ rome-antique ]
+tags: [ empire romain ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: eBWey14oKhw, durationSec: 3178 }
+    uploadedAt: 2026-07-01
+    views: 198365
+    likes: 1280
+    status: disponible
+    checkedAt: 2026-12-08

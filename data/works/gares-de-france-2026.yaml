@@ -1,0 +1,19 @@
+title: "Gares de France : constructions monumentales"
+description: "Bordeaux, Strasbourg, Lyon : les gares les plus spectaculaires de France et leurs architectes."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ architecture, ferroviaire ]
+tags: [ gares, patrimoine ferroviaire ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: D1S1I2L-qug, durationSec: 3179 }
+    uploadedAt: 2026-09-08
+    views: 48948
+    likes: 257
+    status: disponible
+    checkedAt: 2026-12-08

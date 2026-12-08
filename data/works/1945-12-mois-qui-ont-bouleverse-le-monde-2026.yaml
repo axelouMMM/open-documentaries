@@ -1,0 +1,22 @@
+title: "1945 : 12 mois qui ont bouleversé le monde"
+description: De la dernière contre-offensive d'Hitler aux bombes atomiques et à la naissance de l'ONU, l'année 1945 mois par mois.
+format: unitaire
+approaches: [ archives ]
+categories: [ seconde-guerre-mondiale ]
+tags: [ 1945, fin de la guerre, hiroshima ]
+countries: []
+period:
+  start: 1945
+  end: 1945
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: NqeYrYVl_WU, durationSec: 4692 }
+    uploadedAt: 2026-08-03
+    views: 93095
+    likes: 585
+    status: disponible
+    checkedAt: 2026-12-08

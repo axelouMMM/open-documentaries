@@ -1,0 +1,22 @@
+title: "Fukushima : le plus grave accident nucléaire depuis Tchernobyl"
+description: Le 11 mars 2011, un séisme et un tsunami frappent le Japon et provoquent la catastrophe de la centrale de Fukushima.
+format: unitaire
+approaches: [ archives ]
+categories: [ accidents-technologiques, energie-nucleaire ]
+tags: [ fukushima, tsunami, 2011 ]
+countries: [ JP ]
+period:
+  start: 2011
+  end: 2011
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: b6lScozdvpA, durationSec: 3146 }
+    uploadedAt: 2026-03-19
+    views: 168891
+    likes: 1091
+    status: disponible
+    checkedAt: 2026-12-08

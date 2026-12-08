@@ -1,0 +1,19 @@
+title: "Le Concorde : 3 h 30 pour traverser l'Atlantique"
+description: Concentré de technologies innovantes, le Concorde reste l'un des avions les plus fascinants jamais conçus.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ aviation ]
+tags: [ concorde, supersonique ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: XsNKlDsqpCk, durationSec: 3057 }
+    uploadedAt: 2026-05-11
+    views: 52253
+    likes: 287
+    status: disponible
+    checkedAt: 2026-12-08

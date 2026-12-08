@@ -1,0 +1,22 @@
+title: "14 juillet 1789 : la chute de la Bastille reconstituée heure par heure"
+description: La prise de la Bastille, forteresse-prison aujourd'hui disparue, reconstituée heure par heure.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ revolution-francaise ]
+tags: [ bastille, 14 juillet, paris ]
+countries: [ FR ]
+period:
+  start: 1789
+  end: 1789
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: c15Ml3fJ6vc, durationSec: 3092 }
+    uploadedAt: 2026-07-27
+    views: 334533
+    likes: 1809
+    status: disponible
+    checkedAt: 2026-12-08

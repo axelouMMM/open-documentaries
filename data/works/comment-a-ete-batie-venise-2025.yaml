@@ -1,0 +1,19 @@
+title: Comment a été bâtie Venise, la Sérénissime ?
+description: "Venise est née d'une audace extraordinaire : bâtir une ville au milieu des eaux. Les secrets de sa construction."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ architecture, portraits-de-villes ]
+tags: [ venise, pilotis, lagune ]
+countries: [ IT ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: oAS_he-JQhg, durationSec: 3176 }
+    uploadedAt: 2025-03-13
+    views: 1200256
+    likes: 5627
+    status: disponible
+    checkedAt: 2026-12-08

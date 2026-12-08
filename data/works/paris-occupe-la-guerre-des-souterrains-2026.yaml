@@ -1,0 +1,22 @@
+title: "Paris occupé : l'incroyable guerre des souterrains"
+description: "Archives et lieux restés secrets : sous Paris occupé, résistants et Allemands se livrent une guerre souterraine."
+format: unitaire
+approaches: [ archives ]
+categories: [ resistance, seconde-guerre-mondiale ]
+tags: [ catacombes, paris, occupation ]
+countries: [ FR ]
+period:
+  start: 1940
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: gcd8cji3EpY, durationSec: 3117 }
+    uploadedAt: 2026-08-17
+    views: 5595
+    likes: 92
+    status: disponible
+    checkedAt: 2026-12-08

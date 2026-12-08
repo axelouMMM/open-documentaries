@@ -1,0 +1,22 @@
+title: "Tchernobyl : dans les coulisses de la catastrophe"
+description: Au-delà de la série à succès, ce qui s'est réellement passé à Tchernobyl le 26 avril 1986.
+format: unitaire
+approaches: [ archives ]
+categories: [ accidents-technologiques, energie-nucleaire ]
+tags: [ tchernobyl, 1986 ]
+countries: [ UA ]
+period:
+  start: 1986
+  end: 1986
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: 1DToSE0c0_o, durationSec: 3051 }
+    uploadedAt: 2026-08-27
+    views: 223756
+    likes: 659
+    status: disponible
+    checkedAt: 2026-12-08

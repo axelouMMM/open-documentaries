@@ -1,0 +1,22 @@
+title: "Tchernobyl : le mensonge français"
+description: "En 1986, le nuage radioactif de Tchernobyl se serait arrêté à la frontière : que s'est-il vraiment passé en France ?"
+format: unitaire
+approaches: [ enquete ]
+categories: [ accidents-technologiques, desinformation ]
+tags: [ tchernobyl, nuage radioactif, france ]
+countries: [ FR ]
+period:
+  start: 1986
+  end: 1986
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: YIbNUbCtgTQ, durationSec: 3012 }
+    uploadedAt: 2026-08-14
+    views: 49965
+    likes: 496
+    status: disponible
+    checkedAt: 2026-12-08

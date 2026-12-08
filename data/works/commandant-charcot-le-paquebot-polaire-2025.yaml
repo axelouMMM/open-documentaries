@@ -1,0 +1,19 @@
+title: "Commandant Charcot : le paquebot capable de naviguer dans la banquise"
+description: Premier navire français à atteindre le pôle Nord, le Commandant Charcot est un paquebot brise-glace unique au monde.
+format: unitaire
+approaches: [ immersion ]
+categories: [ maritime, regions-polaires ]
+tags: [ ponant, brise-glace, croisiere polaire ]
+countries: []
+zones: [ poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: pGmsFYQjAEg, durationSec: 3280 }
+    uploadedAt: 2025-02-11
+    views: 310459
+    likes: 2170
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: "Auschwitz : le plus effroyable complexe concentrationnaire et d'extermination"
+description: L'histoire d'Auschwitz-Birkenau, plus vaste camp de concentration et d'extermination nazi, près de Cracovie.
+format: unitaire
+approaches: [ archives ]
+categories: [ camps-nazis, shoah ]
+tags: [ auschwitz, birkenau ]
+countries: [ PL ]
+period:
+  start: 1940
+  end: 1945
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: cQs4Wcp5dGU, durationSec: 3240 }
+    uploadedAt: 2026-02-19
+    views: 430267
+    likes: 2001
+    status: disponible
+    checkedAt: 2026-12-08

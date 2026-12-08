@@ -1,0 +1,19 @@
+title: Les trains de tous les records
+description: "La France détient le record du monde de vitesse sur rail (574,8 km/h) : les ingénieurs du rail et leurs prouesses."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ ferroviaire ]
+tags: [ tgv, record de vitesse ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: fStq5bvrjC0, durationSec: 4021 }
+    uploadedAt: 2026-08-13
+    views: 22771
+    likes: 195
+    status: disponible
+    checkedAt: 2026-12-08

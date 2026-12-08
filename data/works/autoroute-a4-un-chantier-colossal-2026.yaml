@@ -1,0 +1,19 @@
+title: "Autoroute A4 : un chantier colossal et permanent"
+description: "Depuis près d'un demi-siècle, l'A4 relie Paris à Strasbourg : un chantier d'entretien permanent."
+format: unitaire
+approaches: [ immersion ]
+categories: [ routes-autoroutes ]
+tags: [ a4, autoroute de l'est ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: QHU7Zp3t17Q, durationSec: 4142 }
+    uploadedAt: 2026-02-09
+    views: 64177
+    likes: 509
+    status: disponible
+    checkedAt: 2026-12-08

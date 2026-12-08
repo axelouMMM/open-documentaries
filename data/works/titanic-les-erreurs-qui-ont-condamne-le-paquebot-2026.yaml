@@ -1,0 +1,22 @@
+title: "Titanic : les erreurs qui ont condamné le paquebot"
+description: Plus de 110 ans après, les scientifiques reconstituent la séquence des événements qui a mené au naufrage du Titanic.
+format: unitaire
+approaches: [ enquete ]
+categories: [ maritime, accidents-technologiques ]
+tags: [ titanic, naufrage, 1912 ]
+countries: []
+period:
+  start: 1912
+  end: 1912
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: 52COH7d0sYg, durationSec: 4226 }
+    uploadedAt: 2026-02-25
+    views: 279463
+    likes: 1694
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,28 @@
+title: "Chicxulub : l'astéroïde qui a déclenché l'apocalypse des dinosaures"
+description: "Il y a 66 millions d'années, un astéroïde frappe le Yucatán : comment les chercheurs ont reconstitué l'extinction des dinosaures."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ dinosaures ]
+tags: [ chicxulub, extinction, asteroide ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: MQGMj8dZTSY, durationSec: 3145 }
+    uploadedAt: 2026-08-07
+    views: 61833
+    likes: 461
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: Tsd4vdrVk6E, durationSec: 3145 }
+    uploadedAt: 2025-01-01
+    views: 253585
+    likes: 1831
+    status: disponible
+    checkedAt: 2026-12-08

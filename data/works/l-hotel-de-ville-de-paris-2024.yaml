@@ -1,0 +1,28 @@
+title: L'Hôtel de Ville de Paris, mégastructure parisienne
+description: "Plus grand que le palais présidentiel, l'Hôtel de Ville de Paris : son histoire, sa reconstruction après 1871 et ses coulisses."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ architecture, portraits-de-villes ]
+tags: [ hotel de ville, paris ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: RGRK4moLnx8, durationSec: 3174 }
+    uploadedAt: 2026-07-31
+    views: 7636
+    likes: 106
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: Z5V9fMGytB4, durationSec: 3193 }
+    uploadedAt: 2024-11-04
+    views: 161053
+    likes: 1760
+    status: disponible
+    checkedAt: 2026-12-08

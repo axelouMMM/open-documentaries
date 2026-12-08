@@ -1,0 +1,22 @@
+title: "Apocalypse en Asie : le tsunami de 2004 minute par minute"
+description: Le 26 décembre 2004, le tsunami le plus meurtrier depuis plus d'un siècle frappe l'Asie du Sud-Est.
+format: unitaire
+approaches: [ archives ]
+categories: [ catastrophes-naturelles, volcans-seismes ]
+tags: [ tsunami 2004, indonesie, thailande ]
+countries: []
+period:
+  start: 2004
+  end: 2004
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: R7S91Kphh00, durationSec: 3038 }
+    uploadedAt: 2026-01-22
+    views: 52757
+    likes: 394
+    status: disponible
+    checkedAt: 2026-12-08

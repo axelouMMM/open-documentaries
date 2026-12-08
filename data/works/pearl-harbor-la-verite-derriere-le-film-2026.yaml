@@ -1,0 +1,22 @@
+title: "Pearl Harbor : la vérité derrière le film culte"
+description: "Le 7 décembre 1941, le Japon attaque par surprise la base américaine de Pearl Harbor : les faits derrière le film."
+format: unitaire
+approaches: [ archives ]
+categories: [ guerre-du-pacifique ]
+tags: [ pearl harbor, 1941 ]
+countries: []
+period:
+  start: 1941
+  end: 1941
+zones: [ amerique-du-nord, asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: lvVQK4Dhms8, durationSec: 4236 }
+    uploadedAt: 2026-08-06
+    views: 169326
+    likes: 1130
+    status: disponible
+    checkedAt: 2026-12-08

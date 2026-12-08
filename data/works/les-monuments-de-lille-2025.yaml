@@ -1,0 +1,19 @@
+title: Les secrets des monuments de Lille
+description: À Lille, trois monuments racontent l'histoire de la ville et le génie de ses bâtisseurs.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ architecture, portraits-de-villes ]
+tags: [ lille, citadelle, beffroi ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: dNWhoOkFSrE, durationSec: 3165 }
+    uploadedAt: 2025-01-15
+    views: 55532
+    likes: 817
+    status: disponible
+    checkedAt: 2026-12-08
