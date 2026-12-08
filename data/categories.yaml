@@ -52,6 +52,8 @@
       children:
         - slug: volcans-seismes
           label: { fr: Volcans & séismes }
+        - slug: tectonique-des-plaques
+          label: { fr: Tectonique des plaques }
     - slug: meteorologie
       label: { fr: Météorologie }
     - slug: paleontologie
@@ -198,6 +200,10 @@
           label: { fr: Monarchie française }
         - slug: monarchie-britannique
           label: { fr: Monarchie britannique }
+        - slug: monarchies-germaniques
+          label: { fr: Monarchies germaniques }
+        - slug: monarchie-italienne
+          label: { fr: Monarchie italienne }
     - slug: empire-ottoman
       label: { fr: Empire ottoman }
     - slug: enigmes-historiques
@@ -275,11 +281,21 @@
           label: { fr: Corruption & affaires }
         - slug: laicite
           label: { fr: Laïcité }
+        - slug: elections
+          label: { fr: Élections & campagnes }
+        - slug: partis-politiques
+          label: { fr: Partis politiques }
+        - slug: politique-locale
+          label: { fr: Politique locale }
     - slug: medias-information
       label: { fr: Médias & information }
       children:
         - slug: desinformation
           label: { fr: Désinformation & complotisme }
+        - slug: journalisme-d-investigation
+          label: { fr: Journalisme d'investigation }
+        - slug: audiovisuel-public
+          label: { fr: Audiovisuel public }
     - slug: travail
       label: { fr: Travail }
     - slug: education
@@ -297,6 +313,8 @@
           label: { fr: Tabac }
         - slug: jeux-d-argent
           label: { fr: Jeux d'argent }
+        - slug: opioides
+          label: { fr: Opioïdes & héroïne }
     - slug: logement
       label: { fr: Logement & villes }
     - slug: armees-defense
@@ -306,6 +324,8 @@
           label: { fr: Armement }
         - slug: operations-exterieures
           label: { fr: Opérations extérieures }
+        - slug: legion-etrangere
+          label: { fr: Légion étrangère }
     - slug: sport
       label: { fr: Sport }
       children:
@@ -323,6 +343,11 @@
           label: { fr: Football }
         - slug: sports-nautiques
           label: { fr: Sports nautiques & voile }
+          children:
+            - slug: voile
+              label: { fr: Voile }
+            - slug: surf
+              label: { fr: Surf }
         - slug: natation
           label: { fr: Natation }
         - slug: equitation
@@ -333,6 +358,8 @@
           label: { fr: Sport automobile }
         - slug: rugby
           label: { fr: Rugby }
+        - slug: tennis
+          label: { fr: Tennis }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
       children:
@@ -394,6 +421,8 @@
           label: { fr: Pêche }
         - slug: vin-viticulture
           label: { fr: Vin et viticulture }
+        - slug: agriculture-biologique
+          label: { fr: Agriculture biologique & agroécologie }
     - slug: fiscalite
       label: { fr: Fiscalité & évasion fiscale }
     - slug: pensee-economique
@@ -432,6 +461,8 @@
       children:
         - slug: impressionnisme
           label: { fr: Impressionnisme & postimpressionnisme }
+        - slug: art-moderne-contemporain
+          label: { fr: Art moderne & contemporain }
     - slug: architecture
       label: { fr: Architecture }
     - slug: litterature
@@ -518,12 +549,19 @@
           label: { fr: Forêts }
         - slug: littoraux-iles
           label: { fr: Littoraux & îles }
+        - slug: deserts
+          label: { fr: Déserts }
+        - slug: zones-humides
+          label: { fr: Zones humides }
     - slug: energie
       label: { fr: Énergie }
     - slug: militantisme-ecologiste
       label: { fr: Militantisme écologiste }
     - slug: pollutions
       label: { fr: Pollutions & produits toxiques }
+      children:
+        - slug: pesticides
+          label: { fr: Pesticides }
     - slug: greenwashing
       label: { fr: Greenwashing }
     - slug: eau
@@ -547,6 +585,8 @@
           label: { fr: Données personnelles & surveillance }
         - slug: reseaux-sociaux
           label: { fr: Réseaux sociaux }
+        - slug: realite-virtuelle
+          label: { fr: Réalité virtuelle & métavers }
     - slug: ingenierie
       label: { fr: Ingénierie & grands chantiers }
     - slug: transports
