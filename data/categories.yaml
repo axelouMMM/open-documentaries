@@ -226,11 +226,43 @@
               label: { fr: Prisonniers de guerre & évasions }
             - slug: spoliations-pillages-nazis
               label: { fr: Spoliations & pillages d'œuvres d'art }
+            - slug: hitler-et-dignitaires-nazis
+              label: { fr: Hitler & les dignitaires nazis }
+            - slug: chefs-allies
+              label: { fr: "Churchill, de Gaulle, Roosevelt : les chefs alliés" }
+            - slug: armes-secretes-et-science
+              label: { fr: "Armes secrètes, bombe atomique & science" }
+            - slug: suisse-dans-la-guerre
+              label: { fr: La Suisse dans la guerre }
+            - slug: tirailleurs-troupes-coloniales
+              label: { fr: Tirailleurs & troupes coloniales }
+            - slug: eglise-et-nazisme
+              label: { fr: L'Église face au nazisme }
+            - slug: grandes-etapes-de-la-guerre
+              label: { fr: Origines & grandes étapes de la guerre }
+            - slug: traque-des-criminels-nazis
+              label: { fr: Traque des criminels nazis }
         - slug: guerre-froide
           label: { fr: Guerre froide }
           children:
             - slug: guerre-du-vietnam
               label: { fr: Guerre du Vietnam }
+            - slug: debuts-de-la-guerre-froide
+              label: { fr: Débuts de la guerre froide (1945-1956) }
+            - slug: guerre-de-coree
+              label: { fr: Guerre de Corée }
+            - slug: berlin-mur-rideau-de-fer
+              label: { fr: "Berlin, le Mur & le rideau de fer" }
+            - slug: espions-de-la-guerre-froide
+              label: { fr: Espions de la guerre froide }
+            - slug: course-a-l-espace-et-aux-armes
+              label: { fr: Course à l'espace & à l'armement }
+            - slug: cuba-et-conflits-peripheriques
+              label: { fr: "Cuba, Afghanistan & conflits périphériques" }
+            - slug: bloc-de-l-est-et-dissidents
+              label: { fr: "Bloc de l'Est : vie quotidienne & dissidents" }
+            - slug: fin-de-la-guerre-froide-chute-urss
+              label: { fr: Fin de la guerre froide & chute de l'URSS }
         - slug: guerres-coloniales
           label: { fr: Guerres coloniales }
           children:
@@ -689,6 +721,18 @@
           label: { fr: Jeux d'argent }
         - slug: opioides
           label: { fr: Opioïdes & héroïne }
+        - slug: cannabis
+          label: { fr: Cannabis }
+        - slug: cocaine-et-crack
+          label: { fr: Cocaïne & crack }
+        - slug: nouvelles-drogues-de-synthese
+          label: { fr: Nouvelles drogues & drogues de synthèse }
+        - slug: vivre-avec-une-addiction
+          label: { fr: Vivre avec une addiction & en sortir }
+        - slug: trafic-de-drogue-en-france
+          label: { fr: Trafic de drogue en France }
+        - slug: cartels-et-routes-mondiales
+          label: { fr: Cartels & routes mondiales de la drogue }
     - slug: logement
       label: { fr: Logement & villes }
       children:
@@ -1292,6 +1336,22 @@
               label: { fr: Cétacés }
             - slug: requins
               label: { fr: Requins }
+            - slug: abysses-grands-fonds
+              label: { fr: Abysses & grands fonds }
+            - slug: recifs-coralliens
+              label: { fr: Récifs coralliens }
+            - slug: mediterranee-sous-marine
+              label: { fr: Méditerranée sous-marine }
+            - slug: creatures-marines
+              label: { fr: "Pieuvres, méduses, phoques & autres créatures" }
+            - slug: oceans-en-danger
+              label: { fr: "Océans en danger : climat & surpêche" }
+            - slug: epaves-tresors-plongee
+              label: { fr: "Épaves, trésors & plongée" }
+            - slug: courants-et-detroits
+              label: { fr: Courants marins & détroits }
+            - slug: aquariums-parcs-marins
+              label: { fr: Aquariums & parcs marins }
         - slug: insectes
           label: { fr: Insectes }
         - slug: oiseaux
