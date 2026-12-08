@@ -215,6 +215,9 @@
           label: { fr: Corruption & affaires }
     - slug: medias-information
       label: { fr: Médias & information }
+      children:
+        - slug: desinformation
+          label: { fr: Désinformation & complotisme }
     - slug: travail
       label: { fr: Travail }
     - slug: education
@@ -239,6 +242,14 @@
       children:
         - slug: dopage
           label: { fr: Dopage }
+        - slug: sports-extremes
+          label: { fr: Sports extrêmes & aventure }
+        - slug: sports-de-combat
+          label: { fr: Sports de combat }
+        - slug: cyclisme
+          label: { fr: Cyclisme }
+        - slug: handisport
+          label: { fr: Handisport }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
     - slug: femmes
@@ -322,6 +333,10 @@
       label: { fr: Théâtre }
     - slug: sculpture
       label: { fr: Sculpture }
+    - slug: patrimoine-musees
+      label: { fr: Patrimoine & musées }
+    - slug: gastronomie
+      label: { fr: Gastronomie }
 
 - slug: nature-environnement
   label: { fr: Nature & environnement }
@@ -337,6 +352,11 @@
           label: { fr: Oiseaux }
         - slug: mammiferes
           label: { fr: Mammifères }
+          children:
+            - slug: felins
+              label: { fr: Félins }
+            - slug: ours
+              label: { fr: Ours }
         - slug: animaux-domestiques
           label: { fr: Animaux domestiques }
           children:
@@ -401,6 +421,8 @@
           label: { fr: Logiciel libre }
         - slug: donnees-personnelles
           label: { fr: Données personnelles & surveillance }
+        - slug: reseaux-sociaux
+          label: { fr: Réseaux sociaux }
     - slug: ingenierie
       label: { fr: Ingénierie & grands chantiers }
     - slug: transports
@@ -421,8 +443,15 @@
       children:
         - slug: greffes
           label: { fr: Greffes & transplantations }
+        - slug: cancer
+          label: { fr: Cancer }
+        - slug: maladies-neurodegeneratives
+          label: { fr: Maladies neurodégénératives }
     - slug: epidemies
       label: { fr: Épidémies }
+      children:
+        - slug: vih-sida
+          label: { fr: VIH & sida }
     - slug: sante-mentale
       label: { fr: Santé mentale }
     - slug: nutrition
@@ -431,6 +460,8 @@
       label: { fr: Système de santé }
     - slug: industrie-pharmaceutique
       label: { fr: Industrie pharmaceutique & dispositifs médicaux }
+    - slug: grossesse-naissance
+      label: { fr: Grossesse & naissance }
 
 - slug: religions-croyances
   label: { fr: Religions & croyances }

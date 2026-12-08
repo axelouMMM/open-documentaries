@@ -1,0 +1,19 @@
+title: "Fake news : pourquoi est-il si difficile de distinguer le vrai du faux ?"
+description: "Photo spectaculaire, vidéo virale, déclaration en apparence authentique : avec l'intelligence artificielle et les réseaux sociaux, fabriquer et diffuser une fausse information n'a jamais été aussi facile."
+format: unitaire
+approaches: [ enquete ]
+categories: [ desinformation, intelligence-artificielle ]
+tags: [ fake news, deepfakes, réseaux sociaux ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCruc0IJTMxi0aeMLEBBMfTw
+    language: VF
+    videos:
+      - { id: GF4ls3cbA6M, durationSec: 3913 }
+    uploadedAt: 2026-11-27
+    views: 415
+    likes: 0
+    status: disponible
+    checkedAt: 2026-12-08

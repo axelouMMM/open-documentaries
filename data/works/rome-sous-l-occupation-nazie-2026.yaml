@@ -1,0 +1,22 @@
+title: Rome sous l'occupation nazie
+description: "Des premières bombes à la libération : l'occupation allemande de Rome, la grande rafle, le sauvetage des Juifs et l'entrée de la ville en résistance."
+format: unitaire
+approaches: [ archives ]
+categories: [ seconde-guerre-mondiale, shoah ]
+tags: [ rome, italie, occupation ]
+countries: []
+period:
+  start: 1943
+  end: 1944
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCruc0IJTMxi0aeMLEBBMfTw
+    language: VF
+    videos:
+      - { id: 1ZLnjPeVsDg, durationSec: 3104 }
+    uploadedAt: 2026-10-31
+    views: 637
+    likes: 5
+    status: disponible
+    checkedAt: 2026-12-08

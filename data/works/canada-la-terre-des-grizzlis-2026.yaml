@@ -1,0 +1,19 @@
+title: "Canada : la terre des grizzlis"
+description: Dans une terre sauvage exceptionnelle du Canada, la migration des saumons nourrit le royaume des grizzlis. Un milieu préservé, mais menacé.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ ours, paysages-milieux ]
+tags: [ grizzli, saumons, colombie-britannique ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCruc0IJTMxi0aeMLEBBMfTw
+    language: VF
+    videos:
+      - { id: uxSb0TuLQu8, durationSec: 3001 }
+    uploadedAt: 2026-10-15
+    views: 1240
+    likes: 18
+    status: disponible
+    checkedAt: 2026-12-08
