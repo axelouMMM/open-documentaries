@@ -554,8 +554,66 @@
       label: { fr: LGBTQ+ }
     - slug: famille
       label: { fr: Famille & parentalité }
+      children:
+        - slug: proches-de-criminels
+          label: { fr: "Vivre avec un criminel : les proches témoignent" }
+        - slug: heritages-successions
+          label: { fr: Héritages & successions }
+        - slug: adoption-placement
+          label: { fr: "Adoption, placement & familles d'accueil" }
+        - slug: divorce-separation
+          label: { fr: "Divorce, séparation & garde des enfants" }
+        - slug: parentalite
+          label: { fr: Parentalité & éducation des enfants }
+        - slug: familles-monoparentales
+          label: { fr: Mères célibataires & familles monoparentales }
+        - slug: familles-nombreuses
+          label: { fr: Familles nombreuses }
+        - slug: desir-d-enfant-pma-gpa
+          label: { fr: "Désir d'enfant, PMA & GPA" }
+        - slug: secrets-de-famille
+          label: { fr: Secrets de famille & disparitions volontaires }
+        - slug: dynasties-familles-celebres
+          label: { fr: Dynasties & familles célèbres }
+        - slug: familles-entre-deux-cultures
+          label: { fr: Familles entre deux cultures }
+        - slug: polygamie
+          label: { fr: Polygamie & unions parallèles }
+        - slug: aidants-parents-ages
+          label: { fr: Aidants & parents vieillissants }
+        - slug: voyager-en-famille
+          label: { fr: Voyager & vivre en famille itinérante }
     - slug: jeunesse
       label: { fr: Jeunesse }
+      children:
+        - slug: delinquance-juvenile
+          label: { fr: Délinquance juvénile & bandes }
+        - slug: mal-etre-adolescent
+          label: { fr: Mal-être & santé mentale des jeunes }
+        - slug: harcelement-scolaire
+          label: { fr: Harcèlement scolaire }
+        - slug: addictions-des-jeunes
+          label: { fr: "Drogues, tabac & écrans chez les jeunes" }
+        - slug: vie-etudiante
+          label: { fr: Vie étudiante & précarité des jeunes }
+        - slug: jeunes-des-quartiers
+          label: { fr: Jeunes des quartiers & banlieues }
+        - slug: enfances-dans-le-monde
+          label: { fr: "Enfances dans le monde : rue, guerre & misère" }
+        - slug: jeunes-et-politique
+          label: { fr: "Jeunes, engagement & politique" }
+        - slug: jeunes-et-armee
+          label: { fr: "Jeunes, service militaire & armée" }
+        - slug: corps-et-image-de-soi
+          label: { fr: "Corps, poids & image de soi" }
+        - slug: amour-sexualite-des-jeunes
+          label: { fr: Amour & sexualité des jeunes }
+        - slug: jeunes-talents-vocations
+          label: { fr: "Jeunes talents, vocations & formations" }
+        - slug: jeunesse-d-autrefois
+          label: { fr: Jeunesse d'autrefois (archives) }
+        - slug: jeunes-et-route
+          label: { fr: Jeunes & sécurité routière }
     - slug: inegalites
       label: { fr: Inégalités & pauvreté }
       children:
