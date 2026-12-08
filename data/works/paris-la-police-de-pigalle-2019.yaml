@@ -1,0 +1,19 @@
+title: "Paris : la police de Pigalle"
+description: Immersion avec les policiers du quartier de Pigalle, à Paris.
+format: unitaire
+approaches: [ immersion ]
+categories: [ police-maintien-de-l-ordre ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: ArY7qwedxYQ, durationSec: 3341 }
+    uploadedAt: 2019-07-19
+    views: 2830551
+    likes: 19738
+    status: disponible
+    checkedAt: 2026-12-08

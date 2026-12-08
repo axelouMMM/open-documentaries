@@ -1,0 +1,19 @@
+title: "Seine-Saint-Denis : urgences"
+description: En Seine-Saint-Denis, le quotidien des services d'urgence.
+format: unitaire
+approaches: [ immersion ]
+categories: [ services-publics, medecine ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 5dmBYBOfthI, durationSec: 3097 }
+    uploadedAt: 2018-06-29
+    views: 296407
+    likes: 3383
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: La vie à Marseille
+description: Portrait de Marseille et de ses habitants au quotidien.
+format: unitaire
+approaches: [ immersion ]
+categories: [ portraits-de-villes ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 1cpMzPDPcQo, durationSec: 3052 }
+    uploadedAt: 2019-11-16
+    views: 1556328
+    likes: 10131
+    status: disponible
+    checkedAt: 2026-12-08

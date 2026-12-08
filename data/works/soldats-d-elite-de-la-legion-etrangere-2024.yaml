@@ -1,0 +1,19 @@
+title: Soldats d'élite de la Légion étrangère
+description: La possibilité pour la Légion étrangère de recruter des candidats sous identité déclarée est une disposition atypique aux fondements très anciens. À l’origine, cette mesure visait à permettre l’engagement d’urgence, en cas de conflit, de personnels étrangers qui n’étaient pas tenus de justifier de leur état civil.
+format: unitaire
+approaches: [ immersion ]
+categories: [ legion-etrangere ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: JhZ5CMleStQ, durationSec: 4303 }
+    uploadedAt: 2024-01-19
+    views: 2792059
+    likes: 17202
+    status: disponible
+    checkedAt: 2026-12-08

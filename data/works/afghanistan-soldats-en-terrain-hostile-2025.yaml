@@ -1,0 +1,19 @@
+title: "Afghanistan : Soldats en terrain hostile"
+description: Afghanistan, province du Wardak. Parmi les soldats étrangers de la coalition la France est en première ligne au côté des Américains. Une guerre sans ligne de front avec des combattants qui vivent au milieu de la population et qui se dérobent sans cesse.
+format: unitaire
+approaches: [ immersion ]
+categories: [ guerre-en-afghanistan, operations-exterieures ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: hrccpiP3bi8, durationSec: 2977 }
+    uploadedAt: 2025-12-24
+    views: 2031382
+    likes: 10741
+    status: disponible
+    checkedAt: 2026-12-08

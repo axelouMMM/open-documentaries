@@ -1,0 +1,22 @@
+title: Green Cops, les gardiens de la planète
+description: "Série d'enquêtes auprès de celles et ceux qui protègent la nature sur le terrain : braconnage des rhinocéros en Afrique du Sud, grands singes du Cameroun, biodiversité menacée en Colombie et pollution au mercure des orpailleurs en Guyane."
+format: serie
+approaches: [ immersion ]
+categories: [ trafic-especes, biodiversite ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: EEILj0ZvBNM, title: "Green Cops, les gardiens de la planète : Afrique du Sud", durationSec: 3100 }
+      - { id: HJG0JsXiy-I, title: "Green Cops, les gardiens de la planète : Cameroun", durationSec: 3049 }
+      - { id: 0ah9EYhDPxc, title: "Green Cops, les gardiens de la planète : Colombie", durationSec: 3049 }
+      - { id: 2wxrpdAUCpM, title: "Green Cops, les gardiens de la planète : Guyane", durationSec: 3090 }
+    uploadedAt: 2021-01-08
+    views: 649628
+    likes: 6105
+    status: disponible
+    checkedAt: 2026-12-08

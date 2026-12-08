@@ -1,0 +1,19 @@
+title: "Opération Barkhane : l'armée française en opération"
+description: L’opération Barkhane couvre 5 pays d’Afrique et assure la sécurité des populations locales. Pour mener cette guerre, les soldats en première ligne doivent pouvoir compter sur une logistique irréprochable. Ils sont le nerf de la guerre. De ces métiers méconnus dépend la vie des soldats engagés sur le terrain.
+format: unitaire
+approaches: [ immersion ]
+categories: [ operations-exterieures ]
+tags: []
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 5F8YEDLsccY, durationSec: 3553 }
+    uploadedAt: 2022-09-23
+    views: 13312380
+    likes: 64427
+    status: disponible
+    checkedAt: 2026-12-08

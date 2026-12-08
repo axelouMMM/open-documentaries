@@ -83,6 +83,20 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "-AgCJ6C3c7E": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Captagon : au coeur du trafic",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "-Awy4pRKt9A": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Pourquoi l'émeraude est-elle plus convoitée que le diamant ?",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "-cAN7Qq2TyE": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -111,6 +125,20 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "-E6_xHkG1_8": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Ils décident d'habiter une maison hantée",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "-HD0HObC6Hc": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le cimetière de Green Lake",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "-HI3X7p1SF8": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
@@ -122,6 +150,13 @@
   "s": "hors-sujet",
   "r": "version anglaise sans sous-titres FR manuels (vérifié par l'API captions)",
   "t": "Belize: Inside One of the World’s Most Isolated Communities",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "-jyw7CxK794": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un cauchemar dans la maison",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -251,6 +286,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "0lVxGLOY6rE": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un passage vers l'enfer",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "0MD12IeSyrs": {
   "s": "doute",
   "r": "possible doublon de « 300 000 bébés volés » (même sujet, durée proche)",
@@ -284,6 +326,20 @@
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
   "t": "Laser Disc #12 feat JACQUES, @ClaraDoxal, @CallingMarianMusic & @OWLLEMUSIC | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "0UngssYCxB8": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le repaire du mal",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "0ydm5U_Cx_E": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Ukraine: Life under Fire UNCENSORED",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "0zEgyP1U3WA": {
@@ -356,6 +412,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "1zujaqcg0d8": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Cosa Nostra, la terrible mafia italienne (non censuré)",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "2_QQigjYUFo": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -375,6 +438,13 @@
   "r": "film de 43 min au titre de la série « Canada, la force de la nature » : montage condensé des trois épisodes déjà retenus ?",
   "t": "Canada, la force de la nature | ARTE Évasion",
   "c": "UCXV7LUI7G1MaKRN18yQ5y7Q",
+  "d": "2026-12-08"
+ },
+ "24tmabqH_Xg": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "L'Enfant du Démon",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "269DuVEvpwM": {
@@ -398,11 +468,25 @@
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
   "d": "2026-12-08"
  },
+ "2e4Lw2fw23o": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "USA: Obesity has become a TV spectacle",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "2Et_QH0JQto": {
   "s": "hors-sujet",
   "r": "FRANCE 24 : débat / replay / magazine (titre)",
   "t": "Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
   "c": "UCCCPCZNChQdGa9EkATeye4g",
+  "d": "2026-12-08"
+ },
+ "2JC5-7jbUCs": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le château le plus hanté de France ? Enquête au château de Fougeret",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "2QzGfah59Dk": {
@@ -447,6 +531,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "3NO-MHHE64o": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "USA : être pauvre au pays le plus riche du monde",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "3XujgoOW8u8": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -465,6 +556,13 @@
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "THE DEADLIEST BORDER ON EARTH! ⚔️ Kashmir: The War on The Roof of the World",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "46So5g3G30s": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La présence démoniaque",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -494,6 +592,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Immobilier : ils découvrent les vices cachés après l’achat | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "4r7jfhzFOcM": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Possédée, seul un exorcisme peut la sauver",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "4sbs7fFoT-Q": {
@@ -538,6 +643,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "5H7cxAQpB3M": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La maison des âmes perdues",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "5hwJZZLMPxc": {
   "s": "hors-sujet",
   "r": "émission de plateau (Agenda 2050)",
@@ -564,6 +676,13 @@
   "r": "entretien en plateau, pas un documentaire",
   "t": "La France peut-elle protéger la présidentielle des ingérences étrangères ?",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "5ON-RtaILCI": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Syrie : les jeunes français dans les rangs djihadistes",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "5PviUxyoSQc": {
@@ -594,6 +713,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "63un6BJiKQM": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La maison victorienne à ne pas acheter",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "685Hj0nnn9g": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -608,11 +734,25 @@
   "c": "UC51DMpUES0tF9PerWW2we8A",
   "d": "2026-12-08"
  },
+ "69mSFs7gO6Y": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Popeye: Escobar’s Right-Hand Man Speaks",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "6a61PAljefk": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Petits prix et viandes d’exception : le pari du plus grand bouillon de France | 66 MINUTES | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "6bJBYvPHOAc": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La maison des dévoreurs",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "6CLvlwSOQI4": {
@@ -643,11 +783,53 @@
   "c": "UC9gcw8-7IzzaosI4c0KCP0g",
   "d": "2026-12-08"
  },
+ "6O1Jypc89EM": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Les démons ne meurent pas",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "6pBUuHu-OJk": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un esprit tourmenté dans la maison",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "6pp66Y_OfSE": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Hong Kong : la ville ultra libérale dans une Chine communiste",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "6RwAtkIyy6I": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Légion étrangère française : S'entraîner jusqu'à l'épuisement",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "6TD7igtX0CA": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Ils traquent CAMBRIOLEURS et CHAUFFARDS à Creil | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "6v-tLPE7NQU": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La maison des cauchemars",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "6vhJNTYfDD4": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "ILS VOULAIENT COMMANDER… LA JUNGLE VA LES BRISER ! 🌴 Légion Étrangère",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "7COYJ_lEy8E": {
@@ -662,6 +844,13 @@
   "r": "Public Sénat : séance, budget, congrès, débat (titre)",
   "t": "Presidential Election: Why is the Right targeting civil servants?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "7DO5y4__zY4": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un fantôme enragé",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "7ff91IVnnDg": {
@@ -697,6 +886,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Obscurité, odeurs, éboulements : ils habitent au mauvais endroit | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "7v6srBJLjSE": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Chasseurs de fantômes – Terreur au Château de Martinvast",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "7xpsQ_YcKXA": {
@@ -748,6 +944,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "8PSkK5IzQEI": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un démon prend possession de leur fils",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "8TMamQmQ-eA": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -767,6 +970,13 @@
   "r": "Blast : entretien / débat (titre)",
   "t": "FASCISM IS BACK",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "8zb4Nf99Xyc": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Das Reich, Hitler's death squads - Part 2 (10 June 1944 - 8 May 1945) UNCENSORED",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "9-xfKsoaKF0": {
@@ -825,6 +1035,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "9PT6ifZB-Tk": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Or sale, enquête sur un scandale mondial",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "9wZFkBgRYeg": {
   "s": "attente",
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
@@ -879,6 +1096,13 @@
   "r": "Blast : entretien / débat (titre)",
   "t": "WHAT WOULD A WORLD WITHOUT CAPITALISM LOOK LIKE?",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "ACGPMXY7ckQ": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Tax Havens: The Heist Of The Century",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "AfbCLPWfaVQ": {
@@ -972,11 +1196,25 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "baLbFEwkZCs": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Histoire vraie - L’appartement hanté des Braddy",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "bbOtndaHNRQ": {
   "s": "doute",
   "r": "possible doublon d'une œuvre déjà au catalogue (même sujet, durée proche) : à vérifier",
   "t": "\"AGRICULTURE BIOLOGIQUE\" : un Label qui ne veut plus RIEN DIRE ? - Documentaire Complet - AMP",
   "c": "UC51DMpUES0tF9PerWW2we8A",
+  "d": "2026-12-08"
+ },
+ "BBZ2PlEK2fg": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Frères musulmans : l’enquête sur une conquête NON CENSURÉ",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "Bc5OTVDLF9E": {
@@ -1007,11 +1245,25 @@
   "c": "UClGvEUx13urexHOyrGpAqMA",
   "d": "2026-12-08"
  },
+ "bH61DBCqQlc": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "L'affaire Allen : ils achètent une maison hantée",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "bHPbCRq1Mq8": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
   "t": "11/13/2026 ENT POL Lordon VDEF",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "BlbOBFvxIe0": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un être surnaturel dans la maison",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "bOHz2EdcLIE": {
@@ -1021,11 +1273,25 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "Bs4eLCPMk8M": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Hantée par le passé",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "buNC4BPk5Dc": {
   "s": "hors-sujet",
   "r": "Public Sénat : séance, budget, congrès, débat (titre)",
   "t": "2027: The Impossible Agreement on the Right, the Alliance that Disturbs on the Left",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "BvhjfEx9o2E": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "No blank shots for black men UNCENSORED",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "bxmfcg1iN8c": {
@@ -1056,6 +1322,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "C2vArFQ2h1M": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Meet the Amish: When the Amish Meet the Modern World",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "c4aRMjkhmT4": {
   "s": "hors-sujet",
   "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
@@ -1070,6 +1343,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "C853MbRHHpo": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le Fantôme de Galway",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "cavZtPtyNeg": {
   "s": "hors-sujet",
   "r": "moitié du film Dans l'ombre du tyrannosaure, déjà retenu en version complète",
@@ -1082,6 +1362,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 23 |",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "ccrzctjU9Ug": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "On explore la plus grande ruine de France | Château Gaillard | Chasseurs de fantômes",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "cFOmdkCtqwo": {
@@ -1133,6 +1420,13 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "cnYhQP6krBU": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La proie d'un esprit maléfique",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "Cp0wJX4B2Hk": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -1182,6 +1476,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "cYCGiM1ajvo": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Cauchemar à Bridgeport",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "D-QOTUOqQOg": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1208,6 +1509,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "BILAN DE LA SAISON AVEC OLEKSIY YEFIMOV I ROCA SPHÈRE 🏀 ÉPISODE 20",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "D4o8faIXV0U": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La Forêt des Ténèbres",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "ddgOcw4UnFI": {
@@ -1259,6 +1567,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "dP3HBPMtvlA": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Murmures démoniaques",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "dpTGR_bUHlY": {
   "s": "hors-sujet",
   "r": "doublon VIDOC (même film déjà retenu)",
@@ -1270,6 +1585,13 @@
   "s": "hors-sujet",
   "r": "version anglaise sans sous-titres FR manuels (vérifié par l'API captions)",
   "t": "Albanian Mafia: Inside Europe's Most Ruthless Cartel",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "DSJU44w06Oo": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Marquée par le mal",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -1294,11 +1616,25 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "DxvV0J9gFlw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Frissons en Floride",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "DY-Ppn5HMEU": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 29 |",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "dyxkWMLKLVg": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Visiteurs d'outre-tombes : des revenants hantent leur maison",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "e_sCkOb8u6E": {
@@ -1392,6 +1728,20 @@
   "c": "UCCCPCZNChQdGa9EkATeye4g",
   "d": "2026-12-08"
  },
+ "eejI4yMK_1U": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Investigations paranormales à la forteresse de Bonaguil",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "EIZx6oprZmA": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Tourmentée par un mauvais esprit à son retour de l'Inde",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "ejMaLhDANTc": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -1425,6 +1775,13 @@
   "r": "Blast : entretien / débat (titre)",
   "t": "RECESSION, UNEMPLOYMENT, INFLATION: AN UPDATE ON THE ECONOMY AND JOBS",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "ETqjWpSV1ik": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Exorcisme au salon funéraire : la maison de l'horreur",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "eueMRr9VvT4": {
@@ -1539,6 +1896,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "Fe3fybejYSM": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Guyane : la guerre du narcotrafic",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "FeFbamQb8PU": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -1595,6 +1959,13 @@
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
   "d": "2026-12-08"
  },
+ "fQk5eQjQCzQ": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un esprit a pris possession de leur fille",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "fRKENlgNi_8": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1609,11 +1980,32 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "FyhMdNfMOwo": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Il a réveillé d'anciens esprits malfaisants",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "FyK78KDEjmg": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Une présence démoniaque dans le grenier",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "fzh2Q5gj0kE": {
   "s": "hors-sujet",
   "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
   "t": "Sur le front de l'Amazonie avec Hugo Clément (Intégrale) - Sur le front avec Hugo Clément",
   "c": "UClGvEUx13urexHOyrGpAqMA",
+  "d": "2026-12-08"
+ },
+ "G0LcL0x4VrM": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Une entité aperçue à l'hôtel du Val Sinestra",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "gA3nqxMgJwE": {
@@ -1649,6 +2041,13 @@
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
   "t": "Ukraine. La guerre, ordinaire | Documentaire | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "gD0FPFkKleI": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Des jeux dangereux",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "gf9rycF5X9o": {
@@ -1700,6 +2099,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "gpEJcLkalFs": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Ils achètent un manoir construit sur un ancien cimetière",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "gqYsmpEZdyM": {
   "s": "doute",
   "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
@@ -1721,11 +2127,25 @@
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
   "d": "2026-12-08"
  },
+ "GYuhTsuOEoY": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le tunnel de la mort",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "h0mDvClvFlM": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 11 | Monaco relancée",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "H0tvBerE5ZY": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "The Hidden Face of the Muslim Brotherhood UNCENSORED",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "H4ruJZ3SVGM": {
@@ -1770,6 +2190,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "HIa7adwc4ps": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "South Africa: Post-apartheid generation",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "hjMkhyYD8s0": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -1805,6 +2232,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "Hrcss6GOB20": {
+  "s": "doute",
+  "r": "autre montage possible d'un film déjà retenu sur la même chaîne (durée et résumé proches) : à vérifier",
+  "t": "Saint-Denis 93 : Contrastés et Divisés",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "HRoF3FYmgRw": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -1816,6 +2250,13 @@
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "American Rangers: On the Track of Dangerous Outlaws",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "hToLoc2_dY8": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La maison hostile de Sallie",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -1873,6 +2314,20 @@
   "r": "pas un documentaire : émission de caméra cachée (expériences sociales mises en scène)",
   "t": "Expérience sociale : HarcèIement de rue / Elle ne sait pas se garer / Le serveur h0m0ph0be",
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
+  "d": "2026-12-08"
+ },
+ "i37wLeDweCM": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Extreme survival in Mozambique",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "i5epnxJ6jDk": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Inside the ISIS Hunt: Tracking Former Jihadi Fighters in Europe",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "iAKYsd0zuWM": {
@@ -1945,6 +2400,20 @@
   "c": "UCXV7LUI7G1MaKRN18yQ5y7Q",
   "d": "2026-12-08"
  },
+ "IkIECmseK-s": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Légion Étrangère : Devenir Soldat d’Élite",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "iKIuMGPXB6c": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "L’antre du mal",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "ile1YePCgX0": {
   "s": "attente",
   "r": "même format qu'un doute en cours (Grande Galerie / ovnis)",
@@ -1964,6 +2433,13 @@
   "r": "doublon VIDOC (autre mise en ligne du même épisode de Quand le monde bascule)",
   "t": "Pourquoi Hiroshima fait encore débat 80 ans plus tard ? 💣☢️ | Documentaire complet en Français 🇫🇷",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "IO9zQ9kP49w": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un fantôme sous notre toit",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "IQCNKDhLJd8": {
@@ -2001,11 +2477,32 @@
   "c": "UClGvEUx13urexHOyrGpAqMA",
   "d": "2026-12-08"
  },
+ "iY35WzbaeJQ": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Un fantôme dans la maison",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "IZ72s-i8q_Q": {
   "s": "hors-sujet",
   "r": "LCP : séance, audition, émission politique (titre)",
   "t": "\"Socialists and Allies\" Parliamentary Slot: Debate in the Chamber | Session is now open! - 11/19/...",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "J_3xGVHt8DM": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Jair Bolsonaro, le 'Trump Brésilien' à la Tête d’un Pays Divisé",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "J-fRIVIBeoA": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Marquée par un mauvais sort",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "J-k8ZaoEuUg": {
@@ -2029,6 +2526,20 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "J0nB6r_o18k": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Fear and power in North Korea",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "jANek58iz3s": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La maison de l'horreur",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "jaQ62OGcYrc": {
   "s": "attente",
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
@@ -2048,6 +2559,20 @@
   "r": "même format qu'un doute en cours (Grande Galerie / ovnis)",
   "t": "Amin Maalouf : Le progrès technologique menace-t-il notre humanité ? | LA GRANDE GALERIE | TV5MONDE",
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
+  "d": "2026-12-08"
+ },
+ "JIUuk2ZkndY": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "En proie à un fantôme protecteur et un esprit malfaisant",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "jJ6liNdX4-I": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Ils sont menacés par une entité maléfique",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "JKL6bnhFaQA": {
@@ -2085,6 +2610,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "JVGwaP4MIrU": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Cauchemar au grenier",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "Jy95r3xNPq4": {
   "s": "attente",
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
@@ -2106,6 +2638,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "k-tZ4EGCjSg": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La malédiction de la momie",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "k1ANHq6ZZPs": {
   "s": "doute",
   "r": "magazine culturel (La Grande Galerie) : à trancher",
@@ -2118,6 +2657,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Trafic de C*KE : les douaniers traquent les MULES à l’aéroport | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "k8MTZgeDd7Q": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Attaques au chlore en Syrie : la preuve par l'image",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "KAcC2J-bMVU": {
@@ -2169,6 +2715,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "kgdeBbDb0q0": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Horreur au Wheatsheaf Pub",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "kH60l1VwOdU": {
   "s": "attente",
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
@@ -2181,6 +2734,20 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Norway's Arctic Circle: the fight for survival",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "kKmcCxVgYEA": {
+  "s": "doute",
+  "r": "autre montage possible d'un film déjà retenu sur la même chaîne (durée et résumé proches) : à vérifier",
+  "t": "Jordan Belfort, le plus grand escroc de Wall Street",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "KkUnnWA9kwc": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La maison des cauchemars",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "klvoNrRgGoo": {
@@ -2209,6 +2776,20 @@
   "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
   "t": "Animal Fight Club | De l'Afrique à l'Australie | Programme complet",
   "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
+ "KNdqWBbDxNw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Esprits tourmentés",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "kNJCKeVdVpo": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le restaurant hanté",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "koAHpzMyxVw": {
@@ -2295,6 +2876,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "L0Mbp_z_8zw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "L'esprit démoniaque",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "L0Vr0h2ZU5o": {
   "s": "doute",
   "r": "nature à vérifier : émission de décryptage (Doktor Whatson) ou websérie (fiction ou documentaire ?)",
@@ -2313,6 +2901,13 @@
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Baby Camorra: The teen gangsters taking over Naples",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "L9JNxjdfW1k": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Une porte vers l’inconnu",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -2335,6 +2930,13 @@
   "r": "extrait (~45 min) d'une enquête Cash plus longue — décision sur les extraits",
   "t": "Cyber-attaques : La France ciblée ? - Cash Investigation",
   "c": "UC9gcw8-7IzzaosI4c0KCP0g",
+  "d": "2026-12-08"
+ },
+ "Lintm2LStPo": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Ensorcelée : ma maison hantée me dévore",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "LkX8yKvIDmg": {
@@ -2435,10 +3037,31 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "m0hd5Tqh2sw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Cauchemar réel",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "m3mqN1Y6V78": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La chambre maudite",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "M52A1Uz322o": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Ecuador: The war against Smugglers",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "M5jVGe5cuyU": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Souffrance éternelle",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -2447,6 +3070,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Dr*gues, armes, chauffards : les gendarmes sur tous les fronts | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "m9geRvH9xh0": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Des intrus dans la maison",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "m9zaZZctPMo": {
@@ -2498,6 +3128,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "Mr3mlCBrzSc": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le puits de l’enfer",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "mUElDaZLdt0": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -2512,11 +3149,25 @@
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
   "d": "2026-12-08"
  },
+ "mwitN52DJiA": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La dame blanche de l'abbaye de Mortemer",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "mzP3CY9eNys": {
   "s": "hors-sujet",
   "r": "doublon : les deux parties existent aussi en intégrale, retenue au catalogue",
   "t": "Terrorisme d'ultradroite (1/2) | Documentaire | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "mZXxHJXXAd8": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Femmes dans le couloir de la mort",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "N0ya9Fhl0hA": {
@@ -2547,11 +3198,25 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "ndbEjkxhNZk": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Assassinations, Bombings and Betrayal: Italy’s Hidden War UNCENSORED",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "NEAGUxgwQt8": {
   "s": "attente",
   "r": "résumé absent : contenu à vérifier avant ajout",
   "t": "La mine du diable",
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
+  "d": "2026-12-08"
+ },
+ "Ng3sV_OdmMo": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La porte de la mort",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "NgX74dbrTFM": {
@@ -2566,6 +3231,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Jeffrey Epstein’s Rise: Power and Secret Network",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "NhFtcx6J19g": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Légion Étrangère : Pour l'aventure et pour la France",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "niNAlqftQjM": {
@@ -2587,6 +3259,20 @@
   "r": "série de portraits de routiers : titre de la série et ordre des épisodes à identifier (titres de vidéos sans rapport avec les résumés)",
   "t": "🚛 Ilona s'impose dans ce métier à 97 % masculin",
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
+  "d": "2026-12-08"
+ },
+ "NKhuzuAcWaw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Les fantômes de la guerre : il réveille des esprits de soldats morts",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "nkIzqVaZ8qE": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "La bataille d'Alep - Syrie",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "NKllI8wnUE0": {
@@ -2622,6 +3308,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Strongman, Hyrox : ces femmes repoussent les limites de la force | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "NxAMffn0a2c": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le monstre de l’appartement",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "NXeY0buT1nU": {
@@ -2680,6 +3373,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "OIy_qr6JLos": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Enquête paranormale : le tableau maudit du manoir du Tertre",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "OIZP6HEwDdw": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -2706,6 +3406,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE 🏀 ÉPISODE 17",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "oQk50ZtJGtY": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "AK-47 vs M16: The Duel of the Last 60 Years",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "oRDRDzlnxuw": {
@@ -2736,11 +3443,32 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "Ougcr5gDfHY": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Narcotrafic, la nouvelle guerre (non censuré)",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "ouIvM_zVVng": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Das Reich, Hitler's death squads (6-10 June 1944) UNCENSORED",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "ouTcCVqrjQ8": {
   "s": "attente",
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
   "t": "La bataille du Chili : l'insurrection de la bourgeoisie | (1/3) | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "OvwaHD1ssos": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Une colère noire",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "OyTj6xvIcBs": {
@@ -2769,6 +3497,13 @@
   "r": "LCP : séance, audition, émission politique (titre)",
   "t": "Samuel Paty: Lawyer Richard Malka questioned by the parliamentary fact-finding mission",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "p5hBlEjMb1M": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "A la tombée de la nuit",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "P5ueV80CPSE": {
@@ -2827,11 +3562,25 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "pEfu1l6diqQ": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le diable en moi",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "pEMDqRSCxJE": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "USA : ils dépensent jusqu'à 2 millions d'euros pour un camping-car | ENQUÊTE EXCLUSIVE | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "Pf1ijvFK2U8": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Peru: The Cartels' New Road",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "pG4THa_ewsM": {
@@ -2848,6 +3597,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "PGcbCrnAtRw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Ils ont réveillé une entité oubliée",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "picmrGYPjIo": {
   "s": "hors-sujet",
   "r": "LCP : séance, audition, émission politique (titre)",
@@ -2860,6 +3616,13 @@
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
   "t": "Documentaire sur la DGSE, Virginie Efira : les nouveautés de la rentrée sur ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "pMAt-f4Y24w": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Perdu dans l'obscurité",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "pOEbAFZ8SU4": {
@@ -2897,6 +3660,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "pysb9O52O2w": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le visage du mal",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "PZfjoG3xKXw": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -2918,6 +3688,13 @@
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
   "d": "2026-12-08"
  },
+ "Q0nSZi7TLVE": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Venezuela: The Shadow of Chávez",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "q0nw-NLOBuI": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -2929,6 +3706,13 @@
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Somalia: the most hostile place in the world",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "Q311XGPGEak": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Rio de Janeiro : de l'or sous le sable",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -2946,11 +3730,32 @@
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
   "d": "2026-12-08"
  },
+ "q9zi2QXwQec": {
+  "s": "attente",
+  "r": "langue à vérifier : les métadonnées indiquent un audio anglais sans sous-titres français",
+  "t": "L'affaire Coca-Cola",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "qA4TMIn9j6o": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 12 | Une semaine parfaite",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "qaBsKNMWqsc": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Nigeria’s Pirates: The Business of Kidnapping",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "qCVEhlABK9E": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Là où habitent les démons",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "QElDpkbmQUI": {
@@ -2972,6 +3777,13 @@
   "r": "série de portraits de routiers : titre de la série et ordre des épisodes à identifier (titres de vidéos sans rapport avec les résumés)",
   "t": "Deux jeunes routiers entre galères et livraisons serrées",
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
+  "d": "2026-12-08"
+ },
+ "QfYBuuyQXqI": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Putin's Rise to Power",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "QgcB1voEfUI": {
@@ -3023,6 +3835,13 @@
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
   "d": "2026-12-08"
  },
+ "qno_wE-TxZI": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "On enquête dans le lieu le plus hanté de Slovénie",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "qOhuy9UPTW0": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -3044,6 +3863,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "QsMHU5FXRbY": {
+  "s": "attente",
+  "r": "langue à vérifier : les métadonnées indiquent un audio anglais sans sous-titres français",
+  "t": "Volontaires étrangers dans l'enfer de Raqqa",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "qtiV8sxCImM": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -3063,6 +3889,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Nepal: Spiritual life on the roof of the World",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "qUPpplkV1xg": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Zone Paranormale : aux frontières du surnaturel",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "qvgqaWQ0_5k": {
@@ -3100,6 +3933,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "qZ7K9DT6_NU": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Hantés par un esprit tourmenté",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "qzuduZpb7OU": {
   "s": "hors-sujet",
   "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
@@ -3126,6 +3966,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 1 | Jaron Blossomgame : « La Supercoupe, un titre précieux »",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "RA-bhfGhExI": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Une entité malfaisante sous leur toit",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "rbGga2ZZabs": {
@@ -3156,6 +4003,20 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "RHiHhD5fF_A": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Diamonds, the New World UNCENSORED",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "rHyXvCiBEkM": {
+  "s": "attente",
+  "r": "langue à vérifier : les métadonnées indiquent un audio anglais sans sous-titres français",
+  "t": "Somalie : le pays le plus dangereux du monde",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "RLUTuNZoOE8": {
   "s": "hors-sujet",
   "r": "doublon : remise en ligne d'un documentaire déjà au catalogue (même chaîne, même durée)",
@@ -3175,6 +4036,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Jusqu’à 28 000 € la semaine : le luxe bouscule les traditions en Corse | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "RNH4_exzgtQ": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Une porte vers l'au-delà",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "Rqp3WjYHx20": {
@@ -3205,6 +4073,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "RU02gFK6IT8": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le cas de la famille Rice",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "ruC6bOChuDs": {
   "s": "hors-sujet",
   "r": "doublon raccourci de « Paradis fiscaux : le casse du siècle » (version longue retenue)",
@@ -3217,6 +4092,20 @@
   "r": "police scientifique : possible doublon de 4rjQ1qx3wuo",
   "t": "LES EXPERTS 🕵️ la police scientifique en action... 🧬 | Documentaire complet en Français 🇫🇷",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "s_-vo-X5WAU": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Uranium clandestin : Alerte nucléaire mondiale",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "s_rWrCQUIek": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Terreur chez les Whitley",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "S0fxUoT90i8": {
@@ -3275,6 +4164,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "SCwJfkiBLqE": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Une vision d’horreur",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "SfR_BqyzXt0": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -3303,6 +4199,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "Sm3UTyV4wtw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Des entités démoniaques en ont après elles",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "SMgbO1x9064": {
   "s": "hors-sujet",
   "r": "entretien en plateau, pas un documentaire",
@@ -3322,6 +4225,13 @@
   "r": "Les Fossoyeurs (France TV) : adaptation du livre de Victor Castanet, fiction ou documentaire ? à vérifier",
   "t": "Les fossoyeurs : l'enquête coup de poing sur les Ehpad Orpéa – Partie 1",
   "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
+  "d": "2026-12-08"
+ },
+ "sr30v5eevms": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La vengeance du démon",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "sR9hdIV-cR8": {
@@ -3394,6 +4304,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "t85sjoG2680": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Horreur au coeur des Etats-Unis",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "T8PLuMKapiE": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -3415,6 +4332,13 @@
   "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
   "d": "2026-12-08"
  },
+ "tEwzMt0uMNk": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Traquée par le mal",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "TfNEZVTvnp8": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -3427,6 +4351,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Comment DECATHLON veut rivaliser avec NIKE et ADIDAS ? | CAPITAL | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "tIhzHn4t660": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Visiteurs des Ténèbres",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "tKqAfxf97YM": {
@@ -3448,6 +4379,27 @@
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
   "t": "Cisjordanie, les graines de la colère | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "tRVBvrZXmzA": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Des esprits malfaisants dans l'appartement",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "TsAIs7H929I": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Hantée par un démon",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "tTWstiqIDcU": {
+  "s": "attente",
+  "r": "langue à vérifier : les métadonnées indiquent un audio anglais sans sous-titres français",
+  "t": "Le destin insensé du neveu du Fürher et de sa descendance",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "TvZwtqCp5KM": {
@@ -3590,6 +4542,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "Un_6yacoww8": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Des bruits et des visions étranges au château de Raray",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "UNX96Y6qkYY": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -3602,6 +4561,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Rêve américain : 4 familles racontent leur nouvelle vie en Floride | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "uoowb_PLY14": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "La multinationale du terrorisme",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "Uoz3uxSb8UE": {
@@ -3632,6 +4598,13 @@
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
   "d": "2026-12-08"
  },
+ "UtY84_oaaqU": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "SS Division in France, Das Reich",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "uwMhJ4nmCUc": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -3646,6 +4619,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "UYXYAsXmd6U": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Sont-ils bien seuls dans leur maison ?",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "v18NluSeudI": {
   "s": "hors-sujet",
   "r": "émission de plateau / entretien / débat",
@@ -3658,6 +4638,13 @@
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
   "t": "Trois pères et un bébé | Documentaire | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "V5UhJUdmPwE": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Echos d'Outre Tombe",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "V7hbQG61cTw": {
@@ -3695,6 +4682,13 @@
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
   "d": "2026-12-08"
  },
+ "vj51XHteUIs": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Chasseurs de fantômes",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "vJqtaX9Mz94": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -3721,6 +4715,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 14 | Une semaine positive !",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "VPlRnlt5aLg": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Irak, une véritable imposture",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "vS_TwqWGwWA": {
@@ -3807,6 +4808,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "W-MLtGeyDgs": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le démonologue pourra-t-il purifier leur maison ?",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "w4Nf2HrqC7c": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -3849,6 +4857,20 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "WhDnEFt4lR4": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Anges et démons",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "Wi6WEYJV_Rk": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Légion Étrangère : ils repartent de zéro pour la France",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "WK4DNGyXcTo": {
   "s": "hors-sujet",
   "r": "doublon : remise en ligne du même épisode (même durée, même résumé)",
@@ -3868,6 +4890,20 @@
   "r": "Blast : entretien / débat (titre)",
   "t": "ISRAEL IS THE LEAST JEWISH COUNTRY IN THE WORLD",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "wQ2UQ6rBtrU": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Le mal ne meurt pas",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "Ws6ywISiFoQ": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Magie noire et force maléfique",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "wTpvjKXE0NE": {
@@ -3954,11 +4990,32 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "XA0bk6twHzc": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "On enquête sur la dame blanche sans langue",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "xeEDmhrEoRc": {
   "s": "doute",
   "r": "possible doublon d'une œuvre déjà au catalogue (même titre ou même sujet, durée proche) : à vérifier",
   "t": "Animal Fight Club | Programme complet",
   "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
+ "xEfSvJrwSz4": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Black Blocs : Les casseurs de l'ultra gauche",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "XEy_sCl-VDI": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Affreux mensonges",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "XezsGViijd0": {
@@ -4045,6 +5102,20 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "xYnBXZmCT98": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "L’appel de l'autre monde",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "XyzuhMT5fdw": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Chasseurs de fantômes : les âmes maudites du donjon de Loches",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "XzVgk_3fR4o": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -4059,11 +5130,25 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "y40ZyAEtarY": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Sortilège malfaisant",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "y6S36logY9Q": {
   "s": "hors-sujet",
   "r": "FRANCE 24 : débat / replay / magazine (titre)",
   "t": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris • FRANCE 24",
   "c": "UCCCPCZNChQdGa9EkATeye4g",
+  "d": "2026-12-08"
+ },
+ "y7hilmc_OZc": {
+  "s": "hors-sujet",
+  "r": "version anglaise sans audio ni sous-titres français",
+  "t": "Surviving in a Women’s Prison",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "yEtEZO9YxUM": {
@@ -4108,6 +5193,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "yL4a9p6dHK4": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Afghanistan : une guerre au nom de la paix",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "ylHmtTusZe8": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
@@ -4126,6 +5218,13 @@
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Abu Bakr al-Baghdadi: The rise of the dangerous ISIS Leader",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "YpE3uSdX3zI": {
+  "s": "doute",
+  "r": "autre montage possible d'un film déjà retenu sur la même chaîne (durée et résumé proches) : à vérifier",
+  "t": "Les réseaux de trafic d'animaux - Documentaire",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -4157,6 +5256,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "yUi5LRD-6fQ": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Enquête de Paranormal | L'Abbaye de Lucedio",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "yUkc0C5yAP4": {
   "s": "hors-sujet",
   "r": "doublon VIDOC (autre mise en ligne du même épisode de Quand le monde bascule)",
@@ -4171,11 +5277,25 @@
   "c": "UC9gcw8-7IzzaosI4c0KCP0g",
   "d": "2026-12-08"
  },
+ "yzupMlOBva8": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Porte-avions Charles de Gaulle, un géant des mers",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "z1ncvcaix_Y": {
   "s": "hors-sujet",
   "r": "FRANCE 24 : débat / replay / magazine (titre)",
   "t": "Joyeux anniversaire France 24 : vingt ans de reportages, d'analyses et de débats • FRANCE 24",
   "c": "UCCCPCZNChQdGa9EkATeye4g",
+  "d": "2026-12-08"
+ },
+ "z3StW3Cm6uc": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "La Maison de la Peur",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "z5cfMi2BO2U": {
@@ -4192,10 +5312,31 @@
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
   "d": "2026-12-08"
  },
+ "ZAuTEqX2zpU": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Attaqués chez eux par un démon",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "zDrEfsrxliY": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Elle a laissé entrer un démon chez elle",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "zDXyINavMqE": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Pablo Escobar: The King of Cocaïne (UNCENSORED)",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "zhstTtJHeO4": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Terreur au Lake Club",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
@@ -4227,6 +5368,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "ZOVDrTlxGIk": {
+  "s": "hors-sujet",
+  "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
+  "t": "Prison française : ce que personne ne montre !",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
  "ZQ302QsfTaI": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -4253,6 +5401,13 @@
   "r": "Les Fossoyeurs (France TV) : adaptation du livre de Victor Castanet, fiction ou documentaire ? à vérifier",
   "t": "Les fossoyeurs : l'enquête coup de poing sur les Ehpad Orpéa – Partie 2",
   "c": "UCh4o9ioiqbUveUrCLP8Wv6A",
+  "d": "2026-12-08"
+ },
+ "zV1CTW251qE": {
+  "s": "doute",
+  "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
+  "t": "Victimes d'un mauvais sort",
+  "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
  "zXu1VfMy2GI": {

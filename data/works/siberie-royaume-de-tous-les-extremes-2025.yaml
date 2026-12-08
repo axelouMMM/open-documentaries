@@ -1,0 +1,19 @@
+title: Sibérie, royaume de tous les extrêmes
+description: À 6000 kilomètres de Paris, la Sibérie est une terre glaciale où les conditions de vie sont extrêmes, avec des températures descendant à -63°C. Nous partons dans des villes comme Yakoutsk, le pôle du froid, et Norilsk, l'une des villes les plus polluées du monde.
+format: unitaire
+approaches: [ immersion ]
+categories: [ regions-polaires, russie ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: yLuxTJlv9_M, durationSec: 3713 }
+    uploadedAt: 2025-07-11
+    views: 2220740
+    likes: 16942
+    status: disponible
+    checkedAt: 2026-12-08

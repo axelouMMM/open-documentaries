@@ -1,0 +1,19 @@
+title: "Pizza industrielle : cherchez les ingrédients"
+description: Les Français dévorent plus de dix kilos de pizza par an et par habitant, loin devant les Italiens et juste derrière les Américains.
+format: unitaire
+approaches: [ enquete ]
+categories: [ gastronomie, consommation ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: _B8QYscGKhA, durationSec: 2983 }
+    uploadedAt: 2019-02-26
+    views: 1899555
+    likes: 12048
+    status: disponible
+    checkedAt: 2026-12-08

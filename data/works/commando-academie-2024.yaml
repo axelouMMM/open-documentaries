@@ -1,0 +1,19 @@
+title: Commando Académie
+description: Ils sont considérés comme les meilleurs en termes d’interventions à haut risque. Équipés de technologies de pointes et d'équipements de dernières générations, ces soldats surentrainés sont formés pour intervenir dans les endroits les plus dangereux du monde. Bienvenue dans l'univers impitoyable des commandos !
+format: unitaire
+approaches: [ immersion ]
+categories: [ armees-defense ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: uBkhdicGBz0, durationSec: 3198 }
+    uploadedAt: 2024-05-24
+    views: 2627397
+    likes: 30020
+    status: disponible
+    checkedAt: 2026-12-08

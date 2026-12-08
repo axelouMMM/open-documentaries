@@ -1,0 +1,19 @@
+title: Diplomates hors-la-loi
+description: Interdiction de saisir les comptes bancaires, de pénétrer dans les domiciles, d'ouvrir les bagages, d'inquiéter tout membre du personnel d'une ambassade et même de sa famille.
+format: unitaire
+approaches: [ enquete ]
+categories: [ diplomatie ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: t6NWXc_FtpM, durationSec: 3218 }
+    uploadedAt: 2018-06-08
+    views: 3347571
+    likes: 19654
+    status: disponible
+    checkedAt: 2026-12-08

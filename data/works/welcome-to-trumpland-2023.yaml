@@ -1,0 +1,19 @@
+title: Welcome to Trumpland
+description: Vous voulez comprendre pourquoi les Américains ont voté pour Trump ? Spicee vous propose dans cette série documentaire de partir à la rencontre des électeurs de Trump aux quatre coins des États-Unis.
+format: unitaire
+approaches: [ immersion ]
+categories: [ elections, etats-unis ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VOSTFR-incruste
+    videos:
+      - { id: WKVYPSsw7Cc, durationSec: 3327 }
+    uploadedAt: 2023-12-06
+    views: 28357
+    likes: 350
+    status: disponible
+    checkedAt: 2026-12-08

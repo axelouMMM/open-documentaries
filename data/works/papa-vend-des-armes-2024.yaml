@@ -1,0 +1,19 @@
+title: Papa vend des armes
+description: Il semblait impossible de pénétrer l'univers des marchands d'armes. Leur commerce a beau être légal, générer des centaines de milliers d'emplois en France et dans le monde, il reste tabou.
+format: unitaire
+approaches: [ enquete ]
+categories: [ armement ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: DHujyfniBIA, durationSec: 3494 }
+    uploadedAt: 2024-06-06
+    views: 498000
+    likes: 3713
+    status: disponible
+    checkedAt: 2026-12-08

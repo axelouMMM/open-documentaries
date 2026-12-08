@@ -1,0 +1,19 @@
+title: "Écoles d'élite : la Légion étrangère"
+description: La Légion étrangère est un corps d'élite de l'armée française qui regroupe 8 000 hommes de plus de 130 nationalités différentes. Chaque année, 7 000 candidats, venus des quatre coins du monde, espèrent l'intégrer. Ils deviennent engagés volontaires, laissant derrière eux leur nom, leur nationalité et leur passé.
+format: unitaire
+approaches: [ immersion ]
+categories: [ legion-etrangere ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 5xjFsQOqYE4, durationSec: 3160 }
+    uploadedAt: 2024-05-28
+    views: 620910
+    likes: 6909
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Vendeurs d'armes : les seigneurs de la guerre"
+description: Individus sans scrupules, vendeurs de mort, dont les fortunes reposent sur le sang et les souffrances de civils innocents… Leurs surnoms sont nombreux.
+format: unitaire
+approaches: [ enquete ]
+categories: [ armement, crime-organise ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 6qmIxDeUAcU, durationSec: 3132 }
+    uploadedAt: 2025-09-19
+    views: 53490
+    likes: 765
+    status: disponible
+    checkedAt: 2026-12-08

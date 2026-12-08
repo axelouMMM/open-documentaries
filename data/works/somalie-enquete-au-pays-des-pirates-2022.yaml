@@ -1,0 +1,19 @@
+title: "Somalie : enquête au pays des pirates"
+description: "La corne de l'Afrique est devenue l'une des zones les plus dangereuses de la planète : plus de la moitié des actes de piraterie recensés dans le monde y ont été perpétrés."
+format: unitaire
+approaches: [ enquete ]
+categories: [ piraterie, afrique ]
+tags: []
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: aqm9a97vEVE, durationSec: 3153 }
+    uploadedAt: 2022-11-29
+    views: 2396680
+    likes: 11720
+    status: disponible
+    checkedAt: 2026-12-08

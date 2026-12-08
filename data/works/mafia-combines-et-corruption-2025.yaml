@@ -1,0 +1,19 @@
+title: Mafia, combines et corruption
+description: En dix ans, Naples a vu sa fréquentation touristique baisser de 60 %. Règlements de comptes sanglants et rues envahies par les déchets ont nui à sa réputation. Ces crimes et trafics sont imputés à la Camorra, la mafia napolitaine. L'organisation criminelle étend ses ramifications dans tous les secteurs de la ville.
+format: unitaire
+approaches: [ enquete ]
+categories: [ crime-organise, corruption ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 8Uh0cVqVRoM, durationSec: 4078 }
+    uploadedAt: 2025-01-25
+    views: 766952
+    likes: 4128
+    status: disponible
+    checkedAt: 2026-12-08

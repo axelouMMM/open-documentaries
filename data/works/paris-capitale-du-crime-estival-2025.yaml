@@ -1,0 +1,19 @@
+title: Paris, capitale du crime estival
+description: Chaque été, la Ville Lumière se transforme en scène d’ombres et de lumières. Tandis que 30 millions de visiteurs arpentent ses boulevards et ses monuments, la criminalité connaît un pic inquiétant.
+format: unitaire
+approaches: [ immersion ]
+categories: [ police-maintien-de-l-ordre, loisirs-tourisme ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: ns0Y51mR71Y, durationSec: 4608 }
+    uploadedAt: 2025-08-13
+    views: 537527
+    likes: 3812
+    status: disponible
+    checkedAt: 2026-12-08
