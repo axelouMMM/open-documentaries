@@ -87,6 +87,7 @@ export const fr = {
   'doc.unavailable': 'Ce documentaire n’est plus disponible sur YouTube.',
   'doc.versions': 'Versions',
   'doc.episodes': 'Épisodes',
+  'doc.episode': 'Épisode',
   'doc.missingEpisodes': 'Épisodes manquants sur YouTube :',
   'doc.details': 'Fiche',
   'doc.duration': 'Durée',

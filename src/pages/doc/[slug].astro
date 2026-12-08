@@ -1,0 +1,133 @@
+---
+import Sidebar from '../../components/Sidebar.astro';
+import { centuryLabel, countryLabel, t, type I18nKey } from '../../i18n/fr';
+import Base from '../../layouts/Base.astro';
+import { durationLabel, formatDuration } from '../../lib/card-html';
+import {
+  availableVersions,
+  centuriesOf,
+  isVisible,
+  languagesOf,
+  primaryVersion,
+  thumbnailUrl,
+  totalDurationSec,
+  uploadYear,
+} from '../../lib/catalog';
+import { urlPathOf } from '../../lib/categories';
+import type { Work } from '../../lib/schema';
+import { siteData } from '../../lib/site';
+
+export function getStaticPaths() {
+  return siteData().catalog.works.map((w) => ({ params: { slug: w.slug }, props: { work: w } }));
+}
+
+const { work } = Astro.props as { work: Work };
+const data = siteData();
+const base = import.meta.env.BASE_URL;
+const visible = isVisible(work);
+const playable = availableVersions(work);
+const primary = primaryVersion(work);
+const item = data.index.find((i) => i.slug === work.slug);
+const channelName = (id: string) => data.channelNames.get(id) ?? id;
+const langLabel = (l: Work['versions'][number]['language']) => (l === 'VF' ? 'VF' : 'VOSTFR');
+const versions = playable.map((v) => ({
+  label: `${langLabel(v.language)} · ${channelName(v.channel)}`,
+  burned: v.language === 'VOSTFR-incruste',
+  videos: v.videos.map((vid, i) => ({
+    id: vid.id,
+    title: vid.title ?? `${t('doc.episode')} ${i + 1}`,
+    duration: formatDuration(vid.durationSec),
+  })),
+}));
+const first = primary.videos[0].id;
+const total = totalDurationSec(work);
+const year = (y: number) => (y < 0 ? `${-y} av. J.-C.` : String(y));
+const centuries = centuriesOf(work);
+const categoryPaths = work.categories.map((slug) =>
+  (data.flat.get(slug)?.path ?? [slug]).map((s) => ({ href: `${base}c/${urlPathOf(s, data.flat)}/`, label: data.flat.get(s)?.label ?? s })),
+);
+---
+<Base title={work.title} description={work.description} image={thumbnailUrl(work)}>
+  <Sidebar slot="sidebar" data={data} current={work.categories[0]} />
+  <article class="content" id="doc">
+    <h1 class="doc-title">{work.title}</h1>
+    {visible ? (
+      <>
+        <div class="player">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${first}`}
+            title={`${t('doc.player')} : ${work.title}`}
+            loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        {versions.length > 1 && (
+          <div class="versions" role="group" aria-label={t('doc.versions')}>
+            <span class="label">{t('doc.versions')} :</span>
+            {versions.map((v, i) => (
+              <button type="button" class="btn bevel" data-version={i} aria-pressed={i === 0 ? 'true' : 'false'} title={v.burned ? t('doc.burnedSubs') : undefined}>
+                {v.label}
+              </button>
+            ))}
+          </div>
+        )}
+        {work.format === 'serie' && (
+          <>
+            <h2>{t('doc.episodes')}</h2>
+            <div class="episodes">
+              {versions[0].videos.map((v, i) => (
+                <button type="button" class="btn bevel" data-episode={i} aria-pressed={i === 0 ? 'true' : 'false'}>
+                  <span>{v.title}</span><span class="label">{v.duration}</span>
+                </button>
+              ))}
+            </div>
+            {primary.missingEpisodes?.length ? (
+              <p class="label">{t('doc.missingEpisodes')} {primary.missingEpisodes.join(', ')}</p>
+            ) : null}
+          </>
+        )}
+        <p><a class="btn bevel" data-watch href={`https://www.youtube.com/watch?v=${first}`} rel="noopener">{t('doc.watchOnYoutube')}</a></p>
+        <script type="application/json" id="player-data" set:html={JSON.stringify(versions).replace(/</g, '\\u003c')} />
+      </>
+    ) : (
+      <p class="notice inset">{t('doc.unavailable')}</p>
+    )}
+
+    <div class="doc-grid">
+      <div>
+        <p>{work.description}</p>
+        {work.tags.length > 0 && (
+          <p class="taglist"><span class="label">{t('doc.tags')} :</span> {work.tags.map((tag) => <a href={`${base}?tag=${encodeURIComponent(tag)}`}>{tag}</a>)}</p>
+        )}
+      </div>
+      <table class="facts">
+        <caption class="sr-only">{t('doc.details')}</caption>
+        <tbody>
+          <tr><th scope="row">{t('doc.duration')}</th><td>{item ? durationLabel(item) : formatDuration(total)}{work.format === 'serie' && ` (${formatDuration(total)})`}</td></tr>
+          <tr><th scope="row">{t('doc.format')}</th><td>{t(`format.${work.format}` as I18nKey)}</td></tr>
+          {languagesOf(work).length > 0 && <tr><th scope="row">{t('doc.languages')}</th><td>{languagesOf(work).join(', ')}</td></tr>}
+          <tr><th scope="row">{t('doc.channels')}</th><td>{[...new Set(work.versions.map((v) => channelName(v.channel)))].join(', ')}</td></tr>
+          {work.productionYear && <tr><th scope="row">{t('doc.productionYear')}</th><td>{work.productionYear}</td></tr>}
+          <tr><th scope="row">{t('doc.uploadYear')}</th><td>{uploadYear(work)}</td></tr>
+          {work.countries.length > 0 && <tr><th scope="row">{t('doc.countries')}</th><td>{work.countries.map(countryLabel).join(', ')}</td></tr>}
+          <tr><th scope="row">{t('doc.approaches')}</th><td>{work.approaches.map((a) => t(`approach.${a}` as I18nKey)).join(', ')}</td></tr>
+          {work.period && <tr><th scope="row">{t('doc.period')}</th><td>{year(work.period.start)} – {year(work.period.end)} ({centuries.map(centuryLabel).join(', ')})</td></tr>}
+          {work.zones.length > 0 && <tr><th scope="row">{t('doc.zones')}</th><td>{work.zones.map((z) => t(`zone.${z}` as I18nKey)).join(', ')}</td></tr>}
+          <tr>
+            <th scope="row">{t('doc.categories')}</th>
+            <td>{categoryPaths.map((path) => (
+              <div>{path.map((c, i) => <>{i > 0 && ' › '}<a href={c.href}>{c.label}</a></>)}</div>
+            ))}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</Base>
+<script>
+  import { initDocPlayer } from '../../scripts/doc-player';
+  const root = document.getElementById('doc');
+  if (root) initDocPlayer(root);
+</script>
