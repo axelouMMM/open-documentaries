@@ -8,6 +8,15 @@ countries: []
 zones: [ monde ]
 addedAt: 2026-12-08
 versions:
+  - channel: UChnN_nysk4m4x3ZcwCuBvOA
+    language: VF
+    videos:
+      - { id: ccUHpXn5nHY, durationSec: 3164 }
+    uploadedAt: 2026-03-27
+    views: 56684
+    likes: 431
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UC-0wSz-p4M32k0zH4llzp8A
     language: VF
     videos:

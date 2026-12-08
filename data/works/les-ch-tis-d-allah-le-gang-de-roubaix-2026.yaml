@@ -11,6 +11,15 @@ period:
 zones: [ europe ]
 addedAt: 2026-12-08
 versions:
+  - channel: UChnN_nysk4m4x3ZcwCuBvOA
+    language: VF
+    videos:
+      - { id: vXMoF_8K0bA, durationSec: 3583 }
+    uploadedAt: 2026-05-01
+    views: 17916
+    likes: 106
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UC50uCdUubc04xXZz7bqv5ng
     language: VF
     videos:
