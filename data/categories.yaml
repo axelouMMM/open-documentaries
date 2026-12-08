@@ -264,6 +264,19 @@
       children:
         - slug: monarchie-francaise
           label: { fr: Monarchie française }
+          children:
+            - slug: capetiens-et-moyen-age
+              label: { fr: "Premiers Capétiens : de Hugues Capet à Saint Louis" }
+            - slug: valois-et-renaissance
+              label: { fr: Les Valois & la Renaissance }
+            - slug: bourbons-grand-siecle
+              label: { fr: "Les Bourbons, d'Henri IV à Louis XIV" }
+            - slug: louis-xv-louis-xvi-marie-antoinette
+              label: { fr: "Louis XV, Louis XVI & Marie-Antoinette" }
+            - slug: restauration-et-monarchie-de-juillet
+              label: { fr: Restauration & monarchie de Juillet }
+            - slug: reines-et-favorites
+              label: { fr: Reines & favorites }
         - slug: monarchie-britannique
           label: { fr: Monarchie britannique }
         - slug: monarchies-germaniques
@@ -525,6 +538,21 @@
           label: { fr: Lobbying & conflits d'intérêts }
         - slug: corruption
           label: { fr: Corruption & affaires }
+          children:
+            - slug: affaires-politico-financieres-francaises
+              label: { fr: Affaires politico-financières françaises }
+            - slug: bernard-tapie
+              label: { fr: Bernard Tapie }
+            - slug: corruption-dans-le-sport
+              label: { fr: Corruption dans le sport }
+            - slug: policiers-ripoux
+              label: { fr: Policiers ripoux }
+            - slug: ingerences-et-lobbys-etrangers
+              label: { fr: Ingérences étrangères & diplomatie du caviar }
+            - slug: kleptocraties-et-oligarques
+              label: { fr: "Kleptocraties, oligarques & mafias" }
+            - slug: scandales-politiques-a-l-etranger
+              label: { fr: Grands scandales politiques à l'étranger }
         - slug: laicite
           label: { fr: Laïcité }
         - slug: elections
@@ -939,6 +967,16 @@
       children:
         - slug: traite-des-etres-humains
           label: { fr: Traite des êtres humains }
+        - slug: genocides
+          label: { fr: "Génocides : Rwanda, Namibie, Darfour…" }
+        - slug: enfants-prives-de-droits
+          label: { fr: Enfants privés de droits }
+        - slug: refugies-et-centres-de-detention
+          label: { fr: "Réfugiés, exilés & centres de détention" }
+        - slug: defenseurs-des-droits
+          label: { fr: "Défenseurs des droits : Badinter, CICR, dissidents" }
+        - slug: crimes-de-guerre-et-armes-interdites
+          label: { fr: Crimes de guerre & armes interdites }
     - slug: chasse
       label: { fr: Chasse }
     - slug: racisme-discriminations
@@ -954,6 +992,21 @@
           label: { fr: Délinquance & faits divers à la campagne }
     - slug: amour-couple
       label: { fr: Amour et couple }
+      children:
+        - slug: celibat-rencontres-applis
+          label: { fr: "Célibat, rencontres & applis" }
+        - slug: mariages
+          label: { fr: Mariages }
+        - slug: crises-de-couple-separations
+          label: { fr: Crises de couple & séparations }
+        - slug: amour-a-tout-age
+          label: { fr: L'amour à tout âge }
+        - slug: couples-celebres
+          label: { fr: Couples célèbres }
+        - slug: amour-a-travers-le-monde
+          label: { fr: L'amour à travers le monde }
+        - slug: nouvelles-formes-d-amour
+          label: { fr: Nouvelles formes d'amour & business du cœur }
     - slug: militantisme-activisme
       label: { fr: Militantisme et activisme }
     - slug: handicap
@@ -987,6 +1040,19 @@
           label: { fr: "Pompes funèbres, Ehpad & business de la dépendance" }
     - slug: mondialisation
       label: { fr: Mondialisation }
+      children:
+        - slug: chine-puissance-economique
+          label: { fr: "La Chine, puissance économique" }
+        - slug: delocalisations-et-made-in-france
+          label: { fr: Délocalisations & « made in France » }
+        - slug: textile-et-fast-fashion
+          label: { fr: Textile & fast fashion mondialisés }
+        - slug: matieres-premieres-et-ressources
+          label: { fr: "Matières premières : or, coltan, diamants" }
+        - slug: commerce-maritime-cargos
+          label: { fr: Cargos & commerce maritime }
+        - slug: penser-la-mondialisation
+          label: { fr: "Penser la mondialisation : histoire & débats" }
     - slug: agriculture-alimentation
       label: { fr: Agriculture & alimentation }
       children:
