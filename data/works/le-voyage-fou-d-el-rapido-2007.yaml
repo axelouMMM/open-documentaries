@@ -2,9 +2,9 @@ title: Le voyage fou d'El Rapido
 description: "L'Amérique du Sud, ce sont les Incas, les marchés colorés, la Cordillère des Andes mais aussi les fameux autocars où tout le monde s'entassent joyeusement. La ligne Buenos-Aires Lima, avec 5000 km une des plus longues au monde, traverse 3 pays : l'Argentine, le Chili et le Pérou."
 format: unitaire
 approaches: [ immersion ]
-categories: [ transports, voyages ]
+categories: [ transports, voyage-argentine, voyage-perou, voyage-chili ]
 tags: []
-countries: []
+countries: [ AR, PE, CL ]
 zones: [ amerique-latine ]
 addedAt: 2026-12-08
 versions:

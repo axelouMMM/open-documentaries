@@ -2,9 +2,9 @@ title: Destination Francophonie
 description: "Série de voyages à travers la francophonie et au-delà : Danemark, Togo, France, Nouvelle-Écosse, Cambodge, Gaspésie au Québec, Bosnie-Herzégovine. Paysages, patrimoine, traditions et histoire de la langue française."
 format: serie
 approaches: [ vulgarisation ]
-categories: [ voyages, paysages-milieux ]
+categories: [ paysages-milieux, voyage-canada, voyage-danemark, voyage-cambodge, voyage-bosnie-herzegovine, voyage-afrique ]
 tags: [ francophonie, tv5monde, voyage ]
-countries: []
+countries: [ CA, DK, KH, BA, TG ]
 zones: [ europe, afrique, amerique-du-nord, asie ]
 addedAt: 2026-12-08
 versions:

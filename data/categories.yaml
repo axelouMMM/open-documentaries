@@ -731,3 +731,298 @@
       label: { fr: Peuples & traditions }
     - slug: artisanat-savoir-faire
       label: { fr: Artisanat & savoir-faire }
+    - slug: voyage-destinations
+      label: { fr: Destinations }
+      children:
+        - slug: voyage-france
+          label: { fr: "France" }
+          children:
+            - slug: voyage-auvergne-rhone-alpes
+              label: { fr: "Auvergne-Rhône-Alpes" }
+            - slug: voyage-bourgogne-franche-comte
+              label: { fr: "Bourgogne-Franche-Comté" }
+            - slug: voyage-bretagne
+              label: { fr: "Bretagne" }
+            - slug: voyage-centre-val-de-loire
+              label: { fr: "Centre-Val de Loire" }
+            - slug: voyage-corse
+              label: { fr: "Corse" }
+            - slug: voyage-grand-est
+              label: { fr: "Grand Est (Alsace, Lorraine, Champagne)" }
+            - slug: voyage-hauts-de-france
+              label: { fr: "Hauts-de-France" }
+            - slug: voyage-normandie
+              label: { fr: "Normandie" }
+            - slug: voyage-nouvelle-aquitaine
+              label: { fr: "Nouvelle-Aquitaine" }
+            - slug: voyage-occitanie
+              label: { fr: "Occitanie" }
+            - slug: voyage-ile-de-france
+              label: { fr: "Paris & Île-de-France" }
+            - slug: voyage-pays-de-la-loire
+              label: { fr: "Pays de la Loire" }
+            - slug: voyage-provence-alpes-cote-d-azur
+              label: { fr: "Provence-Alpes-Côte d'Azur" }
+            - slug: voyage-outre-mer
+              label: { fr: "Outre-mer" }
+              children:
+                - slug: voyage-guadeloupe
+                  label: { fr: "Guadeloupe" }
+                - slug: voyage-guyane
+                  label: { fr: "Guyane" }
+                - slug: voyage-la-reunion
+                  label: { fr: "La Réunion" }
+                - slug: voyage-martinique
+                  label: { fr: "Martinique" }
+                - slug: voyage-mayotte
+                  label: { fr: "Mayotte" }
+                - slug: voyage-nouvelle-caledonie
+                  label: { fr: "Nouvelle-Calédonie" }
+                - slug: voyage-polynesie-francaise
+                  label: { fr: "Polynésie française" }
+                - slug: voyage-saint-barthelemy
+                  label: { fr: "Saint-Barthélemy" }
+                - slug: voyage-saint-pierre-et-miquelon
+                  label: { fr: "Saint-Pierre-et-Miquelon" }
+        - slug: voyage-europe
+          label: { fr: "Europe" }
+          children:
+            - slug: voyage-albanie
+              label: { fr: "Albanie" }
+            - slug: voyage-allemagne
+              label: { fr: "Allemagne" }
+            - slug: voyage-autriche
+              label: { fr: "Autriche" }
+            - slug: voyage-belgique
+              label: { fr: "Belgique" }
+            - slug: voyage-bosnie-herzegovine
+              label: { fr: "Bosnie-Herzégovine" }
+            - slug: voyage-croatie
+              label: { fr: "Croatie" }
+            - slug: voyage-danemark
+              label: { fr: "Danemark" }
+            - slug: voyage-espagne
+              label: { fr: "Espagne" }
+            - slug: voyage-finlande
+              label: { fr: "Finlande" }
+            - slug: voyage-georgie
+              label: { fr: "Géorgie" }
+            - slug: voyage-grece
+              label: { fr: "Grèce" }
+            - slug: voyage-hongrie
+              label: { fr: "Hongrie" }
+            - slug: voyage-irlande
+              label: { fr: "Irlande" }
+            - slug: voyage-islande
+              label: { fr: "Islande" }
+            - slug: voyage-italie
+              label: { fr: "Italie" }
+            - slug: voyage-malte
+              label: { fr: "Malte" }
+            - slug: voyage-norvege
+              label: { fr: "Norvège" }
+            - slug: voyage-pays-bas
+              label: { fr: "Pays-Bas" }
+            - slug: voyage-pologne
+              label: { fr: "Pologne" }
+            - slug: voyage-portugal
+              label: { fr: "Portugal" }
+            - slug: voyage-roumanie
+              label: { fr: "Roumanie" }
+            - slug: voyage-royaume-uni
+              label: { fr: "Royaume-Uni" }
+            - slug: voyage-russie
+              label: { fr: "Russie" }
+            - slug: voyage-suede
+              label: { fr: "Suède" }
+            - slug: voyage-suisse
+              label: { fr: "Suisse" }
+            - slug: voyage-tchequie
+              label: { fr: "Tchéquie" }
+        - slug: voyage-afrique
+          label: { fr: "Afrique" }
+          children:
+            - slug: voyage-afrique-du-sud
+              label: { fr: "Afrique du Sud" }
+            - slug: voyage-algerie
+              label: { fr: "Algérie" }
+            - slug: voyage-benin
+              label: { fr: "Bénin" }
+            - slug: voyage-botswana
+              label: { fr: "Botswana" }
+            - slug: voyage-burkina-faso
+              label: { fr: "Burkina Faso" }
+            - slug: voyage-cameroun
+              label: { fr: "Cameroun" }
+            - slug: voyage-cap-vert
+              label: { fr: "Cap-Vert" }
+            - slug: voyage-cote-d-ivoire
+              label: { fr: "Côte d’Ivoire" }
+            - slug: voyage-egypte
+              label: { fr: "Égypte" }
+            - slug: voyage-ethiopie
+              label: { fr: "Éthiopie" }
+            - slug: voyage-gabon
+              label: { fr: "Gabon" }
+            - slug: voyage-kenya
+              label: { fr: "Kenya" }
+            - slug: voyage-madagascar
+              label: { fr: "Madagascar" }
+            - slug: voyage-malawi
+              label: { fr: "Malawi" }
+            - slug: voyage-mali
+              label: { fr: "Mali" }
+            - slug: voyage-maroc
+              label: { fr: "Maroc" }
+            - slug: voyage-maurice
+              label: { fr: "Maurice" }
+            - slug: voyage-mauritanie
+              label: { fr: "Mauritanie" }
+            - slug: voyage-namibie
+              label: { fr: "Namibie" }
+            - slug: voyage-niger
+              label: { fr: "Niger" }
+            - slug: voyage-republique-democratique-du-congo
+              label: { fr: "République démocratique du Congo" }
+            - slug: voyage-rwanda
+              label: { fr: "Rwanda" }
+            - slug: voyage-sao-tome-et-principe
+              label: { fr: "Sao Tomé-et-Principe" }
+            - slug: voyage-senegal
+              label: { fr: "Sénégal" }
+            - slug: voyage-seychelles
+              label: { fr: "Seychelles" }
+            - slug: voyage-tanzanie
+              label: { fr: "Tanzanie" }
+            - slug: voyage-tchad
+              label: { fr: "Tchad" }
+            - slug: voyage-tunisie
+              label: { fr: "Tunisie" }
+        - slug: voyage-moyen-orient
+          label: { fr: "Moyen-Orient" }
+          children:
+            - slug: voyage-emirats-arabes-unis
+              label: { fr: "Émirats arabes unis" }
+            - slug: voyage-iran
+              label: { fr: "Iran" }
+            - slug: voyage-israel
+              label: { fr: "Israël" }
+            - slug: voyage-jordanie
+              label: { fr: "Jordanie" }
+            - slug: voyage-liban
+              label: { fr: "Liban" }
+            - slug: voyage-oman
+              label: { fr: "Oman" }
+            - slug: voyage-turquie
+              label: { fr: "Turquie" }
+        - slug: voyage-asie
+          label: { fr: "Asie" }
+          children:
+            - slug: voyage-birmanie-myanmar
+              label: { fr: "Birmanie (Myanmar)" }
+            - slug: voyage-cambodge
+              label: { fr: "Cambodge" }
+            - slug: voyage-chine
+              label: { fr: "Chine" }
+            - slug: voyage-coree-du-sud
+              label: { fr: "Corée du Sud" }
+            - slug: voyage-hong-kong
+              label: { fr: "Hong Kong" }
+            - slug: voyage-inde
+              label: { fr: "Inde" }
+            - slug: voyage-indonesie
+              label: { fr: "Indonésie" }
+            - slug: voyage-japon
+              label: { fr: "Japon" }
+            - slug: voyage-laos
+              label: { fr: "Laos" }
+            - slug: voyage-maldives
+              label: { fr: "Maldives" }
+            - slug: voyage-mongolie
+              label: { fr: "Mongolie" }
+            - slug: voyage-nepal
+              label: { fr: "Népal" }
+            - slug: voyage-philippines
+              label: { fr: "Philippines" }
+            - slug: voyage-singapour
+              label: { fr: "Singapour" }
+            - slug: voyage-sri-lanka
+              label: { fr: "Sri Lanka" }
+            - slug: voyage-taiwan
+              label: { fr: "Taïwan" }
+            - slug: voyage-thailande
+              label: { fr: "Thaïlande" }
+            - slug: voyage-vietnam
+              label: { fr: "Vietnam" }
+            - slug: voyage-asie-centrale
+              label: { fr: "Asie centrale" }
+              children:
+                - slug: voyage-kazakhstan
+                  label: { fr: "Kazakhstan" }
+                - slug: voyage-kirghizstan
+                  label: { fr: "Kirghizstan" }
+        - slug: voyage-amerique-du-nord
+          label: { fr: "Amérique du Nord" }
+          children:
+            - slug: voyage-canada
+              label: { fr: "Canada" }
+            - slug: voyage-etats-unis
+              label: { fr: "États-Unis" }
+        - slug: voyage-amerique-latine
+          label: { fr: "Amérique latine" }
+          children:
+            - slug: voyage-argentine
+              label: { fr: "Argentine" }
+            - slug: voyage-bolivie
+              label: { fr: "Bolivie" }
+            - slug: voyage-bresil
+              label: { fr: "Brésil" }
+            - slug: voyage-chili
+              label: { fr: "Chili" }
+            - slug: voyage-colombie
+              label: { fr: "Colombie" }
+            - slug: voyage-costa-rica
+              label: { fr: "Costa Rica" }
+            - slug: voyage-equateur
+              label: { fr: "Équateur" }
+            - slug: voyage-guatemala
+              label: { fr: "Guatemala" }
+            - slug: voyage-mexique
+              label: { fr: "Mexique" }
+            - slug: voyage-nicaragua
+              label: { fr: "Nicaragua" }
+            - slug: voyage-panama
+              label: { fr: "Panama" }
+            - slug: voyage-perou
+              label: { fr: "Pérou" }
+            - slug: voyage-suriname
+              label: { fr: "Suriname" }
+            - slug: voyage-uruguay
+              label: { fr: "Uruguay" }
+            - slug: voyage-caraibes
+              label: { fr: "Caraïbes" }
+              children:
+                - slug: voyage-cuba
+                  label: { fr: "Cuba" }
+                - slug: voyage-dominique
+                  label: { fr: "Dominique" }
+                - slug: voyage-haiti
+                  label: { fr: "Haïti" }
+                - slug: voyage-jamaique
+                  label: { fr: "Jamaïque" }
+                - slug: voyage-republique-dominicaine
+                  label: { fr: "République dominicaine" }
+        - slug: voyage-oceanie
+          label: { fr: "Océanie" }
+          children:
+            - slug: voyage-australie
+              label: { fr: "Australie" }
+            - slug: voyage-nouvelle-zelande
+              label: { fr: "Nouvelle-Zélande" }
+            - slug: voyage-papouasie-nouvelle-guinee
+              label: { fr: "Papouasie-Nouvelle-Guinée" }
+        - slug: voyage-regions-polaires
+          label: { fr: "Régions polaires" }
+          children:
+            - slug: voyage-groenland
+              label: { fr: "Groenland" }

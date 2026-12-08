@@ -2,9 +2,9 @@ title: "Transsibérien : voyage de Moscou à Pékin"
 description: De Moscou à Pékin, l'un des voyages en train les plus célèbres au monde, avec des étapes comme Iekaterinbourg dans l'Oural, où fut assassinée la famille impériale.
 format: unitaire
 approaches: [ vulgarisation ]
-categories: [ ferroviaire, voyages ]
+categories: [ ferroviaire, voyage-russie, voyage-chine ]
 tags: [ transsibérien, russie, chine, mongolie ]
-countries: []
+countries: [ RU, CN ]
 zones: [ europe, asie ]
 addedAt: 2026-12-08
 versions:
