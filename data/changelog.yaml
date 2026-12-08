@@ -1,5 +1,52 @@
 - date: 2026-12-08
   type: scan
+  text: "HugoDécrypte : 2 grands formats documentaires (entretiens écartés)"
+  works:
+    - france-et-algerie-la-reelle-histoire-2025
+    - mon-immersion-au-coeur-de-l-amazonie-en-feu-2020
+- date: 2026-12-08
+  type: scan
+  text: "INA Société : 37 reportages d'archives sur la société française (1964-1998) et grandes affaires judiciaires"
+  works:
+    - 1964-la-malbouffe-et-les-additifs-progres-ou-danger-1964
+    - 1972-thierry-et-la-bande-du-17e-1972
+    - 1973-la-vie-a-la-butte-a-la-reine-1973
+    - 1977-que-sont-devenus-les-harkis-en-france-1977
+    - 1981-la-vie-aux-canibouts-a-nanterre-1981
+    - 1983-ils-passent-leur-ete-en-ville-1983
+    - 1999-tempete-du-siecle-sur-la-france-2018
+    - l-affaire-claude-erignac-2018
+    - l-affaire-omar-raddad-2016
+    - l-affaire-patrick-dils-de-la-condamnation-a-l-2018
+    - l-affaire-patrick-henry-2017
+    - le-juge-lambert-et-l-affaire-gregory-2017
+    - les-otages-francais-du-liban-2017
+    - etre-un-baron-en-1972-1974
+    - 1989-le-quotidien-des-pompiers-de-paris-1989
+    - 1969-qui-sont-les-jeunes-delinquants-1969
+    - 1970-les-galeres-des-meres-celibataires-1970
+    - 1971-qui-sont-les-tziganes-1971
+    - 1973-etre-enseignant-hier-et-aujourd-hui-1973
+    - 1974-la-vie-des-paysans-a-davignac-1974
+    - 1975-memoires-des-paysans-bretons-1975
+    - 1976-petit-commerce-ou-hypermarche-1976
+    - 1978-etre-grosse-dans-la-societe-1978
+    - 1978-le-quotidien-de-jeunes-francaises-au-pair-a-1978
+    - 1979-les-francais-sont-ils-racistes-1979
+    - 1980-l-amour-quand-on-a-15-ans-1980
+    - 1981-l-enfer-de-la-drogue-chez-les-jeunes-1981
+    - 1982-vivre-avec-le-nanisme-1982
+    - 1982-voyage-au-bout-de-la-zup-1982
+    - 1983-ils-ont-ete-filmes-pendant-10-ans-1984
+    - 1983-quel-avenir-pour-les-jeunes-delinquants-du-val-1983
+    - 1984-qui-sont-les-francais-d-extreme-droite-1984
+    - 1995-la-jeunesse-se-lache-a-l-antenne-des-1995
+    - 1998-pyramides-et-tarterets-deux-cites-sous-tension-1998
+    - c-etait-comment-d-etre-instituteur-en-1970
+    - la-souffrance-des-adolescents-francais-en-1992
+    - lyceens-en-1975-amour-liberte-et-engagement-politique-1975
+- date: 2026-12-08
+  type: scan
   text: "SLICE Peuples : 186 documentaires ethnographiques et 1 série (peuples autochtones, traditions, modes de vie)"
   works:
     - 1-000-km-a-la-rame-au-milieu-des-2023
