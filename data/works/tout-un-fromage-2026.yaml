@@ -1,0 +1,19 @@
+title: "Tout un fromage : à la recherche du fromager mystérieux"
+description: Deux amis, Clément Doumic et Antoine Fabry, raffolent d'une tomme de chèvre et partent à la recherche de son mystérieux producteur.
+format: unitaire
+approaches: [ enquete ]
+categories: [ gastronomie, artisanat-savoir-faire ]
+tags: [ fromage, tomme de chevre, terroir ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: qJb3wT1MfL4, durationSec: 2445 }
+    uploadedAt: 2026-04-20
+    views: 22222
+    likes: 428
+    status: disponible
+    checkedAt: 2026-12-08

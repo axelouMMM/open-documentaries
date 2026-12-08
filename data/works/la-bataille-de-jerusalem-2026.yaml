@@ -1,0 +1,19 @@
+title: La bataille de Jérusalem
+description: Depuis l'attaque du Hamas le 7 octobre 2023, Jérusalem se retrouve plus que jamais au cœur des enjeux du conflit israélo-palestinien.
+format: unitaire
+approaches: [ enquete ]
+categories: [ conflit-israelo-palestinien ]
+tags: [ jerusalem, esplanade des mosquees ]
+countries: []
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 5rTfWTf6SkM, durationSec: 3145 }
+    uploadedAt: 2026-08-10
+    views: 51590
+    likes: 404
+    status: disponible
+    checkedAt: 2026-12-08

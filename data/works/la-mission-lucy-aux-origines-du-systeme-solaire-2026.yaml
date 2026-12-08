@@ -1,0 +1,19 @@
+title: La mission Lucy, aux origines du système solaire
+description: Lancée en octobre 2021, la sonde Lucy est en route vers les astéroïdes troyens de Jupiter, vestiges des origines du système solaire.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ systeme-solaire, conquete-spatiale ]
+tags: [ sonde lucy, nasa, asteroides troyens ]
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: mQLtcTQK8vM, durationSec: 3332 }
+    uploadedAt: 2026-07-12
+    views: 161985
+    likes: 968
+    status: disponible
+    checkedAt: 2026-12-08

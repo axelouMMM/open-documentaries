@@ -1,0 +1,22 @@
+title: La fabuleuse histoire de l'argent
+description: "Inventée il y a 2 700 ans, la monnaie a bouleversé le cours des civilisations : naissance de la monnaie, ère des empires, voie chinoise, puis argent virtuel. Série en quatre épisodes."
+format: serie
+approaches: [ vulgarisation, archives ]
+categories: [ finance, pensee-economique ]
+tags: [ monnaie, histoire economique, banques ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: eE2VSOUdhE8, title: Et l’Homme créa la monnaie, durationSec: 3106 }
+      - { id: DDei2-0OMAk, title: L’ère des empires, durationSec: 3338 }
+      - { id: 2Oz1PWecx78, title: La voie chinoise, durationSec: 3460 }
+      - { id: Dk8v9FBVe2k, title: Et l'argent devint virtuel, durationSec: 3562 }
+    uploadedAt: 2025-11-25
+    views: 1213365
+    likes: 8643
+    status: disponible
+    checkedAt: 2026-12-08

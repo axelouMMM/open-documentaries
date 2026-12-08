@@ -1,0 +1,22 @@
+title: Byzance, mille ans qui ont changé le monde
+description: D'Istanbul au Louvre, mille ans d'histoire de l'Empire byzantin, de 330 à 1453, à travers ses trésors archéologiques.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ empire-byzantin ]
+tags: [ byzance, constantinople, istanbul ]
+countries: []
+period:
+  start: 330
+  end: 1453
+zones: [ europe, moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: r_sP6cGdxt0, durationSec: 5411 }
+    uploadedAt: 2026-10-10
+    views: 558730
+    likes: 3045
+    status: disponible
+    checkedAt: 2026-12-08

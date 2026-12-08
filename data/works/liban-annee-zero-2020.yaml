@@ -1,0 +1,22 @@
+title: "Liban : année zéro"
+description: "Le 4 août 2020, deux énormes explosions dévastent le port de Beyrouth : les Libanais face aux ruines et à la faillite de l'État."
+format: unitaire
+approaches: [ enquete ]
+categories: [ accidents-technologiques, moyen-orient ]
+tags: [ beyrouth, explosion du port, 4 aout 2020 ]
+countries: []
+period:
+  start: 2020
+  end: 2020
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: rJul7Z8mNT0, durationSec: 2532 }
+    uploadedAt: 2020-10-08
+    views: 138226
+    likes: 1151
+    status: disponible
+    checkedAt: 2026-12-08

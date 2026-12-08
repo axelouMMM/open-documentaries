@@ -1,0 +1,22 @@
+title: Goulag, une histoire soviétique
+description: Le Goulag, système concentrationnaire de l'Union soviétique, cœur caché de l'empire de 1917 à sa fin. Série en intégrale.
+format: unitaire
+approaches: [ archives ]
+categories: [ totalitarismes ]
+tags: [ goulag, urss, staline, camps ]
+countries: []
+period:
+  start: 1917
+  end: 1991
+zones: [ europe, asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: uUJDeEWrwVM, durationSec: 10039 }
+    uploadedAt: 2026-04-18
+    views: 495555
+    likes: 2850
+    status: disponible
+    checkedAt: 2026-12-08

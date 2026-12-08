@@ -1,0 +1,24 @@
+title: USA, la révolution conservatrice
+description: Comment, entre 1960 et 1980, une frange conservatrice ultraminoritaire s'est imposée au sein du Parti républicain, de Goldwater à Reagan. Trois épisodes.
+format: serie
+approaches: [ archives ]
+categories: [ etats-unis, partis-politiques ]
+tags: [ parti republicain, ronald reagan, nixon, goldwater ]
+countries: []
+period:
+  start: 1960
+  end: 1980
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: I8XEdflwTZ0, title: "USA, la révolution conservatrice", durationSec: 3169 }
+      - { id: cxHxuYcSpM4, title: "USA, la révolution conservatrice", durationSec: 3233 }
+      - { id: qcHPVIajEeg, title: "USA, la révolution conservatrice", durationSec: 3212 }
+    uploadedAt: 2026-09-29
+    views: 526327
+    likes: 3451
+    status: disponible
+    checkedAt: 2026-12-08

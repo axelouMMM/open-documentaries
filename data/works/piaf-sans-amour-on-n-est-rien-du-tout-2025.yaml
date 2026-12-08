@@ -1,0 +1,19 @@
+title: Piaf, sans amour on n'est rien du tout
+description: "Incarnation de la chanson populaire et de la passion amoureuse : le portrait d'Édith Piaf."
+format: unitaire
+approaches: [ archives, portrait ]
+categories: [ chanson-francaise ]
+tags: [ edith piaf ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 1fpwQYd_OwM, durationSec: 3612 }
+    uploadedAt: 2025-08-15
+    views: 91665
+    likes: 1264
+    status: disponible
+    checkedAt: 2026-12-08

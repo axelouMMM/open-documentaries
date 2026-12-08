@@ -1,0 +1,23 @@
+title: Espagne, une guerre sans fin
+description: Avec les témoignages des héritiers des deux camps, enfants de républicains et de franquistes, une plongée dans la guerre d'Espagne et ses séquelles. Deux volets.
+format: serie
+approaches: [ archives, portrait ]
+categories: [ entre-deux-guerres, totalitarismes ]
+tags: [ guerre d'espagne, franquisme, republicains ]
+countries: []
+period:
+  start: 1936
+  end: 1939
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: YcMepFbKv7g, title: "Espagne, une guerre sans fin (1/2)", durationSec: 3155 }
+      - { id: QpGDvZdmpyg, title: "Espagne, une guerre sans fin (2/2)", durationSec: 3119 }
+    uploadedAt: 2025-11-18
+    views: 365702
+    likes: 4333
+    status: disponible
+    checkedAt: 2026-12-08

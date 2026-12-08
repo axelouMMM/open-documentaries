@@ -1,0 +1,22 @@
+title: Espagne, de la dictature à la démocratie
+description: "Après la mort de Franco en 1975, l'Espagne s'engage sur la voie de la démocratie : cinquante ans de bouleversements."
+format: unitaire
+approaches: [ archives ]
+categories: [ europe, regimes-autoritaires ]
+tags: [ espagne, transition democratique, franco ]
+countries: []
+period:
+  start: 1975
+  end: 2025
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 0YdHCNZZf8A, durationSec: 3204 }
+    uploadedAt: 2025-12-12
+    views: 97152
+    likes: 1307
+    status: disponible
+    checkedAt: 2026-12-08

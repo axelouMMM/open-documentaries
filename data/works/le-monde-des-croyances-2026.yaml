@@ -1,0 +1,21 @@
+title: Le monde des croyances
+description: "Que reste-t-il de la foi quand les grandes religions perdent de leur pouvoir ? Dieux, esprits et gourous, nature humaine face à la peur et à la mort, quête d'un monde meilleur : série sur les croyances d'aujourd'hui."
+format: serie
+approaches: [ enquete ]
+categories: [ religions, esoterisme ]
+tags: [ croyances, spiritualite, secularisation ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: gk59KThsPVE, title: "Dieux, esprits et gourous", durationSec: 3159 }
+      - { id: _Ih2JPG2pz8, title: La nature humaine, durationSec: 3159 }
+      - { id: s-FGit5JuSI, title: Un monde meilleur, durationSec: 3144 }
+    uploadedAt: 2026-09-26
+    views: 602997
+    likes: 3282
+    status: disponible
+    checkedAt: 2026-12-08

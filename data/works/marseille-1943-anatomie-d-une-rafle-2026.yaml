@@ -1,0 +1,22 @@
+title: Marseille 1943, anatomie d'une rafle
+description: En janvier 1943, l'opération Sultan conduit à la rafle et à la destruction du Vieux-Port de Marseille, avec la collaboration active du régime de Vichy.
+format: unitaire
+approaches: [ archives, enquete ]
+categories: [ regime-de-vichy, shoah ]
+tags: [ marseille, vieux-port, rafle, operation sultan ]
+countries: [ FR ]
+period:
+  start: 1943
+  end: 1943
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: GpcRj07LWCo, durationSec: 3772 }
+    uploadedAt: 2026-10-05
+    views: 122779
+    likes: 532
+    status: disponible
+    checkedAt: 2026-12-08

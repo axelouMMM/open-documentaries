@@ -1,0 +1,21 @@
+title: La guerre de l'ombre de Poutine
+description: "Diplomates-espions, navires suspects et gazoducs Nord Stream : enquête en trois volets de médias scandinaves sur les opérations russes en mer du Nord et en Baltique."
+format: serie
+approaches: [ enquete ]
+categories: [ espionnage, russie ]
+tags: [ nord stream, scandinavie, guerre hybride ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: KkK7bzlArAc, title: La guerre de l'ombre de Poutine (1/3), durationSec: 3191 }
+      - { id: gqzHPVuLueY, title: La guerre de l’ombre de Poutine (2/3), durationSec: 2949 }
+      - { id: QWFl7a_vA_w, title: La guerre de l’ombre de Poutine (3/3), durationSec: 3475 }
+    uploadedAt: 2023-07-11
+    views: 371587
+    likes: 2786
+    status: disponible
+    checkedAt: 2026-12-08

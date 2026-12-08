@@ -1,0 +1,19 @@
+title: Vivre sans travail
+description: "Le travail siphonne nos ressources et notre temps : ceux qui imaginent et expérimentent une vie libérée du travail."
+format: unitaire
+approaches: [ enquete ]
+categories: [ travail, pensee-economique ]
+tags: [ revenu universel, fin du travail ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: WS6ljer02lw, durationSec: 3077 }
+    uploadedAt: 2026-04-20
+    views: 762129
+    likes: 10315
+    status: disponible
+    checkedAt: 2026-12-08

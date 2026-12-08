@@ -1,0 +1,20 @@
+title: Au nom du maintien de l'ordre
+description: Partout dans le monde, des foules en colère affrontent des forces de l'ordre surarmées. Le journaliste Paul Moreira s'immerge dans des manifestations et interroge des spécialistes. Enquête en deux volets.
+format: serie
+approaches: [ enquete, immersion ]
+categories: [ police-maintien-de-l-ordre ]
+tags: [ paul moreira, manifestations, armes non letales ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 0lwosqymlcg, title: Au nom du maintien de l'ordre (1/2), durationSec: 3324 }
+      - { id: vM3R5eIxUdg, title: Au nom du maintien de l'ordre (2/2), durationSec: 3521 }
+    uploadedAt: 2026-10-07
+    views: 1876723
+    likes: 28135
+    status: disponible
+    checkedAt: 2026-12-08

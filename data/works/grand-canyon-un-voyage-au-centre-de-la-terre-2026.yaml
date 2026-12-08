@@ -1,0 +1,19 @@
+title: Grand Canyon, un voyage au centre de la Terre
+description: Aux côtés d'un couple de géologues, un périple le long du Colorado à la découverte du Grand Canyon et de deux milliards d'années d'histoire de la Terre.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ geologie, lacs-rivieres ]
+tags: [ grand canyon, colorado, geologie ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: VvHM53RwmVg, durationSec: 5552 }
+    uploadedAt: 2026-04-19
+    views: 312168
+    likes: 1599
+    status: disponible
+    checkedAt: 2026-12-08

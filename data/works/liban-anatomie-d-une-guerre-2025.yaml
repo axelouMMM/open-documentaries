@@ -1,0 +1,22 @@
+title: "Liban : anatomie d'une guerre"
+description: "Pour contraindre le Hezbollah à désarmer, Israël a bombardé le Liban : retour sur la guerre de 2024 et ses conséquences."
+format: unitaire
+approaches: [ enquete ]
+categories: [ conflits-contemporains, moyen-orient ]
+tags: [ liban, hezbollah, israel ]
+countries: []
+period:
+  start: 2023
+  end: 2025
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: F-q4DRggkX4, durationSec: 4168 }
+    uploadedAt: 2025-09-30
+    views: 92736
+    likes: 812
+    status: disponible
+    checkedAt: 2026-12-08

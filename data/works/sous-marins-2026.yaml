@@ -1,0 +1,20 @@
+title: Sous-marins
+description: "En moins de deux siècles, les submersibles ont connu de formidables évolutions technologiques et stratégiques : du mythe des profondeurs aux risques en eau profonde. Deux volets."
+format: serie
+approaches: [ archives ]
+categories: [ maritime, armement ]
+tags: [ sous-marins, submersibles, dissuasion ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: FRlbCJSTVWw, title: Le mythe des profondeurs, durationSec: 3144 }
+      - { id: z_b2h9TNzNo, title: Risque en eau profonde, durationSec: 3163 }
+    uploadedAt: 2026-07-17
+    views: 205791
+    likes: 1295
+    status: disponible
+    checkedAt: 2026-12-08

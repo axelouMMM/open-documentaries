@@ -1,0 +1,23 @@
+title: Edward et George, les Windsor face à Hitler
+description: Tandis qu'Edward VIII abdique pour épouser Wallis Simpson et s'approche des nazis, son frère George VI se prépare à la guerre. Deux volets.
+format: serie
+approaches: [ archives ]
+categories: [ monarchie-britannique, seconde-guerre-mondiale ]
+tags: [ edward viii, george vi, wallis simpson, windsor ]
+countries: []
+period:
+  start: 1936
+  end: 1952
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: sjZYIRX500I, title: "Edward et George, les Windsor face à Hitler (1/2)", durationSec: 2851 }
+      - { id: ZNE_DWr4I1M, title: "Edward et George, les Windsor face à Hitler (2/2)", durationSec: 2838 }
+    uploadedAt: 2026-08-09
+    views: 327943
+    likes: 2761
+    status: disponible
+    checkedAt: 2026-12-08

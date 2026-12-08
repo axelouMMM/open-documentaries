@@ -1,0 +1,24 @@
+title: Les derniers jours de Kaboul
+description: "À partir des témoignages d'acteurs politiques afghans et internationaux, trois volets pour contextualiser la chute de Kaboul : le pays perdu, la guerre américaine, la prise de la ville par les talibans."
+format: serie
+approaches: [ archives, portrait ]
+categories: [ guerre-en-afghanistan ]
+tags: [ kaboul, talibans, aout 2021 ]
+countries: []
+period:
+  start: 2001
+  end: 2021
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: VkHwz9IwvD4, title: Le pays perdu, durationSec: 3647 }
+      - { id: wpzDP8rZLCA, title: La guerre américaine, durationSec: 3655 }
+      - { id: QZv2B2BpUzg, title: La chute de Kaboul aux mains des Talibans, durationSec: 3661 }
+    uploadedAt: 2026-08-17
+    views: 218467
+    likes: 1688
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,23 @@
+title: Corleone, le parrain des parrains
+description: Comment, de 1977 à 1994, le chef suprême de Cosa Nostra, Totò Riina, a régné par le sang et la terreur sur la mafia sicilienne, jusqu'à sa chute. Deux volets.
+format: serie
+approaches: [ archives ]
+categories: [ crime-organise ]
+tags: [ toto riina, cosa nostra, sicile, mafia ]
+countries: []
+period:
+  start: 1977
+  end: 1994
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: CmWD5rsnWak, title: "Corleone, le parrain des parrains : le pouvoir par le sang", durationSec: 4695 }
+      - { id: ntRO591Da4s, title: "Corleone, le parrain des parrains : la chute", durationSec: 4102 }
+    uploadedAt: 2026-09-13
+    views: 610162
+    likes: 2448
+    status: disponible
+    checkedAt: 2026-12-08

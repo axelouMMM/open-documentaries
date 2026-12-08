@@ -1,0 +1,20 @@
+title: Bonnes nouvelles de la planète
+description: "Se protéger des catastrophes climatiques, valoriser la protection de la nature : des chercheurs et des citoyens inventent des solutions. Deux épisodes."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ climat, biodiversite ]
+tags: [ solutions, adaptation, conservation ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: tnoDo7b6dSA, title: Se protéger des catastrophes climatiques, durationSec: 2612 }
+      - { id: 02NA-EDVa-Y, title: Valoriser la protection de la nature, durationSec: 2618 }
+    uploadedAt: 2026-04-27
+    views: 15108
+    likes: 171
+    status: disponible
+    checkedAt: 2026-12-08

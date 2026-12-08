@@ -1,0 +1,19 @@
+title: Alerte aux astéroïdes
+description: Face au risque de collision avec la Terre, les agences spatiales affinent leurs observations et testent des moyens de dévier les astéroïdes.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ systeme-solaire ]
+tags: [ asteroides, defense planetaire, dart ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 0RlZkFQJ2gU, durationSec: 3072 }
+    uploadedAt: 2026-05-02
+    views: 287000
+    likes: 1605
+    status: disponible
+    checkedAt: 2026-12-08

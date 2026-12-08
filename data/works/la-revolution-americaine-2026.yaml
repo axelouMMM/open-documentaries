@@ -1,0 +1,19 @@
+title: La révolution américaine
+description: "En signant la déclaration d'indépendance le 4 juillet 1776, les Pères fondateurs annoncent un nouvel âge : histoire de la révolution américaine."
+format: unitaire
+approaches: [ archives ]
+categories: [ revolution-americaine ]
+tags: [ declaration d'independance, peres fondateurs, 1776 ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: S4mzbIFHfJo, durationSec: 5208 }
+    uploadedAt: 2026-07-02
+    views: 224319
+    likes: 1217
+    status: disponible
+    checkedAt: 2026-12-08

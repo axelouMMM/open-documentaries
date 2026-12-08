@@ -1,0 +1,19 @@
+title: Qui a tué l'Empire romain ?
+description: Et si le changement climatique et les pandémies étaient les véritables causes du déclin de l'Empire romain ? Enquête scientifique.
+format: unitaire
+approaches: [ enquete ]
+categories: [ rome-antique, climat, epidemies ]
+tags: [ chute de rome, paleoclimat, peste de justinien ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: Ww-uw-C-MpI, durationSec: 5389 }
+    uploadedAt: 2026-05-28
+    views: 1012487
+    likes: 5940
+    status: disponible
+    checkedAt: 2026-12-08

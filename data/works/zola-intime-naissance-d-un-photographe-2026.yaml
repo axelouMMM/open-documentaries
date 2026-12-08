@@ -1,0 +1,19 @@
+title: "Zola intime : naissance d'un photographe"
+description: "Génie infatigable, Émile Zola fut aussi sur le tard un photographe émérite : focus sur une passion méconnue."
+format: unitaire
+approaches: [ portrait ]
+categories: [ photographie, litterature ]
+tags: [ emile zola, photographie ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: PNRk1kyYsIo, durationSec: 3165 }
+    uploadedAt: 2026-11-04
+    views: 55617
+    likes: 406
+    status: disponible
+    checkedAt: 2026-12-08

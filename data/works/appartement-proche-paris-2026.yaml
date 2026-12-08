@@ -1,0 +1,19 @@
+title: Appartement proche Paris
+description: Marion, documentariste, découvre que son immeuble de Seine-Saint-Denis est en péril et chronique avec ses voisins le combat pour le sauver. Série documentaire en intégrale.
+format: unitaire
+approaches: [ immersion ]
+categories: [ logement ]
+tags: [ seine-saint-denis, copropriete degradee, habitat indigne ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: xIDPGQbhJiw, durationSec: 3913 }
+    uploadedAt: 2026-04-12
+    views: 81422
+    likes: 1806
+    status: disponible
+    checkedAt: 2026-12-08

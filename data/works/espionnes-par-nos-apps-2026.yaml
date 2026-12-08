@@ -1,0 +1,19 @@
+title: Espionnés par nos apps
+description: Présentées comme anonymes et confidentielles, les données collectées par les applications mobiles sont en réalité revendues. Enquête.
+format: unitaire
+approaches: [ enquete ]
+categories: [ donnees-personnelles ]
+tags: [ applications, geolocalisation, data brokers ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: Xvycdwmyeek, durationSec: 3140 }
+    uploadedAt: 2026-03-18
+    views: 188275
+    likes: 2791
+    status: disponible
+    checkedAt: 2026-12-08

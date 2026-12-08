@@ -1,0 +1,25 @@
+title: Mobutu, maître du jeu
+description: "Trente-deux ans de pouvoir, d'atrocités et de complicité occidentale : de l'ombre de Lumumba à la chute, la série sur le dictateur du Zaïre. Quatre épisodes."
+format: serie
+approaches: [ archives ]
+categories: [ regimes-autoritaires, decolonisation, afrique ]
+tags: [ mobutu, zaire, lumumba, congo ]
+countries: []
+period:
+  start: 1960
+  end: 1997
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: OFOPwUgGLNI, title: Mobutu - Maître du jeu (1/4), durationSec: 3437 }
+      - { id: pG83Vmy2-W0, title: Mobutu - Maître du jeu (2/4), durationSec: 3325 }
+      - { id: cgxbetFKe_I, title: Mobutu - Maître du jeu (3/4), durationSec: 3300 }
+      - { id: p-cqYcbWx6s, title: Mobutu - Maître du jeu (4/4), durationSec: 3345 }
+    uploadedAt: 2026-06-08
+    views: 1128124
+    likes: 10707
+    status: disponible
+    checkedAt: 2026-12-08

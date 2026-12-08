@@ -1,0 +1,25 @@
+title: Les ancêtres des Windsor
+description: "Au début du XVIIIe siècle, des souverains d'origine allemande montent sur le trône britannique : George Ier, George II, George III et George IV. Série en quatre épisodes."
+format: serie
+approaches: [ archives ]
+categories: [ monarchie-britannique, siecle-des-lumieres ]
+tags: [ hanovre, george iii, monarchie britannique ]
+countries: []
+period:
+  start: 1714
+  end: 1830
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: vsna5ohbVuk, title: Les ancêtres des Windsor (1/4), durationSec: 2664 }
+      - { id: qCMcyBpbf2U, title: Les ancêtres des Windsor (2/4), durationSec: 2700 }
+      - { id: CAilJn5KQ4U, title: Les ancêtres des Windsor (3/4), durationSec: 2710 }
+      - { id: R0gL08--ASQ, title: Les ancêtres des Windsor (4/4), durationSec: 2738 }
+    uploadedAt: 2024-11-23
+    views: 1050907
+    likes: 5840
+    status: disponible
+    checkedAt: 2026-12-08

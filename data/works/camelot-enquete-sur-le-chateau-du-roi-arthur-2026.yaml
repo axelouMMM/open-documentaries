@@ -1,0 +1,19 @@
+title: Camelot, enquête sur le château du roi Arthur
+description: "L'archéologue britannique Mark Horton enquête sur Camelot, siège légendaire du roi Arthur : a-t-il réellement existé ?"
+format: unitaire
+approaches: [ enquete ]
+categories: [ legendes-arthuriennes, archeologie ]
+tags: [ camelot, roi arthur, mark horton ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: sZzv2dOqdU8, durationSec: 3371 }
+    uploadedAt: 2026-06-20
+    views: 267207
+    likes: 2549
+    status: disponible
+    checkedAt: 2026-12-08

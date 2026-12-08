@@ -1,0 +1,19 @@
+title: Alliance contre la Chine
+description: Face à une Chine menaçante, le Japon, la Corée du Sud et Taïwan tentent de faire front en se rapprochant des États-Unis.
+format: unitaire
+approaches: [ enquete ]
+categories: [ asie, diplomatie ]
+tags: [ chine, japon, taiwan, coree du sud ]
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: oXM4V1KbFgo, durationSec: 3136 }
+    uploadedAt: 2026-09-02
+    views: 308229
+    likes: 1355
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Yémen, carrefour de toutes les guerres
+description: À l'extrémité sud de la péninsule arabique, le Yémen occupe une position stratégique qui en a fait le théâtre de toutes les guerres.
+format: unitaire
+approaches: [ enquete ]
+categories: [ conflits-contemporains, moyen-orient ]
+tags: [ yemen, houthis, mer rouge ]
+countries: []
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: tAunkF-3SHA, durationSec: 3384 }
+    uploadedAt: 2026-08-26
+    views: 445467
+    likes: 1835
+    status: disponible
+    checkedAt: 2026-12-08

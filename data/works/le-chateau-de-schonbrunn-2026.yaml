@@ -1,0 +1,19 @@
+title: Le château de Schönbrunn
+description: Leçon d'histoire et d'architecture autour d'un joyau du baroque, rêvé par les Habsbourg comme une vitrine de leur puissance.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ monarchies-germaniques, architecture ]
+tags: [ schonbrunn, vienne, habsbourg ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: KpcM2WP-_KI, durationSec: 5501 }
+    uploadedAt: 2026-09-20
+    views: 88543
+    likes: 398
+    status: disponible
+    checkedAt: 2026-12-08

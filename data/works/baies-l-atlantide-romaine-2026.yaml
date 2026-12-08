@@ -1,0 +1,19 @@
+title: Baïes, l'Atlantide romaine
+description: À quelques kilomètres de Pompéi, Baïa, ville du luxe et du plaisir de l'Empire romain, gît aujourd'hui sous les eaux. Exploration archéologique.
+format: unitaire
+approaches: [ enquete ]
+categories: [ rome-antique, archeologie ]
+tags: [ baia, archeologie sous-marine, campanie ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: hsqtkFM1rDc, durationSec: 3212 }
+    uploadedAt: 2026-06-01
+    views: 127882
+    likes: 968
+    status: disponible
+    checkedAt: 2026-12-08

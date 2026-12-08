@@ -1,0 +1,19 @@
+title: "Planète Terre : espèces en voie d'adaptation"
+description: Épisode d'une série documentaire sur l'adaptation des espèces aux changements de leur environnement.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ evolution, biodiversite ]
+tags: [ adaptation, especes ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: ex2_MXkEb1k, durationSec: 3192 }
+    uploadedAt: 2026-10-13
+    views: 98453
+    likes: 373
+    status: disponible
+    checkedAt: 2026-12-08

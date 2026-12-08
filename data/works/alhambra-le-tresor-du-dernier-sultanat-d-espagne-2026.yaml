@@ -1,0 +1,19 @@
+title: Alhambra, le trésor du dernier sultanat d'Espagne
+description: Exploration de l'Alhambra de Grenade, cité palatiale fortifiée, joyau de l'architecture du royaume nasride.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ architecture, moyen-age, islam ]
+tags: [ alhambra, grenade, al-andalus, nasrides ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: A1AP-v5jp1o, durationSec: 5529 }
+    uploadedAt: 2026-08-02
+    views: 86677
+    likes: 593
+    status: disponible
+    checkedAt: 2026-12-08

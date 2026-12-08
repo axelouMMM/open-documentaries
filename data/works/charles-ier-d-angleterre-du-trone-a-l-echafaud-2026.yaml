@@ -1,0 +1,22 @@
+title: Charles Ier d'Angleterre, du trône à l'échafaud
+description: Cent trente ans avant la Révolution française, le roi Charles Ier d'Angleterre est décapité devant ses sujets. Retour sur son règne et la guerre civile.
+format: unitaire
+approaches: [ archives, vulgarisation ]
+categories: [ monarchie-britannique, grand-siecle ]
+tags: [ charles ier, cromwell, revolution anglaise ]
+countries: []
+period:
+  start: 1625
+  end: 1649
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: BSSD5zdU6Ew, durationSec: 5381 }
+    uploadedAt: 2026-02-28
+    views: 298300
+    likes: 2262
+    status: disponible
+    checkedAt: 2026-12-08

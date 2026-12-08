@@ -1,0 +1,25 @@
+title: "L'affaire Dutroux : Innommable"
+description: "En quatre épisodes, retour en archives sur l'affaire Dutroux qui bouleversa la Belgique au milieu des années 1990 : disparitions, été 96, marche blanche, procès."
+format: serie
+approaches: [ archives ]
+categories: [ affaires-criminelles, violences-faites-aux-enfants ]
+tags: [ marc dutroux, belgique, marche blanche ]
+countries: []
+period:
+  start: 1995
+  end: 2004
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: Bi8rQZlH92I, title: "L'affaire Dutroux : disparues", durationSec: 3425 }
+      - { id: 2_YaKIvwJkg, title: "L'affaire Dutroux : été 96", durationSec: 3638 }
+      - { id: EkFsBx0VnJE, title: "L'affaire Dutroux : révolutions", durationSec: 3346 }
+      - { id: 9HiKGTwcPw8, title: "L'affaire Dutroux : le procès", durationSec: 3235 }
+    uploadedAt: 2026-08-07
+    views: 430627
+    likes: 4784
+    status: disponible
+    checkedAt: 2026-12-08

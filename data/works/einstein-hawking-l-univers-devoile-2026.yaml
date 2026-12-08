@@ -1,0 +1,20 @@
+title: Einstein-Hawking, l'Univers dévoilé
+description: Ensemble, Einstein et Hawking auraient-ils pu concilier relativité et physique quantique ? Deux volets sur leurs travaux et leurs héritages.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ cosmologie, physique-quantique ]
+tags: [ albert einstein, stephen hawking, relativite, trous noirs ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 4KCtPOwG9eA, title: "Einstein-Hawking, l'Univers dévoilé (1/2)", durationSec: 3097 }
+      - { id: VIPIWhzK5Qk, title: "Einstein-Hawking, l'Univers dévoilé (2/2)", durationSec: 3116 }
+    uploadedAt: 2026-07-26
+    views: 677443
+    likes: 3216
+    status: disponible
+    checkedAt: 2026-12-08

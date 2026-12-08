@@ -1,0 +1,21 @@
+title: F*ck la planète
+description: "Comment, du XIXe siècle à nos jours, les alertes scientifiques sur le dérèglement climatique ont été ignorées : le choix du réchauffement, du choc pétrolier de 1979 à la création du GIEC, puis le temps des lobbyistes. Trois épisodes."
+format: serie
+approaches: [ archives ]
+categories: [ climat, lobbying ]
+tags: [ giec, climatoscepticisme, industrie petroliere ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: Jz3IcU-6DYc, title: Le choix du réchauffement, durationSec: 2679 }
+      - { id: pMZT7mbx8xo, title: Du choc pétrolier de 1979 à la création du GIEC, durationSec: 2696 }
+      - { id: Ycw4IQU4XLQ, title: Le temps des lobbyistes, durationSec: 2793 }
+    uploadedAt: 2026-09-01
+    views: 745290
+    likes: 5336
+    status: disponible
+    checkedAt: 2026-12-08

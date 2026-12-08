@@ -98,6 +98,8 @@
           label: { fr: Légendes arthuriennes }
         - slug: merovingiens
           label: { fr: Mérovingiens }
+        - slug: empire-byzantin
+          label: { fr: Empire byzantin }
     - slug: epoque-moderne
       label: { fr: Époque moderne }
       children:
@@ -410,6 +412,8 @@
       label: { fr: Militantisme et activisme }
     - slug: handicap
       label: { fr: Handicap }
+    - slug: masculinites
+      label: { fr: Masculinités }
 
 - slug: economie
   label: { fr: Économie }
@@ -462,6 +466,12 @@
           label: { fr: Chanson française }
         - slug: comedies-musicales
           label: { fr: Comédies musicales }
+        - slug: jazz
+          label: { fr: Jazz }
+        - slug: disco-funk
+          label: { fr: Disco & funk }
+        - slug: rap-hip-hop
+          label: { fr: Rap & hip-hop }
     - slug: peinture-arts-visuels
       label: { fr: Peinture & arts visuels }
       children:

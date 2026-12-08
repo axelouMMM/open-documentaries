@@ -1,0 +1,25 @@
+title: Justice à Vegas
+description: "À Las Vegas, ville au plus fort taux de criminalité des États-Unis, des affaires suivies de l'enquête au procès : enfances massacrées, le choix de Gladys, misérable solitude, une balle et des vies perdues."
+format: serie
+approaches: [ immersion ]
+categories: [ justice-tribunaux, affaires-criminelles ]
+tags: [ las vegas, proces, avocats commis d'office ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: EpXx-LikJ7s, title: Enfances massacrées (1/2), durationSec: 3163 }
+      - { id: W20V3BK6Akc, title: Enfances massacrées (2/2), durationSec: 3202 }
+      - { id: mqgD0GxurD0, title: Le choix de Gladys (1/2), durationSec: 3164 }
+      - { id: t051LJSv4sA, title: Le choix de Gladys, durationSec: 3194 }
+      - { id: TWDGwEplg7o, title: Misérable solitude (1/2), durationSec: 3174 }
+      - { id: G6wvvjGD75k, title: Misérable solitude (2/2), durationSec: 3191 }
+      - { id: XMR-pWinOAM, title: "Une balle, des vies perdues (2/2)", durationSec: 3185 }
+    uploadedAt: 2022-01-12
+    views: 345265
+    likes: 2861
+    status: disponible
+    checkedAt: 2026-12-08

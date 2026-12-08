@@ -1,0 +1,19 @@
+title: Versailles, le palais retrouvé du Roi-Soleil
+description: S'appuyant sur les dernières avancées scientifiques et technologiques, une exploration du passé architectural du château de Versailles.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ grand-siecle, architecture, monarchie-francaise ]
+tags: [ versailles, louis xiv, modelisation 3d ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: nycrg_xDgF4, durationSec: 5485 }
+    uploadedAt: 2026-09-12
+    views: 184031
+    likes: 803
+    status: disponible
+    checkedAt: 2026-12-08

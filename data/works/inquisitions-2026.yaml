@@ -1,0 +1,20 @@
+title: Inquisitions
+description: "Forte de six siècles d'exercice, l'Inquisition apparaît comme la machine répressive la plus implacable de l'histoire européenne : le parfait inquisiteur, puis le secret et le faste. Deux épisodes."
+format: serie
+approaches: [ archives, vulgarisation ]
+categories: [ christianisme, moyen-age, epoque-moderne ]
+tags: [ inquisition, heresie, eglise catholique ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: RsScZAXKCKI, title: Le parfait inquisiteur, durationSec: 3304 }
+      - { id: l4BRFr9ML7A, title: "Inquisitions #2 : Le secret et le faste", durationSec: 3301 }
+    uploadedAt: 2026-09-15
+    views: 232828
+    likes: 1457
+    status: disponible
+    checkedAt: 2026-12-08

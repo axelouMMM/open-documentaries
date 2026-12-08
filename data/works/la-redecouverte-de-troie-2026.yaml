@@ -1,0 +1,19 @@
+title: La redécouverte de Troie
+description: Il y a 150 ans, l'homme d'affaires allemand Heinrich Schliemann affirmait avoir découvert Troie. A-t-il vraiment mis au jour la cité d'Homère ?
+format: unitaire
+approaches: [ enquete ]
+categories: [ grece-antique, archeologie ]
+tags: [ troie, heinrich schliemann, homere ]
+countries: []
+zones: [ europe, moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: qct1d-r8j9A, durationSec: 5400 }
+    uploadedAt: 2026-01-10
+    views: 941818
+    likes: 6579
+    status: disponible
+    checkedAt: 2026-12-08

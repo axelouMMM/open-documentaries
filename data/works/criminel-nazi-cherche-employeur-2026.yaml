@@ -1,0 +1,23 @@
+title: Criminel nazi cherche employeur
+description: De 1942 à sa mort paisible en 1984 dans le Chili de Pinochet, enquête à travers le monde et les archives sur l'ex-officier SS Walther Rauff. Deux volets.
+format: serie
+approaches: [ enquete, archives ]
+categories: [ seconde-guerre-mondiale, shoah, amerique-latine ]
+tags: [ walther rauff, chili, pinochet, colonia dignidad ]
+countries: []
+period:
+  start: 1942
+  end: 1984
+zones: [ europe, amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 4dzwtujOrQE, title: Criminel nazi cherche employeur (1/2), durationSec: 2819 }
+      - { id: XkKlJ8G_IEk, title: Criminel nazi cherche employeur (2/2), durationSec: 3262 }
+    uploadedAt: 2026-11-03
+    views: 420693
+    likes: 1695
+    status: disponible
+    checkedAt: 2026-12-08

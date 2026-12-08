@@ -1,0 +1,22 @@
+title: "Danse mortelle : l'étrange cas de Strasbourg, 1518"
+description: "Juillet 1518 : à Strasbourg, des centaines de personnes auraient été prises d'une étrange maladie les forçant à danser jusqu'à l'épuisement. Enquête historique."
+format: unitaire
+approaches: [ enquete ]
+categories: [ enigmes-historiques, histoire-de-la-medecine ]
+tags: [ epidemie dansante, strasbourg, 1518 ]
+countries: []
+period:
+  start: 1518
+  end: 1518
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: ZMhM4DwLtfg, durationSec: 3844 }
+    uploadedAt: 2026-02-04
+    views: 74672
+    likes: 1258
+    status: disponible
+    checkedAt: 2026-12-08

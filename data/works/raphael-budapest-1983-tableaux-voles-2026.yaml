@@ -1,0 +1,22 @@
+title: "Tableaux volés : Raphaël, Budapest 1983"
+description: En 1983, plusieurs chefs-d'œuvre de la peinture italienne, dont la Madone Esterházy de Raphaël, sont dérobés au musée des Beaux-Arts de Budapest.
+format: unitaire
+approaches: [ enquete, archives ]
+categories: [ patrimoine-musees, affaires-criminelles ]
+tags: [ raphael, budapest, vol d'oeuvres d'art ]
+countries: []
+period:
+  start: 1983
+  end: 1983
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: lNAq-Pp8FLY, durationSec: 5257 }
+    uploadedAt: 2026-04-30
+    views: 27567
+    likes: 268
+    status: disponible
+    checkedAt: 2026-12-08

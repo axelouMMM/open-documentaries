@@ -1,0 +1,19 @@
+title: Des espions en mer Baltique
+description: Une guerre hybride dans les eaux d'Europe du Nord, révélée par une enquête conjointe des médias scandinaves.
+format: unitaire
+approaches: [ enquete ]
+categories: [ espionnage, russie ]
+tags: [ mer baltique, guerre hybride, scandinavie ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: 8dNe3WAIDbE, durationSec: 3120 }
+    uploadedAt: 2024-07-05
+    views: 279816
+    likes: 1906
+    status: disponible
+    checkedAt: 2026-12-08

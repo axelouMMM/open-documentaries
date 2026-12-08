@@ -1,0 +1,27 @@
+title: La guerre d'indépendance américaine
+description: De sa genèse en 1754 à sa conclusion en 1783, la fresque historique de Ken Burns sur le moment fondateur des États-Unis, en six épisodes.
+format: serie
+approaches: [ archives ]
+categories: [ revolution-americaine ]
+tags: [ ken burns, guerre d'independance, george washington ]
+countries: []
+period:
+  start: 1754
+  end: 1783
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: rAHNZetUVHw, title: La guerre d’indépendance américaine, durationSec: 6526 }
+      - { id: K3IPrtyWZF0, title: La guerre d’indépendance américaine, durationSec: 6996 }
+      - { id: RtrZbi4JK28, title: La guerre d’indépendance américaine, durationSec: 6435 }
+      - { id: sKtmMLntRrQ, title: La guerre d’indépendance américaine, durationSec: 6498 }
+      - { id: rQo9sooT4m4, title: La guerre d’indépendance américaine, durationSec: 6397 }
+      - { id: M-VVGUa7eMs, title: La guerre d’indépendance américaine, durationSec: 7363 }
+    uploadedAt: 2026-06-22
+    views: 638289
+    likes: 5491
+    status: disponible
+    checkedAt: 2026-12-08

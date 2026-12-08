@@ -1,0 +1,19 @@
+title: Neutrinos, le voyage interstellaire
+description: Avec Francis Halzen, cerveau de l'observatoire IceCube au pôle Sud, la traque des neutrinos, particules fantômes venues du cosmos.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ physique, cosmologie ]
+tags: [ neutrinos, icecube, pole sud ]
+countries: []
+zones: [ poles ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: UiwTh5cDAyY, durationSec: 2747 }
+    uploadedAt: 2026-07-18
+    views: 201959
+    likes: 2246
+    status: disponible
+    checkedAt: 2026-12-08

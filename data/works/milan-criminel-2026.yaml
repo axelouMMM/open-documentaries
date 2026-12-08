@@ -1,0 +1,26 @@
+title: Milan criminel
+description: "Comment, de 1970 à 1984, Milan fut le royaume du crime organisé : boîtes de nuit, bandes de braqueurs, saison des enlèvements, alliances et trahisons, avec le témoignage de certains de ses principaux acteurs."
+format: serie
+approaches: [ archives, portrait ]
+categories: [ crime-organise ]
+tags: [ milan, pegre, renato vallanzasca, annees de plomb ]
+countries: []
+period:
+  start: 1970
+  end: 1984
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: c9ppdQqNuCE, title: Mafia nocturne, durationSec: 3203 }
+      - { id: E6yfTHemzb8, title: Policiers et voleurs, durationSec: 3253 }
+      - { id: CZ38MbYaqG4, title: La saison des enlèvements, durationSec: 3051 }
+      - { id: AyApsAja6-E, title: Alliances et trahisons, durationSec: 3242 }
+      - { id: b_o0zpAIzsg, title: La dernière évasion, durationSec: 3227 }
+    uploadedAt: 2026-08-03
+    views: 277603
+    likes: 2326
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,23 @@
+title: Gardiens de la forêt
+description: "Au cœur des forêts primaires, cinq gardiens se lèvent contre la destruction de ces poumons verts : au Brésil, au Canada, au Gabon, en Mongolie et en Papouasie-Nouvelle-Guinée."
+format: serie
+approaches: [ portrait ]
+categories: [ forets, peuples-traditions, militantisme-ecologiste ]
+tags: [ forets primaires, peuples autochtones, deforestation ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: poJ9G63r0N8, title: "Brésil, replanter l'Amazonie", durationSec: 3152 }
+      - { id: Laol6rKaL8Y, title: Canada - La voie des ancêtres, durationSec: 3153 }
+      - { id: gIW_s8aoubU, title: Gabon - La forêt qui soigne, durationSec: 3088 }
+      - { id: b4iGwOnDiRQ, title: "Mongolie, la vallée des ours", durationSec: 5253 }
+      - { id: V3uBCt7fto8, title: Papouasie-Nouvelle-Guinée - Le temps des solutions, durationSec: 3142 }
+    uploadedAt: 2023-11-28
+    views: 1091703
+    likes: 7730
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Avatars du vide
+description: "De Parménide à Einstein, de la philosophie antique à la physique quantique : plus de deux millénaires d'histoire d'un objet insaisissable, le vide."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ physique-quantique, cosmologie ]
+tags: [ vide, philosophie des sciences ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: Mrt6u0-WNhk, durationSec: 3130 }
+    uploadedAt: 2026-10-12
+    views: 193257
+    likes: 1607
+    status: disponible
+    checkedAt: 2026-12-08

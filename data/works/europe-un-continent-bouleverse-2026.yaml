@@ -1,8 +1,8 @@
 title: Europe, un continent bouleversé
-description: "Du Portugal aux États baltes, de la Norvège aux Balkans, une série sur les bouleversements de l'Europe : migrations et accueil des réfugiés, effondrement de la biodiversité et réchauffement qui menace les glaciers des Alpes."
+description: "Du Portugal aux États baltes, de la Norvège aux Balkans, une série sur les bouleversements de l'Europe : migrations, effondrement de la biodiversité, mobilité, consommation de viande et agriculture, dépendance aux énergies fossiles, retard dans l'économie numérique."
 format: serie
 approaches: [ enquete ]
-categories: [ europe, migrations, ecologie ]
+categories: [ europe, migrations, ecologie, energie ]
 tags: [ réfugiés, biodiversité, union européenne ]
 countries: []
 zones: [ europe ]
@@ -13,8 +13,12 @@ versions:
     videos:
       - { id: yHZ3Rv0oDt8, title: Les nouveaux Européens, durationSec: 3141 }
       - { id: O11yxVVmwmA, title: Préserver le vivant, durationSec: 3213 }
+      - { id: c9QIT6T8zk0, durationSec: 3167 }
+      - { id: WI0tYpENxAM, durationSec: 3139 }
+      - { id: 5_vgcsYPmb4, durationSec: 3150 }
+      - { id: NrnRAHtpOCI, durationSec: 3224 }
     uploadedAt: 2026-11-05
-    views: 78898
-    likes: 247
+    views: 376866
+    likes: 1448
     status: disponible
     checkedAt: 2026-12-08

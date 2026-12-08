@@ -1,0 +1,22 @@
+title: Histoire de l'antisémitisme
+description: "De l'Antiquité à nos jours, deux millénaires d'intolérance et de persécution à l'égard des Juifs : origines, temps du rejet, de l'émancipation à la Shoah, nouveaux visages depuis 1945. Série en quatre épisodes."
+format: serie
+approaches: [ archives, vulgarisation ]
+categories: [ judaisme, racisme-discriminations, shoah ]
+tags: [ antisemitisme, juifs d'europe ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: cr6-Ob3ASG4, title: Histoire de l'antisémitisme (1/4), durationSec: 3155 }
+      - { id: pSKaKVD9yfM, title: "Histoire de l'antisémitisme : le temps du rejet, 1144-1791", durationSec: 3411 }
+      - { id: ysDvTapbOqo, title: "De l'émancipation à la Shoah, 1791-1945", durationSec: 3494 }
+      - { id: nw-xzpPregI, title: "Les nouveaux visages de l'antisémitisme, 1945 à nos jours", durationSec: 3392 }
+    uploadedAt: 2026-09-06
+    views: 533170
+    likes: 2944
+    status: disponible
+    checkedAt: 2026-12-08

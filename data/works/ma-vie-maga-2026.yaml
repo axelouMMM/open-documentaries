@@ -1,0 +1,19 @@
+title: Ma vie Maga
+description: Les États-Unis à deux visages, entre les stars de la galaxie MAGA et les habitants d'un quartier latino de Washington.
+format: unitaire
+approaches: [ immersion ]
+categories: [ etats-unis, extreme-droite ]
+tags: [ maga, donald trump, latinos ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: p_qeOiNjXuc, durationSec: 3053 }
+    uploadedAt: 2026-10-15
+    views: 709951
+    likes: 6626
+    status: disponible
+    checkedAt: 2026-12-08

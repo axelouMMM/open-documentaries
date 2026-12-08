@@ -1,0 +1,21 @@
+title: Try Hard
+description: "Au début des années 2000, des adolescents français découvrent Counter-Strike et inventent l'esport : premières équipes, triche au Major, sacres des champions. Trois épisodes."
+format: serie
+approaches: [ archives, portrait ]
+categories: [ jeux-video ]
+tags: [ esport, counter-strike, team vitality ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: xl9P61hwBcc, title: La génération qui a inventé l'Esport, durationSec: 2581 }
+      - { id: PMv3iLIoezc, title: "Triche au Major : quand l'Esport a failli basculer", durationSec: 2405 }
+      - { id: n6IeFwxUQmc, title: Les joueurs qui avaient tout gagné, durationSec: 2480 }
+    uploadedAt: 2026-10-22
+    views: 1627604
+    likes: 24571
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: Churchill parie sur la France
+description: "Juin 1940 : la France menace de capituler. Winston Churchill élabore en urgence un projet d'union franco-britannique pour l'en empêcher."
+format: unitaire
+approaches: [ archives ]
+categories: [ campagne-de-france-1940 ]
+tags: [ winston churchill, union franco-britannique, juin 1940 ]
+countries: []
+period:
+  start: 1940
+  end: 1940
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: UgMUQxEJVGA, durationSec: 2831 }
+    uploadedAt: 2026-05-06
+    views: 80424
+    likes: 1038
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Chambord : le château, le roi et l'architecte"
+description: Du pavillon de chasse imaginé par le jeune François Ier au rôle mystérieux de Léonard de Vinci, une enquête sur la conception de Chambord.
+format: unitaire
+approaches: [ enquete ]
+categories: [ renaissance, architecture ]
+tags: [ chambord, francois ier, leonard de vinci ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: vdc4kRhxEzY, durationSec: 5478 }
+    uploadedAt: 2026-07-05
+    views: 113015
+    likes: 954
+    status: disponible
+    checkedAt: 2026-12-08

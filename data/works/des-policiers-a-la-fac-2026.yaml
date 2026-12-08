@@ -1,0 +1,19 @@
+title: Des policiers à la fac
+description: À Amiens, des gardiens de la paix suivent un cursus de sociologie pour apprendre à penser leur métier autrement. En immersion à l'université.
+format: unitaire
+approaches: [ immersion ]
+categories: [ police-maintien-de-l-ordre, education ]
+tags: [ amiens, sociologie, gardiens de la paix ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: IC29UrEbnyg, durationSec: 3292 }
+    uploadedAt: 2026-09-17
+    views: 1134380
+    likes: 15352
+    status: disponible
+    checkedAt: 2026-12-08

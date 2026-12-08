@@ -1,0 +1,22 @@
+title: Tito, le maître de la Yougoslavie
+description: Figure fédératrice et autocrate, la trajectoire du maréchal Tito (1892-1980), fondateur de la Yougoslavie socialiste.
+format: unitaire
+approaches: [ archives, portrait ]
+categories: [ totalitarismes, guerre-froide ]
+tags: [ tito, yougoslavie, non-alignement ]
+countries: []
+period:
+  start: 1892
+  end: 1980
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: C6FB3__XIvE, durationSec: 5484 }
+    uploadedAt: 2026-05-25
+    views: 321842
+    likes: 3033
+    status: disponible
+    checkedAt: 2026-12-08

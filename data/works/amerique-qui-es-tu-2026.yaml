@@ -1,0 +1,20 @@
+title: Amérique, qui es-tu ?
+description: "Grande traversée de deux siècles et demi d'histoire des États-Unis : les valeurs et les forces qui ont forgé la mentalité américaine. Deux volets."
+format: serie
+approaches: [ archives ]
+categories: [ etats-unis ]
+tags: [ identite americaine, liberte, histoire des etats-unis ]
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: exVUWe6nnZ0, title: Une histoire de la mentalité des États-Unis, durationSec: 3165 }
+      - { id: mA1_ivWq7E4, title: Une histoire de la mentalité des États-Unis, durationSec: 3105 }
+    uploadedAt: 2026-07-08
+    views: 354908
+    likes: 3015
+    status: disponible
+    checkedAt: 2026-12-08

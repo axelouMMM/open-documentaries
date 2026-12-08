@@ -1,0 +1,22 @@
+title: Le Printemps de Pékin
+description: De 1978 à 1981, un vent de liberté souffle sur la Chine, porté par un collectif d'artistes rebelles, Les Étoiles.
+format: unitaire
+approaches: [ archives ]
+categories: [ regimes-autoritaires, art-moderne-contemporain ]
+tags: [ chine, les etoiles, mur de la democratie ]
+countries: []
+period:
+  start: 1978
+  end: 1981
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: DxowxwoKPMg, durationSec: 3206 }
+    uploadedAt: 2026-09-05
+    views: 57194
+    likes: 173
+    status: disponible
+    checkedAt: 2026-12-08

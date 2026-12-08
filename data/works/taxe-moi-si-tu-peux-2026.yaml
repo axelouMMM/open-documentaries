@@ -1,0 +1,20 @@
+title: Taxe-moi (si tu peux !)
+description: "Depuis les années 1980, les ultra-riches ont vu leur patrimoine bondir et leurs impôts baisser : le triomphe fiscal des plus fortunés, puis la bataille des millionnaires favorables à l'impôt. Deux volets."
+format: serie
+approaches: [ enquete ]
+categories: [ fiscalite, inegalites ]
+tags: [ ultra-riches, taxation, patriotic millionaires ]
+countries: []
+zones: [ europe, amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwI-JbGNsojunnHbFAc0M4Q
+    language: VF
+    videos:
+      - { id: nW8P7UugrpI, title: "Taxe-moi (si tu peux !) : Le triomphe fiscal des ultra-riches", durationSec: 2807 }
+      - { id: wjHBz9SwbJk, title: "Ultra-riches - Taxe-moi (si tu peux !) : La bataille des millionnaires pro-taxes", durationSec: 2780 }
+    uploadedAt: 2026-09-08
+    views: 1257438
+    likes: 14752
+    status: disponible
+    checkedAt: 2026-12-08
