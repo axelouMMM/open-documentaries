@@ -1,5 +1,61 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — Un Max de documentaires (listage complet)
+  works:
+    - a-la-rencontre-des-adolescents-2024
+    - ados-accros-a-leur-smartphone-2025
+    - airbus-boeing-la-bataille-du-siecle-2024
+    - barons-sans-descendance-2025
+    - alerte-aux-nouvelles-drogues-2024
+    - anne-hidalgo-une-femme-a-paris-2014
+    - au-coeur-des-feux-de-californie-2025
+    - au-coeur-des-incendies-les-animaux-en-danger-2024
+    - autoroutes-parkings-et-stationnements-le-grand-profit-2024
+    - boxeuses-un-combat-sur-et-en-dehors-du-ring-2024
+    - braquages-et-guerre-de-gangs-de-lyon-a-grenoble-2024
+    - cancre-les-vertus-de-l-echec-2024
+    - centres-commerciaux-l-illusion-de-la-croissance-infinie-2024
+    - danger-a-l-hopital-quand-les-medecins-balancent-2024
+    - immersion-dans-les-prisons-francaises-2024
+    - enceinte-sans-le-savoir-2024
+    - face-au-juge-un-homme-s-accuse-2024
+    - face-aux-migrants-a-la-frontiere-des-alpes-2024
+    - les-secrets-de-roissy-charles-de-gaulle-2024
+    - guerisseurs-miracles-ou-arnaque-2025
+    - dans-l-intimite-des-jures-d-assises-2024
+    - karim-seul-contre-arcelormittal-2024
+    - l-apero-plaisir-innocent-ou-piege-alimentaire-2024
+    - l-ascension-du-front-national-a-cogolin-2025
+    - la-face-cachee-des-petites-culottes-made-in-france-2024
+    - la-tour-eiffel-la-tour-de-tous-les-defis-2023
+    - le-marche-de-la-voiture-d-occasion-2024
+    - le-mystere-hezbollah-2007
+    - le-rugby-sport-d-engagement-et-de-solidarite-2024
+    - le-systeme-g-2024
+    - le-tgv-les-coulisses-d-une-revolution-ferroviaire-2024
+    - les-coulisses-des-marches-de-l-ete-2025
+    - les-dangers-du-fluor-2024
+    - les-reseaux-de-la-haine-2022
+    - les-ripoux-policiers-qui-derapent-2023
+    - les-secrets-d-une-vie-a-100-ans-okinawa-2024
+    - londres-une-capitale-sous-tension-2024
+    - magasins-de-sport-a-fond-la-concurrence-2024
+    - maternite-et-carriere-un-equilibre-impossible-2023
+    - mayotte-les-oublies-de-la-france-2024
+    - mayotte-une-vie-de-tous-les-defis-2025
+    - medecin-urgentiste-un-quotidien-hors-du-commun-2024
+    - michel-neyret-la-chute-d-un-grand-flic-2016
+    - paranormal-balade-dans-la-france-de-l-irrationnel-2024
+    - parents-justiciers-2024
+    - proglio-mestrallet-duel-au-sommet-du-capitalisme-2024
+    - quand-les-francais-ont-dit-non-a-l-europe-2023
+    - quand-les-ventes-aux-encheres-revelent-les-inegalites-2025
+    - secouristes-benevoles-2024
+    - tabous-secrets-et-confidences-la-face-cachee-de-la-maternite-2024
+    - trafic-de-drogue-a-marseille-2024
+    - yvan-colonna-l-histoire-secrete-2024
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — RMC Découverte (listage complet)
   works:
     - 100-jours-avec-les-depanneurs-de-l-autoroute-2026

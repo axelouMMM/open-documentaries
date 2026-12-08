@@ -1,0 +1,19 @@
+title: La tour Eiffel, la tour de tous les défis
+description: Avec l'historien Pascal Ory et des images 3D, les grandes étapes de la construction de la tour Eiffel.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ architecture, xixe-siecle ]
+tags: [ tour eiffel, pascal ory ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: zhBeGqhGyz8, durationSec: 2706 }
+    uploadedAt: 2023-10-06
+    views: 124949
+    likes: 737
+    status: disponible
+    checkedAt: 2026-12-08

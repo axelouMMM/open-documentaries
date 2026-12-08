@@ -1,0 +1,22 @@
+title: Au cœur des feux de Californie
+description: En janvier 2025, Los Angeles fait face à une vague d'incendies d'une ampleur dramatique, ravageant des quartiers entiers.
+format: unitaire
+approaches: [ immersion ]
+categories: [ catastrophes-naturelles, climat ]
+tags: [ incendies, los angeles, californie ]
+countries: []
+period:
+  start: 2025
+  end: 2025
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCwN9rWRNCARylvpRAvbbjxg
+    language: VF
+    videos:
+      - { id: ze34wOZGcpQ, durationSec: 3139 }
+    uploadedAt: 2025-01-19
+    views: 56760
+    likes: 444
+    status: disponible
+    checkedAt: 2026-12-08
