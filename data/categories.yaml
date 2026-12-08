@@ -516,6 +516,15 @@
                       label: { fr: Affaires criminelles — Outre-mer }
             - slug: affaires-criminelles-etats-unis
               label: { fr: Affaires américaines }
+              children:
+                - slug: affaires-criminelles-us-nord-est
+                  label: { fr: "Affaires américaines — Nord-Est (New York, Nouvelle-Angleterre…)" }
+                - slug: affaires-criminelles-us-sud
+                  label: { fr: "Affaires américaines — Sud (Texas, Floride, Louisiane…)" }
+                - slug: affaires-criminelles-us-midwest
+                  label: { fr: "Affaires américaines — Midwest (Chicago, Ohio, Michigan…)" }
+                - slug: affaires-criminelles-us-ouest
+                  label: { fr: "Affaires américaines — Ouest (Californie, Nevada, Arizona…)" }
             - slug: affaires-criminelles-belgique
               label: { fr: Affaires belges }
             - slug: affaires-criminelles-suisse
