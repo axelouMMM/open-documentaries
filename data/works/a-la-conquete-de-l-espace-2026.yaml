@@ -1,0 +1,19 @@
+title: À la conquête de l'espace
+description: "L'histoire de la conquête spatiale, de la rivalité de la guerre froide à la collaboration internationale : les missions et exploits scientifiques de l'ère spatiale."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale ]
+tags: [ science & vie, course à l'espace ]
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCjcb1y2tnESxL19A2OX_APA
+    language: VF
+    videos:
+      - { id: YnbbiFt_JGI, durationSec: 3113 }
+    uploadedAt: 2026-06-26
+    views: 50262
+    likes: 291
+    status: disponible
+    checkedAt: 2026-12-08

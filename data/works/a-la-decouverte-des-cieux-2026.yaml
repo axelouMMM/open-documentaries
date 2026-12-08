@@ -1,0 +1,19 @@
+title: À la découverte des cieux
+description: Au-delà du spectre visible, les télescopes livrent des observations révolutionnaires sur l'espace, le temps et les origines de l'univers proches du Big Bang.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ cosmologie ]
+tags: [ science & vie, télescopes, big bang ]
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCjcb1y2tnESxL19A2OX_APA
+    language: VF
+    videos:
+      - { id: GX0qktW8G78, durationSec: 3114 }
+    uploadedAt: 2026-07-17
+    views: 133616
+    likes: 705
+    status: disponible
+    checkedAt: 2026-12-08

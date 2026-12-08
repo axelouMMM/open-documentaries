@@ -235,6 +235,8 @@
           label: { fr: Justice & tribunaux }
         - slug: police-maintien-de-l-ordre
           label: { fr: Police & maintien de l'ordre }
+        - slug: violences-faites-aux-enfants
+          label: { fr: Violences faites aux enfants }
     - slug: politique
       label: { fr: Politique }
       children:

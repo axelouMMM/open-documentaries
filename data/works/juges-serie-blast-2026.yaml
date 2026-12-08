@@ -1,0 +1,24 @@
+title: Juges
+description: "Série documentaire en six épisodes à la rencontre de dix magistrats du Syndicat de la magistrature : devenir juge, convictions à l'épreuve, égalité devant la loi, indépendance, institution dévastée et menaces de l'IA et de l'autoritarisme sur la justice."
+format: serie
+approaches: [ portrait ]
+categories: [ justice-tribunaux ]
+tags: [ blast, magistrats, syndicat de la magistrature ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC__xRB5L4toU9yYawt_lIKg
+    language: VF
+    videos:
+      - { id: 4BUYwpweOUw, title: Pourquoi et comment devient-on juge, durationSec: 3300 }
+      - { id: 62xtToCWSss, title: "Être juge : les convictions à l'épreuve de la pratique", durationSec: 3825 }
+      - { id: 8ZGNxoQrzTc, title: Garantir l'égalité devant la loi et protéger les plus faibles, durationSec: 3164 }
+      - { id: XGOrHxhJ2nU, title: Comment rester indépendants et impartiaux, durationSec: 3500 }
+      - { id: vq6UTfOCJO0, title: Comment juger dans une institution dévastée ?, durationSec: 3254 }
+      - { id: mY4ZQUKafP8, title: "IA et autoritarisme : un avenir inquiétant pour la justice", durationSec: 3426 }
+    uploadedAt: 2026-08-08
+    views: 457209
+    likes: 8135
+    status: disponible
+    checkedAt: 2026-12-08

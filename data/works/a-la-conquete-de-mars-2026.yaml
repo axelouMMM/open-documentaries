@@ -1,0 +1,19 @@
+title: À la conquête de Mars
+description: "Elon Musk et d'autres voient en Mars notre prochaine demeure. La planète rouge représente un défi technologique pour la colonisation : est-elle à notre portée ?"
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale, systeme-solaire ]
+tags: [ science & vie, mars, colonisation spatiale ]
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCjcb1y2tnESxL19A2OX_APA
+    language: VF
+    videos:
+      - { id: XicrhfNsEfg, durationSec: 2998 }
+    uploadedAt: 2026-06-05
+    views: 181512
+    likes: 1266
+    status: disponible
+    checkedAt: 2026-12-08

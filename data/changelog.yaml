@@ -1,5 +1,24 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — BLAST, Science & Vie et Public Sénat
+  works:
+    - juges-serie-blast-2026
+    - enfants-sous-silence-en-finir-avec-les-violences-2026
+    - mon-pere-macron-et-moi-2026
+    - onlyfans-le-capitalisme-du-desir-et-de-la-solitude-2026
+    - agent-occident-portrait-d-un-faf-2026
+    - a-la-conquete-de-l-espace-2026
+    - a-la-conquete-de-la-lune-2026
+    - a-la-conquete-de-mars-2026
+    - a-la-decouverte-des-cieux-2026
+    - au-dela-des-asteroides-2026
+    - chasseurs-de-volcans-2025
+    - l-observatoire-de-paris-des-atomes-aux-etoiles-2017
+    - les-secrets-de-notre-systeme-solaire-2026
+    - demain-la-havane-2026
+    - seconde-chance-2026
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — TV5MONDE, Off Investigation et LCP
   works:
     - afrique-la-revolution-numerique-2026

@@ -1,0 +1,19 @@
+title: Chasseurs de volcans
+description: "Vincent et Bertrand, deux cousins auvergnats, partent à l'assaut des volcans de Java : Semeru, Bromo et Kawah Ijen. Seul le premier épisode est disponible gratuitement."
+format: serie
+approaches: [ immersion ]
+categories: [ volcans-seismes ]
+tags: [ science & vie, java, indonésie ]
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCjcb1y2tnESxL19A2OX_APA
+    language: VF
+    videos:
+      - { id: QzHMxUmmZWs, title: Java, durationSec: 3068 }
+    uploadedAt: 2025-11-11
+    views: 8333
+    likes: 123
+    status: disponible
+    checkedAt: 2026-12-08

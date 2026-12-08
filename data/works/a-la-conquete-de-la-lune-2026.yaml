@@ -1,0 +1,19 @@
+title: À la conquête de la Lune
+description: "Du premier pas de Neil Armstrong aux missions suivantes et aux ambitions futures : l'histoire de la conquête de la Lune."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale ]
+tags: [ science & vie, apollo, lune ]
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCjcb1y2tnESxL19A2OX_APA
+    language: VF
+    videos:
+      - { id: jPhjKonOMEM, durationSec: 3114 }
+    uploadedAt: 2026-04-10
+    views: 85033
+    likes: 431
+    status: disponible
+    checkedAt: 2026-12-08

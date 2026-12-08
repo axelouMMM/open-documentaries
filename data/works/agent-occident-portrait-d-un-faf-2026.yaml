@@ -1,0 +1,20 @@
+title: Agent Occident – Portrait d'un fasciste
+description: "Série documentaire sur le terroriste français Yves Guillou, alias Yves Guérin-Sérac : soldat des guerres coloniales françaises, barbouze et figure souterraine de la guerre froide. Six épisodes regroupés en deux vidéos."
+format: serie
+approaches: [ enquete, archives ]
+categories: [ extreme-droite, guerre-froide, terrorisme ]
+tags: [ blast, guérin-sérac, aginter presse, barbouzes ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC__xRB5L4toU9yYawt_lIKg
+    language: VF
+    videos:
+      - { id: mvSuxcBgt_M, title: Soldat des guerres coloniales françaises (épisodes 1 à 3), durationSec: 6513 }
+      - { id: B8L9OcKVPRg, title: Terroriste de la guerre froide occidentale (épisodes 4 à 6), durationSec: 10124 }
+    uploadedAt: 2026-08-21
+    views: 177812
+    likes: 2147
+    status: disponible
+    checkedAt: 2026-12-08
