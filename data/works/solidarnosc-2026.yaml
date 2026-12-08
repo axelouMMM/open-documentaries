@@ -1,0 +1,20 @@
+title: Solidarnosc
+description: Série documentaire sur le syndicat polonais Solidarnosc, de ses origines à la loi martiale puis à la démocratie imposée au régime de Jaruzelski (épisodes 3 et 4 disponibles ; l’épisode 1 est publié séparément).
+format: serie
+approaches: [ archives ]
+categories: [ guerre-froide, militantisme-activisme ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: EJ-qJBs9T3I, title: "Solidarnosc : le régime communiste écrase les ouvriers polonais (3/4)", durationSec: 2589 }
+      - { id: LsjuUqbsQP4, title: "Solidarnosc : les ouvriers polonais imposent la démocratie à Jaruzelski (4/4)", durationSec: 2465 }
+    uploadedAt: 2026-03-18
+    views: 8839
+    likes: 158
+    status: disponible
+    checkedAt: 2026-12-08

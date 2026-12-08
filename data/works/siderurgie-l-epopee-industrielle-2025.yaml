@@ -1,0 +1,20 @@
+title: Sidérurgie, l'épopée industrielle
+description: Documentaire en deux parties sur la sidérurgie européenne, de la révolution industrielle du XIXe siècle à son déclin.
+format: serie
+approaches: [ archives ]
+categories: [ revolution-industrielle, travail ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: Jlq4_WEFpwQ, title: "Sidérurgie : L’Épopée Industrielle Qui A Façonné l’Europe Moderne", durationSec: 3020 }
+      - { id: dSgXxhQbS48, title: "Sidérurgie : Grandeur, Déclin et Désillusion", durationSec: 3039 }
+    uploadedAt: 2025-03-01
+    views: 53342
+    likes: 691
+    status: disponible
+    checkedAt: 2026-12-08

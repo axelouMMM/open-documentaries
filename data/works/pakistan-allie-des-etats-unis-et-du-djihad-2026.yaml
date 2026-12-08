@@ -1,0 +1,20 @@
+title: Pakistan, allié des États-Unis et du djihad
+description: Documentaire en deux parties sur le double jeu du Pakistan, allié des États-Unis pendant la guerre froide et soutien des mouvements djihadistes, d'Al-Qaïda aux talibans.
+format: serie
+approaches: [ enquete ]
+categories: [ djihadisme, geopolitique ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: X9VZfTZYVoA, title: "Pakistan : comment un allié des États-Unis a façonné le djihad (1/2)", durationSec: 5428 }
+      - { id: 5C_vkS2GC54, title: "Pakistan : le double jeu avec Al-Qaïda et les talibans (2/2)", durationSec: 2972 }
+    uploadedAt: 2026-10-17
+    views: 138774
+    likes: 695
+    status: disponible
+    checkedAt: 2026-12-08

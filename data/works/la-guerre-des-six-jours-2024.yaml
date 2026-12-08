@@ -1,0 +1,20 @@
+title: La guerre des Six Jours
+description: Documentaire en deux parties sur la guerre de juin 1967, ses causes, la victoire d'Israël et la réorganisation du monde arabe qui s'ensuit.
+format: serie
+approaches: [ archives ]
+categories: [ conflit-israelo-palestinien, guerre-froide ]
+tags: []
+countries: []
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: xLeRRwZ86fw, title: "La Guerre des Six Jours : Un Conflit qui a Changé le Moyen-Orient", durationSec: 3078 }
+      - { id: T3WRgzmCKjs, title: "La Guerre Six Jours : Victoire d’Israël et Réorganisation du Monde Arabe", durationSec: 3082 }
+    uploadedAt: 2024-10-19
+    views: 414061
+    likes: 3552
+    status: disponible
+    checkedAt: 2026-12-08

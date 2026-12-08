@@ -162,11 +162,46 @@
   country: CA
   language: fr
   notes: officielle
-- id: UCTa1bPArjpvNMgSHAb_pflA
-  name: Public Sénat
+- id: UC85YiwWx6BC6SYR7wuMyG8A
+  name: SLICE Histoire
+  country: FR
+  language: fr
+  notes: officielle (distributeur)
+- id: UCQv64BhRo8Rit_3mz66-Fcg
+  name: SLICE Peuples
+  country: FR
+  language: fr
+  notes: officielle (distributeur)
+- id: UCKUzH7k6ImUjNStZJfz72Ng
+  name: SLICE Docus
+  country: FR
+  language: fr
+  notes: officielle (distributeur)
+- id: UCJgNMdfAExlU7MwHlET6XCw
+  name: France TV - ICI Paris Ile-de-France
   country: FR
   language: fr
   notes: officielle
+- id: UC_GxHrDkwwADSaAjmXxqtXA
+  name: France TV - ICI Auvergne-Rhône-Alpes
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCUo1RqYV8tGjV38sQ8S5p9A
+  name: HugoDécrypte - Grands formats
+  country: FR
+  language: fr
+  notes: indépendante
+- id: UCdnaDhU-LDQrIEEmSIfq0-Q
+  name: Mediapart
+  country: FR
+  language: fr
+  notes: indépendante
+- id: UC-0wSz-p4M32k0zH4llzp8A
+  name: Immersion ▸ reportages et documentaires
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits
 - id: UC6dMVNhZmJYFf7SPv1WLMuQ
   name: Nat Geo France
   country: FR

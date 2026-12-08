@@ -1,0 +1,28 @@
+title: "Alexandre le Grand : du roi de Macédoine au maître de l'Orient"
+description: "À 20 ans à peine, Alexandre, jeune roi de Macédoine, se lance dans l’une des plus grandes épopées de l’Histoire : unir l’Orient et l’Occident sous une seule bannière."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ antiquite, grece-antique ]
+tags: []
+countries: []
+zones: [ europe, asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: 1KXVvW6YPnM, durationSec: 2829 }
+    uploadedAt: 2025-07-28
+    views: 47951
+    likes: 444
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: eBQrdw0u7R0, durationSec: 2772 }
+    uploadedAt: 2024-08-28
+    views: 30594
+    likes: 290
+    status: disponible
+    checkedAt: 2026-12-08

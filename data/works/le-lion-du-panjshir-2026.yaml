@@ -1,0 +1,20 @@
+title: Le Lion du Panjshir
+description: Documentaire en deux parties sur le commandant Massoud, de sa résistance à l'Armée rouge à son image controversée de héros et de chef de guerre.
+format: serie
+approaches: [ portrait ]
+categories: [ guerre-en-afghanistan, guerre-froide ]
+tags: []
+countries: []
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: OK8jdDQFCDU, title: "Le Lion du Panjshir: Massoud tient tête à l’Armée rouge (1/2) I SLICE HISTOIRE", durationSec: 3094 }
+      - { id: 8_t8CEECW4g, title: "Le Lion du Panjshir: Massoud, héros ou chef de guerre? (2/2)", durationSec: 3091 }
+    uploadedAt: 2026-03-21
+    views: 41548
+    likes: 505
+    status: disponible
+    checkedAt: 2026-12-08

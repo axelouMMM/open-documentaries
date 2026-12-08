@@ -1,0 +1,28 @@
+title: "Ariane : odyssée et prouesse de l'aérospatiale française"
+description: Derrière chaque lancement d’Ariane se cache une course contre la montre, une opération à 500 millions d’euros où la moindre erreur est interdite. Dans l’enfer vert de la Guyane française, le Centre Spatial Guyanais orchestre les missions spatiales les plus spectaculaires d’Europe.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale ]
+tags: []
+countries: []
+zones: [ europe, espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: 5UL3ZoS_mas, durationSec: 3354 }
+    uploadedAt: 2025-05-17
+    views: 55971
+    likes: 568
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: qHYV56vyMVo, durationSec: 3372 }
+    uploadedAt: 2026-02-28
+    views: 8020
+    likes: 74
+    status: disponible
+    checkedAt: 2026-12-08

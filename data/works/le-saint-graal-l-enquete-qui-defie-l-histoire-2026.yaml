@@ -1,0 +1,28 @@
+title: "Le Saint Graal : l'enquête qui défie l'histoire depuis 2 000 ans"
+description: "Depuis près de deux mille ans, le Saint Graal fascine croyants, historiens et aventuriers. Calice du Christ, relique sacrée, symbole initiatique ou simple légende : son identité demeure l'un des plus grands mystères de l'Histoire."
+format: unitaire
+approaches: [ enquete ]
+categories: [ enigmes-historiques, christianisme ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: kGBp0CC21Wk, durationSec: 2835 }
+    uploadedAt: 2026-07-25
+    views: 66332
+    likes: 680
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCKUzH7k6ImUjNStZJfz72Ng
+    language: VF
+    videos:
+      - { id: DLIGA9VHxXA, durationSec: 2836 }
+    uploadedAt: 2026-06-15
+    views: 41344
+    likes: 447
+    status: disponible
+    checkedAt: 2026-12-08

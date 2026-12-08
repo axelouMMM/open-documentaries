@@ -1,0 +1,20 @@
+title: L'Europe en croisade
+description: "Documentaire en deux parties sur les croisades : l'Occident chrétien passe à l'offensive, puis affronte Saladin."
+format: serie
+approaches: [ archives ]
+categories: [ croisades ]
+tags: []
+countries: []
+zones: [ europe, moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: 9NvHalaEQnc, title: "L’Europe en Croisade : L’Occident Chrétien Passe à l’Offensive", durationSec: 3076 }
+      - { id: Chd8B0qbuOo, title: "L’Europe en Croisade: Saladin, un Leader Inébranlable Contre les Croisés", durationSec: 2985 }
+    uploadedAt: 2024-11-11
+    views: 92656
+    likes: 756
+    status: disponible
+    checkedAt: 2026-12-08

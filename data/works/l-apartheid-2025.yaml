@@ -1,0 +1,20 @@
+title: L'apartheid
+description: Documentaire en deux parties sur l'apartheid en Afrique du Sud, de ses origines et des premières résistances jusqu'au combat de Nelson Mandela et à la chute du régime.
+format: serie
+approaches: [ archives ]
+categories: [ racisme-discriminations, decolonisation ]
+tags: []
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC85YiwWx6BC6SYR7wuMyG8A
+    language: VF
+    videos:
+      - { id: 9jAn8kRjxbQ, title: Les Origines de l'Apartheid et les Premières Résistances, durationSec: 3623 }
+      - { id: 6cqVcs1FDCg, title: "Mandela vs l’Apartheid : La Chute des Tyrans Blancs", durationSec: 3516 }
+    uploadedAt: 2025-01-18
+    views: 391443
+    likes: 3965
+    status: disponible
+    checkedAt: 2026-12-08
