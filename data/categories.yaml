@@ -52,6 +52,19 @@
       children:
         - slug: volcans-seismes
           label: { fr: Volcans & séismes }
+          children:
+            - slug: volcans-de-france-et-d-outre-mer
+              label: { fr: Volcans de France & d'outre-mer }
+            - slug: volcans-d-europe
+              label: { fr: "Volcans d'Europe : Etna, Vésuve, Islande" }
+            - slug: volcans-d-asie-et-du-pacifique
+              label: { fr: Volcans d'Asie & du Pacifique }
+            - slug: volcans-des-ameriques
+              label: { fr: Volcans des Amériques }
+            - slug: volcanologues-et-surveillance
+              label: { fr: Volcanologues & surveillance des volcans }
+            - slug: grands-seismes-big-one
+              label: { fr: Grands séismes & « Big One » }
         - slug: tectonique-des-plaques
           label: { fr: Tectonique des plaques }
     - slug: meteorologie
@@ -1208,6 +1221,19 @@
           label: { fr: Renaturation & retour du sauvage }
         - slug: biodiversite
           label: { fr: Biodiversité }
+          children:
+            - slug: effondrement-du-vivant
+              label: { fr: Effondrement du vivant & extinctions }
+            - slug: especes-invasives
+              label: { fr: Espèces invasives }
+            - slug: parcs-et-reserves-naturelles
+              label: { fr: Parcs nationaux & réserves naturelles }
+            - slug: proteger-la-nature
+              label: { fr: "Protéger la nature : combats & solutions" }
+            - slug: terres-sauvages-du-monde
+              label: { fr: Terres sauvages du monde }
+            - slug: nature-pres-de-chez-nous
+              label: { fr: "Nature près de chez nous (France, jardins, sols)" }
     - slug: paysages-milieux
       label: { fr: Paysages & milieux naturels }
       children:
@@ -1234,8 +1260,28 @@
           label: { fr: Glaciers }
         - slug: lacs-rivieres
           label: { fr: Lacs & rivières }
+          children:
+            - slug: grands-fleuves-du-monde
+              label: { fr: Grands fleuves du monde }
+            - slug: fleuves-et-rivieres-de-france
+              label: { fr: Fleuves & rivières de France }
+            - slug: lacs-du-monde
+              label: { fr: Lacs }
+            - slug: vivre-au-fil-de-l-eau
+              label: { fr: "Vivre au fil de l'eau : bateliers & riverains" }
+            - slug: expeditions-fluviales
+              label: { fr: Expéditions & descentes de fleuves }
         - slug: forets
           label: { fr: Forêts }
+          children:
+            - slug: amazonie-forets-tropicales
+              label: { fr: Amazonie & forêts tropicales }
+            - slug: deforestation-trafic-de-bois
+              label: { fr: Déforestation & trafic de bois }
+            - slug: forets-francaises
+              label: { fr: Forêts françaises & leur avenir }
+            - slug: metiers-de-la-foret
+              label: { fr: Bûcherons & métiers de la forêt }
         - slug: littoraux-iles
           label: { fr: Littoraux & îles }
           children:
