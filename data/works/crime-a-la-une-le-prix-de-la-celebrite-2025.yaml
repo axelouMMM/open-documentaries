@@ -16,3 +16,11 @@ versions:
     views: 146793
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UCTUQzem15SOyU7nDWcTWMpA
+    language: VF
+    videos:
+      - { id: o-3b87BKXTk, durationSec: 2643 }
+    uploadedAt: 2025-07-23
+    views: 239990
+    status: disponible
+    checkedAt: 2026-12-08
