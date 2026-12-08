@@ -3,10 +3,44 @@
 Trouve de nouveaux documentaires sur les chaînes approuvées (`data/channels.yaml`).
 La curation reste humaine : le scanner mesure, Claude propose, le mainteneur valide.
 
-**Aucune clé, aucun compte, aucun cookie.** Uniquement [yt-dlp](https://github.com/yt-dlp/yt-dlp)
-(`winget install yt-dlp`), utilisé avec parcimonie.
+Deux sources, jamais de cookies :
 
-## La méthode : un entonnoir, du moins cher au plus cher
+- **API officielle YouTube (recommandée)** : une clé gratuite dans `.env`. 50 vidéos par
+  requête, 10 000 unités de quota gratuites par jour, aucun risque de blocage d'IP.
+- **yt-dlp (secours, sans clé)** : lent, voir plus bas.
+
+## Avec l'API officielle
+
+`npm run scan -- list` détecte la clé et fait listing **et** fiches en une passe :
+1 unité pour 50 vidéos listées + 1 unité pour 50 fiches, soit ≈ 0,04 unité par vidéo.
+Les 23 chaînes en entier (`--mode complet`) tiennent largement dans le quota du jour.
+
+| | API | yt-dlp |
+|---|---|---|
+| Vitesse | des milliers de vidéos par minute | ≈ 110 vidéos par heure |
+| Blocage d'IP | aucun (quota documenté, pause auto jusqu'à la remise à zéro) | réel |
+| Résolution | « hd » ou « sd » (hd = 720p et plus, convention non écrite dans la doc) | hauteur exacte |
+| Sous-titres manuels | « il y en a » seulement : confirmer avec `recheck` (yt-dlp) | liste exacte |
+| Lecture sur le site | `embeddable` | `playable_in_embed` |
+
+### Obtenir la clé (5 min, gratuit, une seule fois)
+
+Avec le **compte Google secondaire** dédié au projet, jamais le compte principal :
+
+1. Ouvrir <https://console.cloud.google.com/>, accepter les conditions, puis
+   *Sélectionner un projet* → *Nouveau projet* → nom « open-documentaries » → *Créer*.
+2. Menu ☰ → *API et services* → *Bibliothèque* → chercher « YouTube Data API v3 » → *Activer*.
+3. *API et services* → *Identifiants* → *+ Créer des identifiants* → *Clé API*.
+4. Sur la clé créée : *Modifier* → *Restrictions relatives aux API* → *Restreindre la clé*
+   → cocher seulement « YouTube Data API v3 » → *Enregistrer*.
+5. À la racine du dépôt : copier `.env.example` en `.env` et coller la clé après
+   `YOUTUBE_API_KEY=`. Le fichier `.env` n'est jamais versionné (il est dans `.gitignore`).
+
+Aucun moyen de paiement n'est demandé pour ce quota gratuit. Si le quota est épuisé,
+l'API refuse jusqu'au lendemain et le scanner se met en pause seul jusqu'à la remise
+à zéro (minuit heure du Pacifique).
+
+## Sans clé : yt-dlp, un entonnoir du moins cher au plus cher
 
 | Étape | Commande | Coût | Ce qu'on apprend |
 |---|---|---|---|

@@ -131,3 +131,24 @@ describe('countRequests (journal verbeux de yt-dlp)', () => {
     expect(countRequests(log)).toBe(4);
   });
 });
+
+describe('evaluate (champs issus de l’API officielle)', () => {
+  test('vidéo non intégrable : rejetée, le site l’intègre en iframe', () => {
+    expect(evaluate({ ...base, embeddable: false }, 'fr')).toEqual({ ok: false, reason: 'non intégrable' });
+  });
+  test('bloquée en France : rejetée', () => {
+    expect(evaluate({ ...base, blockedInFrance: true }, 'fr')).toEqual({ ok: false, reason: 'bloquée en France' });
+  });
+  test('hauteur inconnue : « hd » passe, « sd » est rejeté', () => {
+    expect(evaluate({ ...base, maxHeight: null, definition: 'hd' }, 'fr').ok).toBe(true);
+    expect(evaluate({ ...base, maxHeight: null, definition: 'sd' }, 'fr')).toEqual({ ok: false, reason: 'SD (< 720p)' });
+  });
+  test('ancien direct ou première : gardé mais signalé', () => {
+    expect(evaluate({ ...base, liveStatus: 'was_live_or_premiere' }, 'fr'))
+      .toEqual({ ok: true, language: 'VF', flags: ['ancien-direct-ou-premiere'] });
+  });
+  test('audio étranger, sous-titres inconnus : VOSTFR à vérifier', () => {
+    expect(evaluate({ ...base, language: 'en', audioLanguages: ['en'], manualSubtitles: null }, 'fr'))
+      .toEqual({ ok: true, language: 'VOSTFR', flags: ['sous-titres-a-verifier'] });
+  });
+});

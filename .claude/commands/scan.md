@@ -9,8 +9,12 @@ Lis d'abord `scanner/README.md` et respecte ses règles de sécurité à la lett
 Ne relance jamais une commande refusée pour cause de blocage, et ne modifie jamais
 `scanner/state/throttle.json` pour contourner un refroidissement. Parle en français.
 
-1. `npm run scan -- status`. S'il y a un blocage, dis-le et arrête-toi là.
-2. `npm run scan -- list` avec `--mode general`, `--mode nouveautes` ou `--channel <id>`.
+1. `npm run scan -- status`. Note la source (API si une clé est dans `.env`, sinon yt-dlp)
+   et les pauses en cours. Si la source utilisée est en pause, dis-le et arrête-toi là.
+   Ne lis jamais `.env` et n'affiche jamais la clé.
+2. `npm run scan -- list` avec `--mode general`, `--mode nouveautes`, `--mode complet`
+   (API seulement) ou `--channel <id>`. **Avec l'API, les fiches arrivent en même temps :
+   saute les étapes 3 et 4** (sauf `mark hors-sujet` des titres évidents avant `review`).
 3. `npm run scan -- pending` : lis tous les titres et marque `hors-sujet` ce qui n'est
    manifestement pas un documentaire (débat, plateau, entretien, magazine, téléréalité,
    conférence). Chaque titre écarté ici économise une requête. Si un même format revient

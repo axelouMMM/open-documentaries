@@ -1,6 +1,7 @@
 // Scanner open-documentaries. Usage : npm run scan -- <commande> [options]
 // Voir scanner/README.md pour le déroulé complet et les règles de sécurité.
-// Aucune clé, aucun compte, aucun cookie : uniquement yt-dlp, utilisé avec parcimonie.
+// Source principale : l'API officielle YouTube (clé gratuite dans .env, 50 vidéos par
+// requête). Sans clé : yt-dlp, utilisé avec parcimonie. Jamais de cookies.
 import { execFile } from 'node:child_process';
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -12,6 +13,7 @@ import { pickCandidates, type ListedVideo } from './lib/queue';
 import { blockedUntil, cooldownRemainingMs, isBlocked, pauseMs, type BlockState } from './lib/throttle';
 import { titleSkipReason, type TitleRules } from './lib/titles';
 import { countRequests } from './lib/ytdlp-log';
+import { ApiError, YouTubeApi } from './lib/youtube-api';
 
 const ROOT = join(import.meta.dirname, '..');
 const STATE = join(ROOT, 'scanner/state'); // versionné : décisions et blocage
@@ -32,7 +34,7 @@ interface Config {
 }
 type SeenStatus = 'hors-sujet' | 'doute' | 'attente';
 interface SeenEntry { s: SeenStatus; r: string; t: string; c: string; d: string }
-interface ThrottleState extends BlockState { lastDetailsRunEnd?: string }
+interface ThrottleState extends BlockState { lastDetailsRunEnd?: string; api?: BlockState }
 interface Listing { channels: Record<string, { listedAt: string; videos: ListedVideo[] }> }
 interface DetailsRecord extends VideoDetails {
   fetchedAt: string; views: number | null; likes: number | null; uploadDate: string | null;
@@ -45,6 +47,16 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const today = () => new Date().toISOString().slice(0, 10);
 mkdirSync(OUT, { recursive: true });
 mkdirSync(STATE, { recursive: true });
+
+// Clé d'API dans .env à la racine (jamais versionné) : YOUTUBE_API_KEY=…
+const ENV_FILE = join(ROOT, '.env');
+if (existsSync(ENV_FILE)) {
+  for (const line of readFileSync(ENV_FILE, 'utf8').split(/\r?\n/)) {
+    const m = /^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*?)\s*$/.exec(line);
+    if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2].replace(/^['"]|['"]$/g, '');
+  }
+}
+const API_KEY = process.env.YOUTUBE_API_KEY || '';
 
 function log(msg: string) {
   const line = `[${new Date().toISOString().slice(0, 19).replace('T', ' ')}] ${msg}`;
@@ -82,21 +94,34 @@ function ytdlp(args: string[], timeoutMs = 180_000): Promise<YtResult> {
 const detailsArgs = (id: string, extractorArgs = config.ytdlp.detailsExtractorArgs) =>
   ['-j', '--skip-download', '--no-playlist', '--extractor-args', extractorArgs, `https://www.youtube.com/watch?v=${id}`];
 
-/** Refuse de démarrer pendant un refroidissement. Renvoie false si bloqué. */
-function guard(): boolean {
-  const t = readJson<ThrottleState>(F.throttle, {});
+/** « scrape » : blocage d'IP côté yt-dlp. « api » : quota de l'API, indépendant. */
+type BlockKind = 'scrape' | 'api';
+
+/** Refuse de démarrer pendant une pause. Renvoie false si bloqué. */
+function guard(kind: BlockKind = 'scrape'): boolean {
+  const all = readJson<ThrottleState>(F.throttle, {});
+  const t: BlockState = kind === 'api' ? (all.api ?? {}) : all;
   const left = cooldownRemainingMs(t, new Date());
   if (left > 0) {
-    log(`REFUS : YouTube nous a limités (${t.reason ?? '429'}). Reprise possible après ${t.blockedUntil} (dans ${Math.ceil(left / 60_000)} min).`);
+    log(`REFUS (${kind}) : ${t.reason ?? '429'}. Reprise possible après ${t.blockedUntil} (dans ${Math.ceil(left / 60_000)} min).`);
     return false;
   }
   return true;
 }
 
-function trip(reason: string) {
+function trip(reason: string, hours = config.pacing.cooldownHours, kind: BlockKind = 'scrape') {
   const t = readJson<ThrottleState>(F.throttle, {});
-  writeJson(F.throttle, { ...t, blockedUntil: blockedUntil(new Date(), config.pacing.cooldownHours), reason });
-  log(`COUPE-CIRCUIT : ${reason}. Arrêt immédiat, refroidissement ${config.pacing.cooldownHours} h.`);
+  const block = { blockedUntil: blockedUntil(new Date(), hours), reason };
+  writeJson(F.throttle, kind === 'api' ? { ...t, api: block } : { ...t, ...block });
+  log(`COUPE-CIRCUIT (${kind}) : ${reason}. Arrêt immédiat, reprise dans ${hours.toFixed(1)} h.`);
+}
+
+/** Heures jusqu'à la remise à zéro du quota de l'API (minuit heure du Pacifique ≤ 09:00 UTC). */
+function hoursUntilQuotaReset(now = new Date()): number {
+  const next = new Date(now);
+  next.setUTCHours(9, 0, 0, 0);
+  if (next <= now) next.setUTCDate(next.getUTCDate() + 1);
+  return (next.getTime() - now.getTime()) / 3600_000;
 }
 
 /** Fiches en cache ; pour un même identifiant, la plus récente l'emporte. */
@@ -146,12 +171,51 @@ function errorRecord(v: ListedVideo, error: string): DetailsRecord {
 
 // ---------------------------------------------------------------- commandes
 
-/** Listing des chaînes : ≈ 1 requête pour 30 vidéos, avec titre et durée. */
+/**
+ * Voie rapide : API officielle. Liste + détails en une passe, 50 vidéos par requête
+ * (1 unité de quota chacune). Seules les vidéos inconnues sont détaillées.
+ */
+async function listViaApi(targets: typeof channels, depth: number, listing: Listing) {
+  const api = new YouTubeApi(API_KEY);
+  const known = knownIds();
+  let added = 0;
+  try {
+    for (const c of targets) {
+      const ids = await api.listUploads(c.id, depth);
+      const fresh = ids.filter((id) => !known.has(id));
+      const recs = await api.videos(fresh);
+      for (const r of recs) {
+        appendFileSync(F.details, JSON.stringify(r) + '\n');
+        known.add(r.id);
+      }
+      added += recs.length;
+      const merged = new Map((listing.channels[c.id]?.videos ?? []).map((v) => [v.id, v]));
+      for (const r of recs) merged.set(r.id, { id: r.id, channelId: c.id, title: r.title, duration: r.duration });
+      listing.channels[c.id] = { listedAt: new Date().toISOString(), videos: [...merged.values()] };
+      writeJson(F.listing, listing);
+      log(`API ${c.name} : ${ids.length} vidéos listées, ${recs.length} nouvelles fiches, ${recs.filter((r) => r.duration >= 2400).length} ≥ 40 min`);
+    }
+  } catch (e) {
+    if (!(e instanceof ApiError)) throw e;
+    if (['quotaExceeded', 'dailyLimitExceeded'].includes(e.reason)) trip(`API : ${e.reason}`, hoursUntilQuotaReset(), 'api');
+    else if (['rateLimitExceeded', 'userRateLimitExceeded'].includes(e.reason)) trip(`API : ${e.reason}`, 1, 'api');
+    else log(`ÉCHEC API : ${e.message} (clé invalide ou API non activée ? voir scanner/README.md)`);
+  } finally {
+    log(`API : ${added} fiches ajoutées, ${api.unitsUsed} unités de quota utilisées (sur 10 000 / jour)`);
+  }
+}
+
+/** Listing des chaînes. Avec clé : API (listing + fiches). Sans clé : yt-dlp, ≈ 1 requête pour 30 vidéos. */
 async function cmdList(opts: { channel?: string; depth: number; refreshHours: number }) {
-  if (!guard()) return;
   const listing = readJson<Listing>(F.listing, { channels: {} });
   const targets = opts.channel ? channels.filter((c) => c.id === opts.channel) : channels;
   if (targets.length === 0) return log(`Chaîne inconnue : ${opts.channel}`);
+  if (API_KEY) {
+    if (!guard('api')) return;
+    return listViaApi(targets, opts.depth, listing);
+  }
+  if (!guard()) return;
+  log("Pas de YOUTUBE_API_KEY dans .env : listing par yt-dlp (lent, voir scanner/README.md).");
   let first = true;
   let requests = 0;
   for (const c of targets) {
@@ -265,7 +329,7 @@ async function cmdProbe(id: string) {
     const rec = toRecord(JSON.parse(r.stdout), r.requests);
     rows.push({
       variante: name, requêtes: r.requests, hauteur: rec.maxHeight, audio: rec.audioLanguages.join(',') || '-',
-      'st manuels': rec.manualSubtitles.join(',') || '-', intégrable: rec.embeddable, direct: rec.liveStatus,
+      'st manuels': rec.manualSubtitles?.join(',') || '-', intégrable: rec.embeddable, direct: rec.liveStatus,
       'mise en ligne': rec.uploadDate ?? 'ABSENTE', vues: rec.views ?? 'absentes', description: rec.description ? 'oui' : 'ABSENTE',
     });
   }
@@ -283,7 +347,7 @@ async function cmdRecheck(ids: string[]) {
     if (!r.ok) { log(`erreur ${id} : ${r.stderr.slice(0, 120)}`); continue; }
     const rec = toRecord(JSON.parse(r.stdout), r.requests);
     appendFileSync(F.details, JSON.stringify(rec) + '\n');
-    log(`recheck ${id} : ${rec.maxHeight}p, audio ${rec.audioLanguages.join(',') || '?'}, sous-titres manuels ${rec.manualSubtitles.join(',') || 'aucun'} (${r.requests} requêtes)`);
+    log(`recheck ${id} : ${rec.maxHeight}p, audio ${rec.audioLanguages.join(',') || '?'}, sous-titres manuels ${rec.manualSubtitles?.join(',') || 'aucun'} (${r.requests} requêtes)`);
   }
 }
 
@@ -299,7 +363,7 @@ function cmdReview() {
     const lang = channels.find((c) => c.id === r.channelId)?.language ?? 'fr';
     const v = evaluate(r, lang);
     if (!v.ok) { bump(v.reason); continue; }
-    console.log(`## ${r.id} | ${channelName(r.channelId)} | ${Math.round(r.duration / 60)} min | ${r.maxHeight}p | ${v.language}${v.flags.length ? ' ⚠ ' + v.flags.join(',') : ''} | mis en ligne ${r.uploadDate ?? '?'}`);
+    console.log(`## ${r.id} | ${channelName(r.channelId)} | ${Math.round(r.duration / 60)} min | ${r.maxHeight !== null ? r.maxHeight + 'p' : (r.definition ?? '?')} | ${v.language}${v.flags.length ? ' ⚠ ' + v.flags.join(',') : ''} | mis en ligne ${r.uploadDate ?? '?'}`);
     console.log(r.title);
     console.log(r.description.replace(/https?:\S+/g, '').replace(/\s+/g, ' ').slice(0, 500) + '\n');
   }
@@ -325,7 +389,10 @@ function cmdStatus() {
   const listing = readJson<Listing>(F.listing, { channels: {} });
   const { picked, skippedByTitle } = pickCandidates(allListed(), { known: queueKnown(), rules: config.titles, max: Infinity });
   const perHour = Math.round(3600 / ((config.pacing.detailsPauseSec[0] + config.pacing.detailsPauseSec[1]) / 2 + 3));
-  console.log(left > 0 ? `⛔ bloqué jusqu'à ${t.blockedUntil} (${t.reason})` : '✓ pas de blocage en cours');
+  const apiLeft = cooldownRemainingMs(t.api ?? {}, new Date());
+  console.log(API_KEY ? "✓ clé d'API présente : « list » passe par l'API officielle" : "… pas de clé d'API dans .env : « list » passe par yt-dlp (lent)");
+  if (API_KEY) console.log(apiLeft > 0 ? `⛔ API en pause jusqu'à ${t.api?.blockedUntil} (${t.api?.reason})` : '✓ API : pas de pause');
+  console.log(left > 0 ? `⛔ yt-dlp bloqué jusqu'à ${t.blockedUntil} (${t.reason})` : '✓ yt-dlp : pas de blocage en cours');
   console.log(`dernière exécution details : ${t.lastDetailsRunEnd ?? 'jamais'}`);
   console.log(`chaînes listées : ${Object.keys(listing.channels).length}/${channels.length}`);
   console.log(`en attente de détails : ${picked.length} (+ ${skippedByTitle.length} écartées par titre) ≈ ${(picked.length / perHour).toFixed(1)} h au rythme actuel`);
@@ -340,6 +407,8 @@ function cmdStatus() {
 const MODES: Record<string, { depth: number; refreshHours: number }> = {
   general: { depth: 150, refreshHours: 20 },
   nouveautes: { depth: 30, refreshHours: 6 },
+  // Toutes les vidéos de chaque chaîne : raisonnable seulement avec l'API.
+  complet: { depth: 100_000, refreshHours: 20 },
 };
 
 const { positionals, values } = parseArgs({
@@ -369,5 +438,5 @@ switch (cmd) {
   case 'mark': cmdMark(rest[0], values.reason, rest.slice(1)); break;
   case 'status': cmdStatus(); break;
   default:
-    console.log('Commandes : status | list [--mode general|nouveautes] [--channel UC…] | pending | hd | details [--minutes 30] [--max N] | probe <id> | recheck <id…> | review | mark <hors-sujet|doute|attente> --reason "…" <id…>');
+    console.log('Commandes : status | list [--mode general|nouveautes|complet] [--channel UC…] | pending | hd | details [--minutes 30] [--max N] | probe <id> | recheck <id…> | review | mark <hors-sujet|doute|attente> --reason "…" <id…>');
 }
