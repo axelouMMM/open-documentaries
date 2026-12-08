@@ -549,6 +549,16 @@
       children:
         - slug: expatriation
           label: { fr: Expatriation }
+        - slug: refugies-exil
+          label: { fr: "Réfugiés, exil & demandeurs d'asile" }
+        - slug: migrants-clandestins-routes-de-l-exil
+          label: { fr: Migrants clandestins & routes de l'exil }
+        - slug: politiques-migratoires
+          label: { fr: Politiques migratoires & débats sur l'immigration }
+        - slug: immigration-et-diasporas-en-france
+          label: { fr: Immigration & diasporas en France }
+        - slug: mayotte
+          label: { fr: Mayotte }
     - slug: sous-cultures
       label: { fr: Sous-cultures & communautés }
     - slug: drogues-addictions
@@ -635,6 +645,24 @@
       children:
         - slug: djihadisme
           label: { fr: Djihadisme }
+        - slug: attentats-du-13-novembre
+          label: { fr: Attentats du 13 novembre 2015 }
+        - slug: attentats-en-france
+          label: { fr: Attentats en France }
+        - slug: annees-de-plomb-extreme-gauche
+          label: { fr: Années de plomb & terrorisme d'extrême gauche }
+        - slug: terrorisme-d-ultradroite
+          label: { fr: Terrorisme d'ultradroite & suprémacistes }
+        - slug: nationalismes-armes
+          label: { fr: "Nationalismes armés (Corse, Algérie, Guadeloupe…)" }
+        - slug: prises-d-otages-detournements
+          label: { fr: Prises d'otages & détournements }
+        - slug: antiterrorisme
+          label: { fr: "Antiterrorisme : forces spéciales, renseignement & déradicalisation" }
+        - slug: attentats-en-europe-et-dans-le-monde
+          label: { fr: Attentats en Europe & dans le monde }
+        - slug: assassinats-politiques
+          label: { fr: Assassinats politiques }
     - slug: femmes
       label: { fr: Femmes & féminisme }
       children:
