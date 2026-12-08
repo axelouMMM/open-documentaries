@@ -1,0 +1,19 @@
+title: "Mir : la station spatiale en péril"
+description: "À bord de la station Mir, une équipe d’astronautes fait face à une série d’incidents critiques : incendie, panne d’équipement et urgence vitale. Une mission extrême où chaque seconde peut décider de la survie."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ conquete-spatiale ]
+tags: []
+countries: []
+zones: [ espace ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ3uq_dgtGdfScO21KU08wg
+    language: VF
+    videos:
+      - { id: hu6VsgHrQYA, durationSec: 2644 }
+    uploadedAt: 2026-07-08
+    views: 8946
+    likes: 138
+    status: disponible
+    checkedAt: 2026-12-08

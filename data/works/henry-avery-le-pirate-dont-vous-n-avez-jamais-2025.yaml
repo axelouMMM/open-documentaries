@@ -1,0 +1,19 @@
+title: Henry Avery, le pirate dont vous n'avez jamais entendu parler
+description: Plongez dans l’histoire d’Henry Avery, le plus grand pirate de tous les temps, et suivez la quête moderne pour retrouver son trésor légendaire, estimé à plus de 100 millions de dollars.
+format: unitaire
+approaches: [ enquete ]
+categories: [ piraterie ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJ3uq_dgtGdfScO21KU08wg
+    language: VF
+    videos:
+      - { id: V24b9hU5CB4, durationSec: 2649 }
+    uploadedAt: 2025-12-07
+    views: 59118
+    likes: 767
+    status: disponible
+    checkedAt: 2026-12-08
