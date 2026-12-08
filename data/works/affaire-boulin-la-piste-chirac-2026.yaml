@@ -1,0 +1,22 @@
+title: "Affaire Boulin : la piste Chirac"
+description: Le 30 octobre 1979, le ministre du Travail Robert Boulin est retrouvé mort dans un étang des Yvelines. Avant toute enquête, les autorités martèlent la thèse du suicide. Contre-enquête sur une affaire d'État.
+format: unitaire
+approaches: [ enquete ]
+categories: [ affaires-criminelles, politique ]
+tags: [ off investigation, robert boulin, affaire d'état ]
+countries: [ FR ]
+period:
+  start: 1979
+  end: 1979
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCEFGCs68E9Vr5te5qZuJsbg
+    language: VF
+    videos:
+      - { id: 2phkLd1d-JA, durationSec: 5190 }
+    uploadedAt: 2026-01-10
+    views: 1719744
+    likes: 23961
+    status: disponible
+    checkedAt: 2026-12-08

@@ -161,6 +161,9 @@
               label: { fr: Guerre du Vietnam }
         - slug: guerres-coloniales
           label: { fr: Guerres coloniales }
+          children:
+            - slug: guerre-d-indochine
+              label: { fr: Guerre d'Indochine }
         - slug: espionnage
           label: { fr: Espionnage }
     - slug: archeologie
@@ -230,6 +233,8 @@
           label: { fr: Crime organisé & trafics }
         - slug: justice-tribunaux
           label: { fr: Justice & tribunaux }
+        - slug: police-maintien-de-l-ordre
+          label: { fr: Police & maintien de l'ordre }
     - slug: politique
       label: { fr: Politique }
       children:
@@ -311,6 +316,8 @@
       label: { fr: Services publics }
     - slug: loisirs-tourisme
       label: { fr: Loisirs & tourisme }
+    - slug: droits-humains
+      label: { fr: Droits humains & dissidence }
 
 - slug: economie
   label: { fr: Économie }

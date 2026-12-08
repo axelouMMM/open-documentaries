@@ -1,0 +1,19 @@
+title: Mille voisins
+description: Dans un arrondissement de Paris mêlant prolos et bobos, une tour de trente étages abrite mille voisins nés sur les cinq continents. Chronique d'une vie collective faite de compromis.
+format: unitaire
+approaches: [ immersion ]
+categories: [ logement ]
+tags: [ paris, tour, voisinage ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCHGFbA0KWBgf6gMbyUCZeCQ
+    language: VF
+    videos:
+      - { id: uYobrH_NJZo, durationSec: 3735 }
+    uploadedAt: 2026-11-14
+    views: 5777
+    likes: 55
+    status: disponible
+    checkedAt: 2026-12-08

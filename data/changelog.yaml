@@ -1,5 +1,37 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — TV5MONDE, Off Investigation et LCP
+  works:
+    - afrique-la-revolution-numerique-2026
+    - destination-francophonie-2026
+    - dans-les-coulisses-des-ventes-aux-encheres-2026
+    - ecole-des-xv-le-rugby-pour-reprendre-confiance-2026
+    - en-boucle-une-histoire-de-la-desinformation-2026
+    - france-cambodge-si-loin-si-proche-2026
+    - nouveaux-influenceurs-quand-le-savoir-devient-viral-2026
+    - 17-octobre-au-coeur-des-emeutes-2026
+    - affaire-boulin-la-piste-chirac-2026
+    - baylet-notable-pedocriminel-2026
+    - caf-impots-prefectures-pourquoi-l-etat-ne-vous-repond-plus-2026
+    - epstein-histoire-secrete-d-un-kompromat-mondial-2026
+    - hanouna-show-intox-et-culture-du-viol-2025
+    - indigenes-2-0-la-jeunesse-autochtone-sur-les-reseaux-2026
+    - l-elysee-ne-rigole-plus-2026
+    - macron-tv-france-televisions-au-garde-a-vous-2026
+    - sainte-soline-autopsie-d-un-mensonge-d-etat-2026
+    - violences-sexuelles-en-macronie-2026
+    - enrico-mattei-le-rebelle-du-petrole-2026
+    - femmes-du-peche-2026
+    - giorgia-meloni-le-nouveau-visage-de-l-europe-2026
+    - gisele-pelicot-sa-fille-temoigne-2026
+    - l-art-de-perdre-en-politique-2026
+    - l-ia-mon-confident-mortel-2026
+    - la-communale-2026
+    - la-derniere-bobine-schoendoerffer-dien-bien-phu-2026
+    - liu-xiaobo-l-homme-qui-a-defie-pekin-2026
+    - mille-voisins-2026
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — France Télévisions et Sur le front
   works:
     - affaire-lola-le-vrai-visage-de-dahbia-benkired-2026

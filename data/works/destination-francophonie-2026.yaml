@@ -1,0 +1,25 @@
+title: Destination Francophonie
+description: "Série de voyages à travers la francophonie et au-delà : Danemark, Togo, France, Nouvelle-Écosse, Cambodge, Gaspésie au Québec, Bosnie-Herzégovine. Paysages, patrimoine, traditions et histoire de la langue française."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ voyages, paysages-milieux ]
+tags: [ francophonie, tv5monde, voyage ]
+countries: []
+zones: [ europe, afrique, amerique-du-nord, asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCJsZHPR1jqKu-soDmKNMBFg
+    language: VF
+    videos:
+      - { id: AaIPk3_eFMw, title: Togo, durationSec: 3251 }
+      - { id: _heceCVXDv4, title: Danemark, durationSec: 3074 }
+      - { id: BiR0ag48p4E, title: France, durationSec: 3205 }
+      - { id: bbCDoTz-N9c, title: Nouvelle-Écosse, durationSec: 3204 }
+      - { id: HfMttfSDMGU, title: Cambodge, durationSec: 5278 }
+      - { id: VxSU8o2zxPE, title: Gaspésie, durationSec: 3013 }
+      - { id: nNHobdsgiFw, title: Bosnie-Herzégovine, durationSec: 3102 }
+    uploadedAt: 2026-10-18
+    views: 141955
+    likes: 1097
+    status: disponible
+    checkedAt: 2026-12-08

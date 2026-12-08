@@ -1,0 +1,19 @@
+title: "Macron.tv : France Télévisions au garde-à-vous"
+description: "Coupes budgétaires, pression sur les magazines d'investigation, suppression de la redevance, fusion forcée : enquête sur les relations entre Emmanuel Macron et France Télévisions."
+format: unitaire
+approaches: [ enquete ]
+categories: [ medias-information, politique ]
+tags: [ off investigation, france télévisions, audiovisuel public ]
+countries: [ FR ]
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCEFGCs68E9Vr5te5qZuJsbg
+    language: VF
+    videos:
+      - { id: UyyVsMHGsZ4, durationSec: 4274 }
+    uploadedAt: 2026-04-12
+    views: 681016
+    likes: 15934
+    status: disponible
+    checkedAt: 2026-12-08
