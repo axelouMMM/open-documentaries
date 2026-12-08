@@ -8,6 +8,15 @@ countries: []
 zones: [ europe ]
 addedAt: 2026-12-08
 versions:
+  - channel: UC0NaFWYWjGCFk9jPk5H2PPg
+    language: VF
+    videos:
+      - { id: wEhBWdL_AQ8, durationSec: 3384 }
+    uploadedAt: 2024-05-05
+    views: 46409
+    likes: 489
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UC-0wSz-p4M32k0zH4llzp8A
     language: VF
     videos:

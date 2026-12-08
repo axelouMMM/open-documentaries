@@ -8,6 +8,15 @@ countries: []
 zones: [ amerique-du-nord ]
 addedAt: 2026-12-08
 versions:
+  - channel: UC0NaFWYWjGCFk9jPk5H2PPg
+    language: VF
+    videos:
+      - { id: ry1c231ql2A, durationSec: 3123 }
+    uploadedAt: 2026-07-24
+    views: 3569
+    likes: 69
+    status: disponible
+    checkedAt: 2026-12-08
   - channel: UC-0wSz-p4M32k0zH4llzp8A
     language: VF
     videos:

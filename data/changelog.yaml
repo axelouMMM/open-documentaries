@@ -1,6 +1,79 @@
 - date: 2026-12-08
   type: scan
-  text: "Ajout de 64 œuvres : reportages société (Marqué) et documentaires d'histoire (Batailles de France, Military Machine)"
+  text: Ajout de 69 reportages société (A DECOUVERT) ; compilations et montages concurrents en doute
+  works:
+    - galeries-lafayette-printemps-les-grands-magasins-prives-de-touristes-2026
+    - ephemera-ces-restaurants-immersifs-valent-ils-le-coup-2026
+    - dans-les-coulisses-des-bouchons-lyonnais-2026
+    - dakar-les-influenceurs-qui-vivent-de-leur-image-2026
+    - voitures-electriques-d-occasion-le-bon-filon-pour-economiser-2026
+    - poules-de-compagnie-ils-changent-leur-facon-de-consommer-2025
+    - restaurants-a-volonte-manger-sans-limite-mais-a-quel-2025
+    - miss-france-dans-les-coulisses-des-concours-regionaux-des-2026
+    - collection-pinault-un-musee-de-160-millions-d-euros-2025
+    - influenceuses-sportives-leur-corps-leur-rapporte-gros-2025
+    - marques-distributeurs-la-copie-vaut-elle-l-original-2025
+    - blogueurs-voyageurs-ils-font-le-tour-du-monde-gratuitement-2025
+    - agences-matrimoniales-love-rooms-combien-coute-la-recherche-de-2026
+    - black-friday-la-verite-derriere-les-reductions-2025
+    - guinguettes-les-secrets-d-un-business-qui-fait-carton-2025
+    - institut-francais-de-la-mode-de-l-ecole-a-2025
+    - les-coulisses-du-business-des-appareils-reconditionnes-2025
+    - abidjan-dans-les-coulisses-de-la-loterie-nationale-2026
+    - lingerie-francaise-ce-que-vous-ne-voyez-pas-2026
+    - dans-les-coulisses-des-epiceries-de-luxe-ce-que-2025
+    - chateau-de-caumont-un-monument-historique-qui-coute-une-2026
+    - ces-familles-vivent-dans-des-camping-cars-geants-pour-2026
+    - black-friday-les-secrets-pour-trouver-les-meilleurs-prix-2026
+    - marie-blachere-feuillette-les-secrets-des-boulangeries-low-cost-2026
+    - les-derives-du-marche-du-luxe-pour-animaux-de-2025
+    - cyril-attrazic-un-empire-de-restaurants-grace-au-boeuf-2026
+    - concours-lepine-ils-tentent-leur-chance-au-concours-d-2026
+    - vendee-comment-les-campings-font-face-a-la-concurrence-2025
+    - abidjan-les-familles-face-au-budget-de-la-rentree-2026
+    - la-face-cachee-du-salon-de-l-agriculture-2026
+    - afrique-du-sud-la-passion-des-voitures-de-luxe-2026
+    - ces-francais-passent-leurs-vieux-jours-en-tunisie-2026
+    - aides-publiques-a-la-renovation-ils-se-sont-tout-2026
+    - ghana-ceux-qui-vivent-du-marche-de-la-seconde-2026
+    - yuka-une-application-toujours-fiable-2026
+    - le-business-douteux-des-medecines-douces-2026
+    - abidjan-les-secrets-d-une-influenceuse-star-de-tiktok-2026
+    - saucisson-que-valent-vraiment-les-stars-des-grandes-surfaces-2026
+    - mariage-pas-cher-leurs-solutions-apres-le-confinement-2026
+    - ces-artisans-d-art-qui-sauvent-le-patrimoine-francais-2026
+    - sofitel-cotonou-la-reference-de-l-hotellerie-de-luxe-2026
+    - new-york-ces-boutiques-qui-innovent-face-a-l-2026
+    - cote-d-ivoire-le-business-du-credit-auto-2026
+    - confinement-la-grande-distribution-en-difficulte-2026
+    - fdj-les-secrets-de-la-francaise-des-jeux-2025
+    - comment-la-redoute-a-reconquis-des-millions-de-clients-2025
+    - bouillons-parisiens-bon-plan-ou-arnaque-2026
+    - le-fait-maison-pour-reduire-les-depenses-2025
+    - batch-cooking-ces-familles-n-achetent-plus-que-le-2026
+    - controles-sanitaires-ce-que-les-commercants-ne-veulent-pas-2026
+    - soldes-quels-sont-les-bons-plans-2026
+    - daunat-sodebo-paul-que-valent-vraiment-leurs-sandwichs-2026
+    - porc-industriel-que-mange-t-on-vraiment-2026
+    - harry-potter-ces-fans-n-ont-aucune-limite-d-2026
+    - banane-plantain-le-business-qui-cartonne-en-cote-d-2026
+    - mieux-manger-moins-depenser-ils-ont-trouve-la-solution-2025
+    - stokomani-ces-familles-misent-sur-le-destockage-2026
+    - ils-economisent-une-fortune-en-fabriquant-leurs-propres-meubles-2026
+    - gaspillage-alimentaire-changer-ses-habitudes-pour-economiser-2025
+    - camping-de-barcares-un-parc-d-attraction-pour-halloween-2026
+    - lego-immersion-dans-les-usines-du-leader-du-jouet-2026
+    - cote-d-ivoire-comment-est-produit-le-cafe-bio-2026
+    - halles-de-lyon-ces-commercants-vendent-des-produits-a-2025
+    - ces-heritiers-qui-reprennent-l-affaire-familiale-2026
+    - tutos-ils-economisent-une-fortune-en-renovant-eux-memes-2025
+    - salles-de-sport-low-cost-ce-qu-on-ne-2025
+    - sosies-de-stars-il-touche-10-000-euros-par-2025
+    - naturopathes-ces-praticiens-sans-diplome-qui-vendent-du-reve-2025
+    - poulet-que-cache-vraiment-la-star-de-nos-assiettes-2026
+- date: 2026-12-08
+  type: scan
+  text: "Ajout de 63 œuvres : reportages société (Marqué) et documentaires d'histoire (Batailles de France, Military Machine)"
   works:
     - azincourt-comment-la-defaite-a-prepare-la-victoire-2026
     - napoleon-bonaparte-la-campagne-de-france-1814-2021
@@ -40,7 +113,6 @@
     - las-vegas-ils-ont-tout-plaque-pour-vivre-le-2026
     - ils-transforment-et-revendent-plus-cher-2025
     - inflation-les-francais-misent-tout-sur-la-braderie-de-2026
-    - inflation-des-pates-arnaque-ou-realite-2025
     - la-chine-fait-trembler-le-commerce-francais-2025
     - la-demesure-totale-des-ultra-riches-du-qatar-2026
     - la-face-cachee-de-sephora-2026
@@ -6646,7 +6718,6 @@
     - vente-aux-encheres-il-doit-ecouler-14-millions-de-2024
     - ventes-a-domicile-un-secteur-qui-cartonne-2023
     - ventes-aux-encheres-art-business-et-patrimoine-2022
-    - ventes-aux-encheres-leur-incroyable-succes-face-a-la-2023
     - vents-violents-mer-dechainee-inondations-quand-les-tempetes-ravagent-2025
     - veronique-sanson-libre-et-tourmentee-2025
     - veterinaires-tres-speciaux-au-coeur-de-l-urgence-2015

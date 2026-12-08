@@ -1084,6 +1084,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "-9lt8NJfhDw": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Boulangeries low-cost : bon plan ou arnaque ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "-AgCJ6C3c7E": {
   "s": "hors-sujet",
   "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
@@ -1145,6 +1152,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Buffets à volonté : le succès fou des menus à moins de 20 € | 66 MINUTES | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "-cdEZB68QII": {
+  "s": "doute",
+  "r": "titre et description ne correspondent pas (titre racoleur réattribué) : contenu à vérifier",
+  "t": "Héritage familial : un cadeau devenu fardeau",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "-cGDiwblLI4": {
@@ -3240,6 +3254,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "1jpt8PCCCC4": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Bonnes affaires ou baratin ? Les secrets des camelots",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "1jt06lX-lTA": {
   "s": "attente",
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
@@ -3966,6 +3987,13 @@
   "r": "compilation ou assemblage de sujets sans lien (ou durée très longue)",
   "t": "Racines : Une Famille Française Entre Résistance, Algérie et Mai 68 | Documentaire Y2",
   "c": "UCeLnsoEsuM4rWzzCU9RIlPQ",
+  "d": "2026-12-08"
+ },
+ "2ewOoM6yzjk": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Appareils sauvés de la casse : une seconde vie à petit prix",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "2eYgpw1HBIY": {
@@ -5508,6 +5536,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "4KPFzTC-Eao": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Touristes par milliers, moins de logements : la face cachée d’Airbnb",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "4kQlHQZ198E": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -5765,6 +5800,13 @@
   "r": "description vide",
   "t": "Les coulisses des plages de Rio",
   "c": "UC6cv9H4UkMmZuSF7xhozUxw",
+  "d": "2026-12-08"
+ },
+ "4tMgDFsHd5s": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Aldi : ce qu'on ne vous a jamais dit",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "4tyBdSRkmyQ": {
@@ -10177,6 +10219,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "9xZB3_FW4Ik": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Ils vivent de la seconde main : les secrets des super vendeurs",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "9xZyFRSr2xo": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -10315,6 +10364,13 @@
   "r": "version podcast d'un épisode déjà retenu (même enquête)",
   "t": "La loi de Denis Manechez - Faites Entrer l'Accusé Podcast",
   "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
+ "A1EmtS8KxUU": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Arnaque ou bon plan ? Ce qu'on ne vous dit pas sur Normal",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "A2H4cp7hHRA": {
@@ -10469,6 +10525,13 @@
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
   "t": "A Bon Entendeur | Informatique : comment choisir son ordinateur portable ?",
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
+  "d": "2026-12-08"
+ },
+ "a8NvFGJgrS4": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Zoo de Thoiry : bonne expérience ou arnaque ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "A8r2q2UCwMQ": {
@@ -10903,6 +10966,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Fabien Roussel propose un prêt bonifié à taux négatif de 200 milliards d'euros pour les entreprises",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "AFzGSTrB0dQ": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Le secret des ventes aux enchères de la douane",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "ag6HbCquJBU": {
@@ -12088,6 +12158,13 @@
   "c": "UC7DHcyYJpGiSO0NIE7w_Eug",
   "d": "2026-12-08"
  },
+ "b7CaSMSVojM": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Buffet à volonté : manger moins cher, mais à quel prix ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "B7IQzXO5HGs": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -12100,6 +12177,13 @@
   "r": "compilation de plusieurs reportages (ou durée très longue)",
   "t": "Le rêve Américain, c'est ça ! (Compilation)",
   "c": "UC7DHcyYJpGiSO0NIE7w_Eug",
+  "d": "2026-12-08"
+ },
+ "b83l0pMvf9c": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Faut-il payer pour offrir une meilleure éducation à ses enfants ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "b86I_3FXG_4": {
@@ -13124,6 +13208,13 @@
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
   "d": "2026-12-08"
  },
+ "bS1e0slj97g": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Voyager low cost : les secrets des prix cassés",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "Bs4eLCPMk8M": {
   "s": "doute",
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
@@ -13451,6 +13542,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Iran : les États-Unis vont-ils entrer en guerre ?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "ByrnVgZABeE": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Derrière les jackpots : la face cachée des jeux d’argent en France",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "bytBNa_EgsQ": {
@@ -15245,6 +15343,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "cYbCImWX1Kk": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Bien-être : le business à plusieurs millions des ces influenceurs",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "cYCGiM1ajvo": {
   "s": "doute",
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
@@ -16580,6 +16685,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "La faillite des Forges de Clabecq qui a secoué la Belgique - L'Histoire continue",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "DtZChkSBZE4": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Leboncoin : les coulisses de la plus grande brocante en ligne",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "Du1SZXO_EL0": {
@@ -18010,6 +18122,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "Ep40OodXw6k": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Coulisses : Ces grandes surfaces contre l'envolée des prix",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "ep5tyNR0fqA": {
   "s": "doute",
   "r": "docu-réalité (pêche au crabe, survie au Yukon) : téléréalité plutôt que documentaire, à valider",
@@ -18036,6 +18155,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "1ère table ronde Averroès 2017",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "eqaib1YqCNE": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Cette chasseuse de promos économise une fortune chaque mois",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "eqeGDRcPcfk": {
@@ -18603,6 +18729,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Russie : Comment Poutine profite du conflit au Proche-Orient",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "f2B3ktZfdiA": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Au cœur du business XXL du marché de Rungis",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "f2Iq7BKrBq8": {
@@ -19634,6 +19767,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "fOVIOTA2-lU": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Enchères : ces acheteurs font fortune avec de bonnes affaires !",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "FoXHtBPwjgk": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -19681,6 +19821,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Rentrée politique : le chaos, saison 2",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "FpnZA3D7nlQ": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Noël à prix discount : les bons plans du Black Friday",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "FpSYiGLsf5E": {
@@ -19786,6 +19933,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Santé des présidents : le grand secret",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "fQUIQcXpDlc": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "À Tersac, les élèves suivent une scolarité très stricte",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "fQUzRJNICAM": {
@@ -20528,6 +20682,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Victoire Jasmin évoque la situation sanitaire \"compliquée\" en Guadeloupe - Questions aux sénateurs",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "G6S0IHuKdeg": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Immersion dans le quotidien de ces influenceurs d'Afrique",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "G6TtF4tp4yw": {
@@ -21881,6 +22042,13 @@
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
   "d": "2026-12-08"
  },
+ "h_9pVQROfkE": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Les secrets des chineurs pour faire de bonnes affaires à la brocante",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "h_Djr7wcPGs": {
   "s": "hors-sujet",
   "r": "jeu télévisé ou live (Le Bigdil, Twitch), pas un documentaire",
@@ -22250,6 +22418,13 @@
   "r": "compilation de plusieurs épisodes",
   "t": "Faites Entrer l'Accusé : Crimes en famille",
   "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
+ "h8VOyIJ1gYo": {
+  "s": "doute",
+  "r": "titre et description ne correspondent pas (titre racoleur réattribué) : contenu à vérifier",
+  "t": "Face à la précarité ces Français obligés de se débrouiller seuls",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "H9J1yHVCP9Y": {
@@ -22987,6 +23162,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "hMRRq6qr3Is": {
+  "s": "doute",
+  "r": "compilation humoristique, pas un reportage",
+  "t": "Vinted : vraiment le roi de la seconde main ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "hN9Ieaj7I4U": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -23216,6 +23398,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Les questions d'actualité au gouvernement du 24 mars 2021",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "hSPPfVr7oe0": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Decathlon : comment l'enseigne diminue ses prix ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "HsQXQ198ci0": {
@@ -25064,6 +25253,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "LIMITES ET DÉBOUCHÉS DE L’ÉCOLOGIE POLITIQUE EN 2023",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "ivGrUOYZGCo": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Fémi : le succès fou de l'homme qui fait danser le MONDE",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "ivGw2mVix5g": {
@@ -27110,6 +27306,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "k2tUXScH7Yk": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Halloween : les secrets de l'ambiance spectaculaire du Parc Astérix",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "K2UBv8chRHE": {
   "s": "attente",
   "r": "magazine d'immersion (Flic Story, Alerte Secours, Enquête prioritaire, Guerre des voisins…) : nombreuses remises en ligne sous des titres différents, dédoublonnage à faire avant ajout",
@@ -27752,6 +27955,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Guerre en Ukraine : \"C'est une guerre du XXème siècle\"",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "kIJXL74B1cc": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Ils ont dépensé une fortune pour Noël mais n’ont plus rien",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "kIVuz9NGQXY": {
@@ -29007,6 +29217,13 @@
   "c": "UCzyN_JSs95aDgDFrfOxagEw",
   "d": "2026-12-08"
  },
+ "L509kk7RAFg": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Déstockeurs alimentaires : manger moins cher mais sans risque ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "l5dhVfYPv_I": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -29943,6 +30160,13 @@
   "r": "compilation d'archives sans sujet unique",
   "t": "La Nuit des archives (2019)",
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
+  "d": "2026-12-08"
+ },
+ "LpXW3Vo05ec": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Emmaüs : le vide grenier géant des petits prix",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "lq0pTJlmObk": {
@@ -31205,6 +31429,13 @@
   "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
+ "MjfYMI8fHCM": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Dynamo Cycling : la nouvelle tendance fitness",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "MjgVN2x1fCo": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -31933,6 +32164,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "My-_GDxxh0Q": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Vendeurs à domicile : ils transforment votre salon en boutique",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "mY67knsq-4M": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -32423,6 +32661,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "nBIed5nfijc": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Véritable gagnant de la crise anti-inflation ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "NbMgmClcB-8": {
   "s": "hors-sujet",
   "r": "doublon",
@@ -32589,6 +32834,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Ukraine et Soudan : les violences sexuelles comme arme de guerre",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "nDypFRVFugU": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Jeûner pour mincir : miracle ou arnaque ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "NdzG8gP_CWk": {
@@ -33821,6 +34073,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "Trappes : « L’extrême droite a donné la direction et tout le monde s’est mis en ordre de marche »",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "NYO7h2-Y28k": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Foire de Paris : comment ils vous font craquer",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "NytSCyJODFs": {
@@ -36693,6 +36952,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "pnugWy6hHtY": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Shopping de luxe : le quotidien des ultras riches du Qatar",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "PnzNVOPEmfg": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -36894,6 +37160,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Israël : Une guerre urbaine sous pression de ses alliés",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "PRpdydxf328": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Ils ont trouvé les meilleurs spots pour fêter Halloween",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "Prs5Jy-LoFc": {
@@ -37552,6 +37825,13 @@
   "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
   "t": "Départementales 2021 en Essonne : le Grand Débat des candidats avant le 1er tour",
   "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "q3GGYEgEIHc": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Camelots : le quotidien des rois de la vente",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "Q3VSHusSMWA": {
@@ -38231,6 +38511,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Pierre-Jean Verzelen, invité de Sénat stream - Questions aux sénateurs (19/02/2021)",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "qi6GkptdM8I": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Les coulisses des Bouillons : la recette du low-cost gourmand",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "QJ1rAXvkGHU": {
@@ -39451,6 +39738,13 @@
   "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
+ "Rb0tTWJed2c": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Supermarchés : les stratégies secrètes pour casser les prix",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "rbGga2ZZabs": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -39792,6 +40086,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Taxe carbone : bonne idée ou usine à gaz ?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "rHADG2-gZxU": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Buffalo Grill : que cache le restaurant préféré des français ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "rHdL_1j9DQM": {
@@ -41397,6 +41698,13 @@
   "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
   "d": "2026-12-08"
  },
+ "SenmQbbJACA": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Noël : ils sont prêts à se ruiner pour décorer leur maison",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "SeOWqjYJSpE": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -42895,6 +43203,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "t8afrtumSkY": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Black Friday : vraiment la semaine des bonnes affaires ?",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "T8PLuMKapiE": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -44239,6 +44554,13 @@
   "c": "UCJ3uq_dgtGdfScO21KU08wg",
   "d": "2026-12-08"
  },
+ "Tzk9OFf7yLU": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "L’école de Napoléon : l’une des plus secrètes de France",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "tZSq5zuDDG8": {
   "s": "doute",
   "r": "paranormal, cryptozoologie ou pseudo-archéologie (Bigfoot, triangle de l'Alaska, Atlantide, fantômes, extraterrestres)",
@@ -45422,6 +45744,13 @@
   "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
+ "UqGHsKaq_iE": {
+  "s": "doute",
+  "r": "autre montage d'un reportage déjà au catalogue (durée différente) : à vérifier avant fusion",
+  "t": "Lille : immersion au cœur du plus grand marché populaire",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "uQuUWlqO1JA": {
   "s": "hors-sujet",
   "r": "débat, entretien ou émission spéciale en direct",
@@ -45623,6 +45952,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Ingérences étrangères : audition de Michel Sapin, ancien ministre - 5/04/2023",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "UV7eGt02Wv8": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Touristes, inflation, rayons vides : l'été sous pression des hypermarchés",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "uvGeg952sRQ": {
@@ -51232,6 +51568,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "y-cZrAVH3ew": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Ces familles dépensent une fortune pour l’avenir de leurs enfants",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "Y-GuT4K2gAw": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -51426,6 +51769,13 @@
   "r": "doublon",
   "t": "Pourquoi il ne faut pas manquer les paysages du pays catalan ! | Documentaire | France TV",
   "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
+ "y8ShWiQKmlg": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Le business des produits et contrefaçons chinois",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "y8YTKSj-j7Y": {
@@ -51664,6 +52014,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Russie : L'extrême droite française dans la main de Poutine ?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "ydRYz_AS60A": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Made In China : la vérité derrière les produits",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "YE_9o6k9kcU": {
@@ -52009,6 +52366,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "YlSrcbCuOg4": {
+  "s": "doute",
+  "r": "sujet douteux (méthode présentée pour deviner les numéros du loto)",
+  "t": "Il a trouvé une astuce pour deviner les chiffres du loto",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "YM_bIkeb2Zg": {
   "s": "hors-sujet",
   "r": "débat ou émission en plateau",
@@ -52231,6 +52595,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "« Je ne suis pas venue chercher un pardon, je suis venue proposer de gérer notre douleur ensemble »",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "YqV9xcqXWwA": {
+  "s": "attente",
+  "r": "description quasi vide : contenu impossible à vérifier",
+  "t": "Ils quittent tout pour ouvrir leur boutique de rêve",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "YR_-R0KpqOM": {
@@ -52926,6 +53297,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "Z5dSHx-Cooc": {
+  "s": "doute",
+  "r": "probable doublon d'une autre vidéo de la chaîne (même reportage, montage différent)",
+  "t": "Ce qu'on ne vous dit pas des coachs de sport",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
+  "d": "2026-12-08"
+ },
  "Z5j7FfF4Bl4": {
   "s": "doute",
   "r": "podcast filmé probable sur le paranormal ou la cryptozoologie",
@@ -53260,6 +53638,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "La France a-t-elle une responsabilité dans la guerre au Yémen ?",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "Ze02NqBA-Vg": {
+  "s": "doute",
+  "r": "durée longue (≥ 65 min) sur un agrégateur : probable compilation de plusieurs reportages diffusés séparément",
+  "t": "Déstockage : les secrets de ces prix imbattables",
+  "c": "UC0NaFWYWjGCFk9jPk5H2PPg",
   "d": "2026-12-08"
  },
  "ze6gx79q3IY": {
