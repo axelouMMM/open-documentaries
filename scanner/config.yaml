@@ -14,18 +14,20 @@ pacing:
 ytdlp:
   # Listing des chaînes. lang=fr : sans ça, YouTube renvoie des titres traduits en anglais.
   listArgs: ['--extractor-args', 'youtube:lang=fr', '--sleep-requests', '1.5']
-  # Détails d'une vidéo. Par défaut, yt-dlp fait 3 à 5 requêtes par vidéo (page web,
-  # configurations, plusieurs « clients »). On vise 1 seule requête : un client, sans
-  # la page web ni les configurations. Valeur à choisir avec « npm run scan -- probe <id> ».
-  detailsExtractorArgs: 'youtube:lang=fr;player_client=tv;player_skip=webpage,configs'
+  # Détails d'une vidéo. Mesuré le 2026-12-08 avec « probe » :
+  # - extraction complète : 3 requêtes, toutes les valeurs utiles ;
+  # - lang=fr fait disparaître la date de mise en ligne : ne pas l'utiliser ici ;
+  # - les variantes allégées (player_skip) échouent avec cette version de yt-dlp.
+  # À re-mesurer avec « npm run scan -- probe <id> » après une mise à jour de yt-dlp.
+  detailsExtractorArgs: 'youtube:player_client=default'
   # Variantes comparées par « probe ».
   probeVariants:
     complet (référence): 'youtube:lang=fr'
-    tv: 'youtube:lang=fr;player_client=tv;player_skip=webpage,configs'
-    web_safari: 'youtube:lang=fr;player_client=web_safari;player_skip=webpage,configs'
-    mweb: 'youtube:lang=fr;player_client=mweb;player_skip=webpage,configs'
-    android_vr: 'youtube:lang=fr;player_client=android_vr;player_skip=webpage,configs'
-    web_embedded: 'youtube:lang=fr;player_client=web_embedded;player_skip=webpage,configs'
+    complet sans lang: 'youtube:player_client=default'
+    tv sans page: 'youtube:player_client=tv;player_skip=webpage'
+    web_safari sans page: 'youtube:player_client=web_safari;player_skip=webpage'
+    android_vr sans page: 'youtube:player_client=android_vr;player_skip=webpage'
+    mweb sans page: 'youtube:player_client=mweb;player_skip=webpage'
 
 # Pré-tri par titre (expressions régulières, insensibles à la casse).
 # Uniquement des formats qui ne sont JAMAIS des documentaires.

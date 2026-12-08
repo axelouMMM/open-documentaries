@@ -13,21 +13,29 @@ La curation reste humaine : le scanner mesure, Claude propose, le mainteneur val
 | 1. Listing des chaînes | `list` | ≈ 1 requête pour 30 vidéos | titre, durée |
 | 2. Filtre durée ≥ 40 min | automatique | 0 | — |
 | 3. Tri par titre | règles `config.yaml` + lecture par Claude (`pending`, `mark`) | 0 | débats, interviews, magazines écartés |
-| 4. Fiche de chaque survivant | `details` (goutte-à-goutte) | **1 requête par vidéo** visée | résolution, langue audio, sous-titres manuels, lecture intégrée, date |
+| 4. Fiche de chaque survivant | `details` (goutte-à-goutte) | **3 requêtes par vidéo** (mesuré) | résolution, langue audio, sous-titres manuels, lecture intégrée, date |
 | 5. Classement | `review` puis Claude | 0 | catégories, description, séries |
 
-Ce qui nous a fait bloquer le 8 décembre : l'étape 4 faite sans tri préalable, avec
-l'extraction complète de yt-dlp (3 à 5 requêtes par vidéo : page web, configurations,
-plusieurs « clients ») et seulement 5 s d'écart. Désormais :
+Mesures du 8 décembre 2026 :
 
-- **1 requête par vidéo** : yt-dlp n'interroge qu'un seul client et saute la page web et
-  les configurations (`player_skip`, option documentée de yt-dlp). Le choix du client se
-  fait **sur mesure** avec `probe`, qui compare les variantes sur une vraie vidéo
-  (nombre de requêtes et valeurs obtenues).
-- **Goutte-à-goutte** : une vidéo toutes les 25 à 40 s (≈ 110 par heure). C'est lent,
+- **Premier scan** : 23 listings puis 48 fiches complètes à 5 s d'écart, en environ
+  8 minutes. Bloqué (429) après 4 minutes de fiches.
+- **Essai suivant**, 30 min après : environ 25 requêtes en 6 minutes. Re-bloqué.
+  Juste après un blocage, la tolérance de YouTube est très basse : il faut
+  vraiment attendre la fin du refroidissement.
+- **Coût d'une fiche** (`probe`) : 3 requêtes avec l'extraction complète. Les variantes
+  allégées (`player_skip`) échouent avec la version actuelle de yt-dlp, et l'option
+  `lang=fr` fait disparaître la date de mise en ligne.
+
+D'où la méthode :
+
+- **Tri par titre avant toute fiche** : c'est le levier principal, chaque vidéo
+  écartée par son titre économise 3 requêtes.
+- **Goutte-à-goutte** : une vidéo toutes les 25 à 40 s (≈ 110 par heure, soit environ
+  5 requêtes par minute, contre plus de 30 lors du premier blocage). C'est lent,
   mais ça peut tourner des heures en arrière-plan sans jamais insister.
-- **Tri par titre avant toute fiche** : chaque vidéo écartée par son titre est une
-  requête de moins.
+- **Re-mesurer** avec `probe` après chaque mise à jour de yt-dlp : si une variante
+  à 1 requête refonctionne, il suffit de la mettre dans `config.yaml`.
 
 ## Règle n° 1 : ne jamais se faire bloquer
 

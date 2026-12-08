@@ -77,7 +77,7 @@ function ytdlp(args: string[], timeoutMs = 180_000): Promise<YtResult> {
   });
 }
 
-/** Arguments d'extraction d'une vidéo : 1 requête visée (voir config.yaml). */
+/** Arguments d’extraction d’une vidéo (voir config.yaml : 3 requêtes mesurées). */
 const detailsArgs = (id: string, extractorArgs = config.ytdlp.detailsExtractorArgs) =>
   ['-j', '--skip-download', '--no-playlist', '--extractor-args', extractorArgs, `https://www.youtube.com/watch?v=${id}`];
 
@@ -184,7 +184,7 @@ function cmdPending(max: number) {
 }
 
 /**
- * Goutte-à-goutte : une vidéo toutes les 25 à 40 s (≈ 110 / h), 1 requête chacune,
+ * Goutte-à-goutte : une vidéo toutes les 25 à 40 s (≈ 110 / h), 3 requêtes chacune,
  * jusqu'au budget de temps. Peut tourner des heures en arrière-plan.
  */
 async function cmdDetails(opts: { minutes: number; max: number }) {
