@@ -1,5 +1,15 @@
 - date: 2026-12-08
   type: scan
+  text: "France TV Science & Nature : 6 documentaires"
+  works:
+    - boirait-on-sans-le-savoir-des-particules-de-pneus-2026
+    - le-casoar-l-oiseau-le-plus-dangereux-du-monde-2026
+    - thalassa-ecosse-les-iles-sauvages-2026
+    - le-monde-de-jamy-nos-routes-peuvent-elles-resister-2026
+    - notre-patrimoine-peut-il-resister-au-rechauffement-climatique-2026
+    - le-phare-d-alexandrie-reprend-vie-2026
+- date: 2026-12-08
+  type: scan
   text: Rendez-vous en terre inconnue (29) et Nos terres inconnues (8)
   works:
     - rendez-vous-en-terre-inconnue-adriana-karembeu-chez-les-2025
