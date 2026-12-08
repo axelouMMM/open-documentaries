@@ -656,6 +656,32 @@
           label: { fr: Agriculture biologique & agroécologie }
         - slug: elevage
           label: { fr: Élevage }
+        - slug: crise-agricole-paysans
+          label: { fr: Crise agricole & colère des paysans }
+        - slug: salon-de-l-agriculture
+          label: { fr: Salon de l'agriculture }
+        - slug: retour-a-la-terre
+          label: { fr: Retour à la terre & néo-paysans }
+        - slug: ogm-semences-engrais
+          label: { fr: "OGM, semences & engrais" }
+        - slug: fruits-legumes-epices
+          label: { fr: "Fruits, légumes & épices" }
+        - slug: cafe-cacao-the-sucre
+          label: { fr: "Café, cacao, thé & sucre" }
+        - slug: lait-fromages
+          label: { fr: Lait & fromages }
+        - slug: viande-charcuterie
+          label: { fr: Viande & charcuterie }
+        - slug: poissons-produits-de-la-mer
+          label: { fr: Poissons & produits de la mer }
+        - slug: securite-alimentaire
+          label: { fr: Sécurité alimentaire & aliments dangereux }
+        - slug: faim-nourrir-la-planete
+          label: { fr: Faim dans le monde & nourrir la planète }
+        - slug: gaspillage-alimentaire
+          label: { fr: Gaspillage alimentaire }
+        - slug: histoire-de-l-agriculture
+          label: { fr: Histoire de l'agriculture }
     - slug: fiscalite
       label: { fr: Fiscalité & évasion fiscale }
     - slug: pensee-economique
