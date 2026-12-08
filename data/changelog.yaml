@@ -1,5 +1,17 @@
 - date: 2026-12-08
   type: scan
+  text: Ajout de 8 documentaires (Gaspard G, Martinique la 1ère)
+  works:
+    - ce-que-j-ai-vu-en-palestine-2026
+    - l-autre-guerre-en-ukraine-2023
+    - la-veritable-histoire-de-benyamin-netanyahou-2024
+    - la-veritable-histoire-du-rassemblement-national-2024
+    - la-verite-derriere-onlyfans-2026
+    - chlordecone-le-scandale-d-etat-qui-a-empoisonne-les-2023
+    - le-scandale-des-150-000-enfants-autochtones-voles-au-2025
+    - mensonges-verite-le-crash-d-aout-2005-2017
+- date: 2026-12-08
+  type: scan
   text: Ajout de 150 épisodes de séries documentaires criminelles doublées (Les Nouveaux Détectives, Dossiers FBI, Les Eaux troubles du crime) ; versions sous-titrées en attente
   works:
     - les-nouveaux-detectives-le-charmeur-le-tueur-en-serie-2023
