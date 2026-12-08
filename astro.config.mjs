@@ -1,4 +1,5 @@
 // @ts-check
+import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
@@ -6,4 +7,5 @@ export default defineConfig({
   base: '/open-documentaries',
   trailingSlash: 'always',
   build: { format: 'directory' },
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') })],
 });

@@ -6,6 +6,7 @@ test('about page explains the inclusion criteria', async ({ page }) => {
   await expect(page).toHaveURL(/\/a-propos\/$/);
   await expect(page.locator('main')).toContainText('40 minutes');
   await expect(page.locator('main')).toContainText('Larry Ewing');
+  await expect(page.locator('main')).toContainText('incrustés');
 });
 
 test('channels page lists approved channels with links to the filtered catalogue', async ({ page }) => {

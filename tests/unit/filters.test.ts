@@ -176,3 +176,13 @@ describe('sortItems', () => {
     expect(index.map((i) => i.slug)).toEqual(before);
   });
 });
+
+describe('review fixes', () => {
+  test('normalize folds French ligatures so "coeur" finds "cœur"', () => {
+    expect(normalize('Le Cœur des hommes — ŒDIPE, æther')).toBe('le coeur des hommes — oedipe, aether');
+  });
+
+  test('a comma in the URL always separates values, which are trimmed', () => {
+    expect(parseState('?tag=Paris%2C%201968', null).tag).toEqual(['Paris', '1968']);
+  });
+});

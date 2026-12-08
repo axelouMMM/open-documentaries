@@ -22,7 +22,7 @@ describe('astro build and catalogue data', () => {
       const res = build('tests/fixtures/invalid/categorie-inexistante');
       rmSync(res.outDir, { recursive: true, force: true });
       expect(res.status).not.toBe(0);
-      expect(`${res.stdout}${res.stderr}`).toContain('categorie-inexistante');
+      expect(`${res.stdout}${res.stderr}`).toContain('catégorie inconnue « categorie-inexistante »');
     },
   );
 
@@ -34,6 +34,24 @@ describe('astro build and catalogue data', () => {
       try {
         expect(res.status, res.stderr).toBe(0);
         expect(JSON.parse(readFileSync(join(res.outDir, 'catalog.json'), 'utf8'))).toEqual([]);
+        expect(readFileSync(join(res.outDir, 'index.html'), 'utf8')).toContain('Aucun documentaire pour l’instant.');
+      } finally {
+        rmSync(res.outDir, { recursive: true, force: true });
+      }
+    },
+  );
+
+  test(
+    'publishes a sitemap listing every documentary and category page',
+    { timeout: 180_000 },
+    () => {
+      const res = build('tests/fixtures/data');
+      try {
+        expect(res.status, res.stderr).toBe(0);
+        const sitemap = readFileSync(join(res.outDir, 'sitemap-0.xml'), 'utf8');
+        expect(sitemap).toContain('/open-documentaries/doc/stalingrad-la-bataille-2019/');
+        expect(sitemap).toContain('/open-documentaries/c/histoire/guerre/');
+        expect(readFileSync(join(res.outDir, 'index.html'), 'utf8')).toContain('sitemap-index.xml');
       } finally {
         rmSync(res.outDir, { recursive: true, force: true });
       }

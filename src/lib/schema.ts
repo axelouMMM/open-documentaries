@@ -55,7 +55,14 @@ export const workSchema = z
     format: z.enum(['unitaire', 'serie']),
     approaches: z.array(z.enum(APPROACHES)).min(1),
     categories: z.array(slugSchema).min(1),
-    tags: z.array(z.union([z.string(), z.number()]).transform(String)).default([]),
+    tags: z
+      .array(
+        z
+          .union([z.string(), z.number()])
+          .transform(String)
+          .pipe(z.string().regex(/^[^,]+$/, 'un tag ne peut pas contenir de virgule')),
+      )
+      .default([]),
     productionYear: z.number().int().min(1890).max(2100).optional(),
     countries: z.array(countryCode).default([]),
     period: z

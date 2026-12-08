@@ -86,3 +86,17 @@ describe('real data/ directory', () => {
     ]);
   });
 });
+
+describe('review fixes', () => {
+  test('a tag containing a comma is rejected by the schema', async () => {
+    const { workSchema } = await import('../../src/lib/schema');
+    const base = {
+      title: 'T', description: 'D', format: 'unitaire', approaches: ['archives'], categories: ['histoire'],
+      addedAt: '2026-12-01',
+      versions: [{ channel: 'UCdemoChaineUn000000000a', language: 'VF', videos: [{ id: 'AAAAAAAAAA1', durationSec: 3000 }],
+        uploadedAt: '2020-01-01', status: 'disponible', checkedAt: '2026-12-01' }],
+    };
+    expect(workSchema.safeParse({ ...base, tags: ['Paris, 1968'] }).success).toBe(false);
+    expect(workSchema.safeParse({ ...base, tags: ['Paris 1968'] }).success).toBe(true);
+  });
+});

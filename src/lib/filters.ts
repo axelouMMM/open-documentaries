@@ -74,11 +74,17 @@ const VALID: Record<ListFacet, (v: string) => boolean> = {
   approche: oneOf(APPROACHES),
   siecle: (v) => /^-?[1-9]\d?$/.test(v),
   zone: oneOf(ZONES),
-  tag: (v) => v.trim().length > 0,
+  tag: (v) => v.trim().length > 0 && !v.includes(','),
 };
 
 export function normalize(s: string): string {
-  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  return s
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/œ/g, 'oe')
+    .replace(/æ/g, 'ae')
+    .replace(/[’‘]/g, "'");
 }
 
 export function parseState(search: string, cat: string | null): FilterState {
@@ -88,7 +94,7 @@ export function parseState(search: string, cat: string | null): FilterState {
   for (const facet of LIST_FACETS) {
     const raw = params.get(facet);
     if (!raw) continue;
-    state[facet] = [...new Set(raw.split(',').filter(VALID[facet]))];
+    state[facet] = [...new Set(raw.split(',').map((v) => v.trim()).filter(VALID[facet]))];
   }
   const sort = params.get('sort');
   if (sort && (SORT_KEYS as string[]).includes(sort)) state.sort = sort as SortKey;
