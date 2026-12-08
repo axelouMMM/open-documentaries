@@ -76,6 +76,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "_9uU0pj1sjo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #6",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "_B8vjHzPApU": {
   "s": "hors-sujet",
   "r": "doublon",
@@ -130,6 +137,13 @@
   "r": "entretien filmé (format interview ou podcast), pas un documentaire",
   "t": "J’ai posé TOUTES vos questions au ministre de l’Éducation nationale",
   "c": "UCUo1RqYV8tGjV38sQ8S5p9A",
+  "d": "2026-12-08"
+ },
+ "_HiTjSSotsI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 60 : Manger moins de viande",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "_HvakZ7bko0": {
@@ -223,6 +237,13 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "_OFhazRZ8fI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Cannabis thérapeutique où en est-on ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "_PSw2iGYWnQ": {
   "s": "attente",
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
@@ -300,6 +321,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "_u9YlNjP8dI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°09 :  Les collocations séniors",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "_v9K1hCyHVE": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -347,6 +375,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Sébastien Peytavie, député \"Écologiste et Social\" de Dordogne | Politiques, à table !",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "-1R_BcBQ7L4": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : voir ou revoir le débat à Chambéry en Savoie",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "-1stLutA2bI": {
@@ -573,6 +608,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "-l0e1AM9A6o": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2026 - débat 1er tour : Chambéry (Savoie)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "-lDAwSNh9W0": {
   "s": "doute",
   "r": "même film qu'un épisode de série SLICE Docus",
@@ -585,6 +627,13 @@
   "r": "entretien ou émission de plateau",
   "t": "Charlotte Gainsbourg et Claude Miller - La petite voleuse (1989)",
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
+  "d": "2026-12-08"
+ },
+ "-lPX40Cvldw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : L'eau, un bien à préserver",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "-lUTJrVBt6k": {
@@ -664,11 +713,32 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "-QZGq6mmhsU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Etampes (91) Débat du 24 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "-R27EcxQDrc": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Affaire Bétharram : ce que révèle l’enquête parlementaire | Les grands débats",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "-RfXrwmBgV8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 55 : Le Phénomène Tanguy",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "-SBsnyrOC4k": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "ARDECHE. Élections départementales : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "-swv-FaWzVI": {
@@ -734,11 +804,25 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "-wyxi7wyq_A": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : De la vie associative à celle d'élu local",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "-X8r5LxC8zE": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 36 |",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "-xi4ni0Oh4k": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 59 : Site Seveso : 1ers réflexes en cas d'urgence",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "-y9VQSueXaM": {
@@ -816,6 +900,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Une simple mode ? Les débuts de l’écologie politique en Suisse - podcast",
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
+  "d": "2026-12-08"
+ },
+ "05js_L0K5Eo": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "AIN. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "05sQcY8ovAQ": {
@@ -1070,6 +1161,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "0xXPD28SLT4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Produit local, succès total",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "0ydm5U_Cx_E": {
   "s": "hors-sujet",
   "r": "version anglaise sans audio ni sous-titres français",
@@ -1126,6 +1224,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "16DD26kADqY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2021 : le grand débat avant le 1er tour en Seine-et-Marne",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "16XZ06PP6Nk": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1138,6 +1243,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "L'histoire de la publicité à la RTBF - L'Histoire continue",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "19svWJHcEvk": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : voir ou revoir le débat d’Aurillac",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "1AM5E8aQfLQ": {
@@ -1287,11 +1399,25 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "1oehmGfbs0M": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Icarnaval 2025 : suivez le concours de déguisement de la Coupe Icare",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "1OkDGKo-AeQ": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
   "t": "Après la mort de Massoud : le retour des talibans ? - L'Histoire continue",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "1orMe_kvjkI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Comment parler de sexualité aux enfants",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "1P6u5v6CN6g": {
@@ -1334,6 +1460,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "CHAUFFARDS : à 191 km/h sur l’autoroute face aux GENDARMES | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "1x8UKPF3lnw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°38 : Harcèlement scolaire",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "1Y3_X6EmJTk": {
@@ -1467,6 +1600,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Audition de l'Amiral Christophe Prazuck sur les espaces maritimes et enjeux de défense à l'Assemblée",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "2baCGeHc95I": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Recycler son téléphone portable",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "2cjcMTFHDIo": {
@@ -1616,6 +1756,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "2UM4RXTFUrw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Ecole, un masque et des questions",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "2uxSG0izBFw": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -1693,6 +1840,20 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "39LJljjgJH4": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020. Voir ou revoir le débat du 1er tour à Annecy",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
+ "39y7rA4yVlc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Midi en France du 23/02/2015",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "3azjPGbpmj8": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1714,6 +1875,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "3dCV0JXXNqs": {
+  "s": "doute",
+  "r": "magazine régional mêlant plateau et reportages (Enquêtes de Région)",
+  "t": "Incendie du collège de la Villeneuve à Grenoble, le rêve brûlé",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "3eeNb-VpnDY": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
@@ -1721,11 +1889,25 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "3eQnk7R-Opg": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°17 : Le Curriculum Vitae",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "3f2vtVdngis": {
   "s": "doute",
   "r": "méga-épisode : compilation de plusieurs films",
   "t": "Vivre avec les rennes, de la Sibérie à la Mongolie I MEGA EPISODE | SLICE PEUPLES",
   "c": "UCQv64BhRo8Rit_3mz66-Fcg",
+  "d": "2026-12-08"
+ },
+ "3f7u9YXAf_c": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Toki Woki N°4 avec Etienne de Crécy",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "3hQoAUPmGs4": {
@@ -1782,6 +1964,13 @@
   "r": "doublon : même film déjà en ligne sur la chaîne sous un autre titre (même durée, même contenu)",
   "t": "USA : être pauvre au pays le plus riche du monde",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "3nTiVnVMRL4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux :  Etudiants, la galère financière",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "3Oa4Kml26kw": {
@@ -1847,6 +2036,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "3RCw5fe8ewc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Hamid Allouache : Handicap, diversité, inclusion… un témoignage sans filtre 🗣️",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "3rncVzcuPSo": {
   "s": "attente",
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
@@ -1859,6 +2055,13 @@
   "r": "podcast filmé probable sur le paranormal ou la cryptozoologie",
   "t": "Communiquer avec les morts : le nécrophone 👻 - Maisons hantées et fantômes (4/9)",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "3SC_sHxCpRc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Les aînés face au Covid",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "3v37R8AxtdE": {
@@ -1882,6 +2085,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "4_wNfKCVb98": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : débat du 2nd tour à Annecy (Haute-Savoie)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "4-K03uRhWkE": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1894,6 +2104,13 @@
   "r": "doublon : même reportage déjà mis en ligne par la chaîne",
   "t": "Crise du logement : ces familles contraintes de vivre au camping",
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
+  "d": "2026-12-08"
+ },
+ "40U0EWmFcqA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 52 : Cuisine en famille …que transmet-on ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "41T5Oi8Oq_U": {
@@ -1929,6 +2146,13 @@
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
   "t": "La présence démoniaque",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "4afn5-9GfJs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Données virtuelles, pollution réelle",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "4CGlkj_8whE": {
@@ -2085,6 +2309,20 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "4rEEIQquHEE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux BEST OF N°9 du 22 03 2019",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "4sa-DE0mZ7M": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Municipales 2020 : Le débat à Saint-Denis et Mantes-la-Ville, 1er tour",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "4sbs7fFoT-Q": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -2125,6 +2363,13 @@
   "r": "débat ou émission en plateau",
   "t": "Réchauffement climatique : un monde à +2 degrés, ça ressemble à quoi ? - Déclic Le Tournant",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "4xyxw0w_V9U": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Sport : la nouvelle donne",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "4y2PiTXjXjk": {
@@ -2190,6 +2435,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "54tydGyz9CI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°62 : Les règles",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "58MDKbCfyo8": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -2230,6 +2482,13 @@
   "r": "fiction",
   "t": "Dubois et Fils",
   "c": "UCZjdtJqy8gQoorbHNhwQHtA",
+  "d": "2026-12-08"
+ },
+ "5eap5-aRQSg": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Midi en France du 26/02/2015",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "5fSAQuzIFnU": {
@@ -2293,6 +2552,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "STREETPRESS : LE MÉDIA DONT LES FACHOS VEULENT LA PEAU",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "5iWsQi-eKmA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2015 en Ile-de-France 2nd tour Soirée spéciale 1ère partie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "5iWYWgIy79M": {
@@ -2379,6 +2645,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "5qt44GRKhow": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Choisy-le-Roi (94) Débat du 16 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "5SgBOn1FpfE": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -2391,6 +2664,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Affaire Dalli : le lobby du tabac au coeur de l'Europe - L'Histoire continue",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "5uUKcBkBblQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "TOKI WOKI N°9 avec Pedro Winter",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "5v1fIodY-4U": {
@@ -2419,6 +2699,13 @@
   "r": "émission à plusieurs sujets sans lien",
   "t": "Logements sociaux/Consommation d'énergie -Des idées pour le Québec",
   "c": "UCCJhranLjsKVzHdYJsgWB7g",
+  "d": "2026-12-08"
+ },
+ "6-dXr8Hvips": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #4",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "60a9wjXeuew": {
@@ -2533,6 +2820,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "6CELIz2rKo8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Débats du 26 juin - Élections législatives 2024 - Paris Ile-de-France",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "6cJY0cb5zcg": {
   "s": "attente",
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
@@ -2594,6 +2888,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "IBIZA : dr*gues et soirées XXL sur l’île de tous les excès - ENQUÊTE EXCLUSIVE - M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "6IaogzxBmDI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Covid 19, le point dans notre région",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "6IsfMCklk-Q": {
@@ -2736,11 +3037,25 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "6S-g7N4t7Zw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Duoday, la belle équipe",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "6sD4FyZew24": {
   "s": "hors-sujet",
   "r": "doublon : même reportage déjà mis en ligne par la chaîne",
   "t": "Au cœur de la justice : les coulisses d'un procès aux assises",
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
+  "d": "2026-12-08"
+ },
+ "6T8qQUoIYpQ": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Régionales 2021 : la soirée du 2nd tour diffusée sur France 3 Auvergne-Rhône-Alpes (Partie 3)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "6TD7igtX0CA": {
@@ -2762,6 +3077,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Les GENDARMES traquent VOLEURS et CHAUFFARDS à La Réunion | ENQUÊTE D'ACTION | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "6tPKyK5ooNY": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : voir ou revoir le débat à Grenoble en Isère",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "6TqjaBiCcdc": {
@@ -2799,6 +3121,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "6yZcdZwI_1o": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "#DebaDoc Spéciale gilets jaunes @France3Paris",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "7_jqwZ2xyVU": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -2825,6 +3154,13 @@
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
   "t": "La fièvre de l’or. ABE-RTS",
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
+  "d": "2026-12-08"
+ },
+ "74MDfxl6z6E": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°20 : Le suremballage",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "78LXIbbQre8": {
@@ -2867,6 +3203,13 @@
   "r": "LCP : séance, audition, émission politique (titre)",
   "t": "Violences du 17 octobre : Benoît Payan, maire de Marseille, auditionné à l’Assemblée nationale",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "7CuAV0RblyE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Législatives 2024 : soirée électorale 7 juillet 19h50",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "7CxMOIL3AgQ": {
@@ -2946,11 +3289,25 @@
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
   "d": "2026-12-08"
  },
+ "7LvZAKcza6c": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2015 Soirée spéciale 1er tour en Ile-de-France 1ère partie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "7lYFVTbvpHg": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "DROITS DES FEMMES EN FRANCE : AVANCÉE OU RECUL ?",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "7mJ092rzpug": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #12",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "7n_9dXh4qdU": {
@@ -2965,6 +3322,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Obscurité, odeurs, éboulements : ils habitent au mauvais endroit | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "7OK-YNi5w3I": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Midi en France du 27/02/2015",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "7p9tKu8u620": {
@@ -3212,6 +3576,13 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "8LAUpWtuQNM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Les vertus des jeux de société",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "8luPFHAxahw": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -3408,6 +3779,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "93nWTt8tW7M": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Spéciale ENSEMBLE CONTRE LE VIRUS Pays de la Loire",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "95rLTQjc6ME": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -3485,11 +3863,25 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "9ErMrV3anZA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 45 : Les bienfaits de l' hydrothérapie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "9F3JZPE9XMM": {
   "s": "hors-sujet",
   "r": "Blast : entretien / débat (titre)",
   "t": "AGAINST THE \"LICENSE TO KILL,\" A UNITED FRONT IS VITAL",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "9FxbNhoac3s": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Booster nos défense immunitaires avant l'hiver",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "9H115A616Lg": {
@@ -3555,6 +3947,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "9m8vksUp4sw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°19 : Les complexes",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "9MfwUP3lwV4": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -3590,6 +3989,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "9pm2TiCWZm4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Live : les 20km Paris 2025",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "9PPOpCPFDX4": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -3611,6 +4017,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "9qi1g5D_U6M": {
+  "s": "doute",
+  "r": "magazine régional mêlant plateau et reportages (Enquêtes de Région)",
+  "t": "Enquêtes de Région : quoi de neuf dans la justice ?",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "9QNXBmlodr0": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -3630,6 +4043,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "CE QUE NOUS CACHENT LES SONDAGES",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "9SoJ8i177K0": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Législatives 2024 : le débat de la 1ère circonscription de l’Isère",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "9TPzrH1ODW4": {
@@ -3707,6 +4127,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Budget 2024 : L’Assemblée rejette la motion de censure LFI, le texte est adopté en première lecture",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "9YbzBjBjZRo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Manger sans se ruiner",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "9yDJkg4jNMQ": {
@@ -3856,6 +4283,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "aBunmvm7zmw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Les dangers des écrans sur la santé",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "AbZ8naKxxfI": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -3884,6 +4318,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "acIZQ0AdBH8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°36 : Ventes aux enchères, mode d'emploi",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "acTmUXgIJ78": {
   "s": "attente",
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
@@ -3896,6 +4337,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Inès Madani : le terroriste est une femme - Femmes coupables (4/8)",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "aDcjP1F9ohc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Levallois-Perret (92) Débat du 15 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "aDjacj7cwNY": {
@@ -3954,11 +4402,25 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "AGXgJ_VvEOg": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°63 : L'ostéoporose",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "AhCaIrMBGBE": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "L’ÉTAT CONTRE LES ASSOCIATIONS : UN TOURNANT INQUIÉTANT",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "AhECzLQh4D8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Menu de Noël, nos astuces",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "AHFkygxem64": {
@@ -3987,6 +4449,13 @@
   "r": "pas un documentaire : émission de caméra cachée (expériences sociales mises en scène)",
   "t": "Expérience sociale : le bizutage dérape / gros chiens dans des aires de jeux d'enfants",
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
+  "d": "2026-12-08"
+ },
+ "aHn7doPhAu0": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #11",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "ahpoFNhr1L4": {
@@ -4029,6 +4498,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "C. DETTINGER : LE PRIX À PAYER EST ÉLEVÉ SI ON VEUT RENDRE LES COUPS",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "aL4t5iLg_Bs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Comment réussir son divorce",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "ALS2oSOd1Io": {
@@ -4085,6 +4561,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Michel Fourniret : l'ogre des Ardennes - L'Heure H",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "ANxYog0-KXc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Les sons qui soignent",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "aOoapXDyvnE": {
@@ -4192,6 +4675,13 @@
   "c": "UCZjdtJqy8gQoorbHNhwQHtA",
   "d": "2026-12-08"
  },
+ "AVh8hM32InQ": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : Débat du 2nd tour à Givors (Rhône)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "avlrvSz3_eY": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -4220,6 +4710,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "aWgN_A5qEdo": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "PUY-DE-DÔME. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "aWn4ZkEYTBU": {
   "s": "doute",
   "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
@@ -4246,6 +4743,20 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Audition de Patricia Mirallès, Secrétaire d’État chargée des Anciens combattants et de la Mémoire",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "aYCv8r63vJY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Confinement, garder le contact avec le psy",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "ayFlGUWdvts": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 41 : Les enfants tyrans",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "AzNFCCGVcn0": {
@@ -4395,6 +4906,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "BBgaBkwk9hc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Christophe Alévêque : Le trou noir",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "bbM2_OCChbM": {
   "s": "doute",
   "r": "compilation d'archives sans sujet unique",
@@ -4458,6 +4976,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "BDiPsdq_1Pc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #10",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "bdVo-8T3rg4": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -4477,6 +5002,13 @@
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
   "t": "Jardiner sans pesticides. ABE-RTS",
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
+  "d": "2026-12-08"
+ },
+ "BELR8aNcGs4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Comment sauver son entreprise",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "Bf4xuwyVYdM": {
@@ -4724,6 +5256,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "brQp50MFyiQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 79 : Les troubles du sommeil",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Bs4eLCPMk8M": {
   "s": "doute",
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
@@ -4743,6 +5282,20 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "IRAN, SYRIE, ISRAËL, USA : COMPRENDRE CE QUI SE JOUE VRAIMENT AU MOYEN-ORIENT",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "bSzSlyBDcTA": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Débat Élections législatives 2024 : 6ᵉ circonscription de la Loire",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
+ "btmycCLMuJo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Le point sur les perturbateurs endocriniens",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "BUgjzQ7vpsg": {
@@ -4787,6 +5340,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "bVsccpn7bCw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #7",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "BwT3N9HCyzY": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -4827,6 +5387,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Audition de Sarah Abitbol : défaillances au sein des structures sportives françaises - 5/09/2023",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "bz3YhJsYzSE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Le succès des sex-toys",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "BZi5q63abIQ": {
@@ -4955,6 +5522,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "c9_Z_KsBZpA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Mathématiques, le grand désamour",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "c9eH-cEzM3I": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -4997,6 +5571,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "cB1uBzeA27Y": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Arrêter de râler ça fait du bien",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "cB6fJBmtRH4": {
   "s": "hors-sujet",
   "r": "fiction",
@@ -5030,6 +5611,20 @@
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
   "t": "On explore la plus grande ruine de France | Château Gaillard | Chasseurs de fantômes",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "CcZlvD20C9c": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 100 : Savoir négocier son salaire",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "cDHmAyCvFyE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Le boom des animaux domestiques",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "cdoSyaFhWRM": {
@@ -5086,6 +5681,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Surf, volcans : ces Français racontent leur nouvelle vie de rêve à Hawaï | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "cgJ8p2JytS4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Le sapin de Noël a-t-il toujours la côte ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "ch4dyYBBnlc": {
@@ -5172,6 +5774,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "CKjuF_IOxys": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Vive l'hyper local",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Cl7E1_Jcx4c": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -5184,6 +5793,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Méditerranée : la face CACHÉE des VACANCES en bord de mer | ZONE INTERDITE | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "cljgU15pDcA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Covid-19, vers une société déshumanisée",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "ClmblW2xJyM": {
@@ -5233,6 +5849,13 @@
   "r": "entretien filmé (format interview ou podcast), pas un documentaire",
   "t": "Ma discussion sans filtre, avec Orelsan",
   "c": "UCUo1RqYV8tGjV38sQ8S5p9A",
+  "d": "2026-12-08"
+ },
+ "cNPy0Ai3B3g": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Sarcelles (95) Débat du 19 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "cnYhQP6krBU": {
@@ -5487,6 +6110,20 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "CxxylBKdDNw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 40 : Les colis, livraison et retours",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "CY5WV2WWqio": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #8",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "CyaD45QCo74": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -5499,6 +6136,13 @@
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
   "t": "Cauchemar à Bridgeport",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "cYG9NCMj474": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "ALLIER. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "CYJE9SAUnM4": {
@@ -5634,6 +6278,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "d87gB1QH0Rc": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Fête de l'estive à Allanche 2017 - Revoir l'émission spéciale de France 3 Auvergne",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "da7pHHVwbGs": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -5765,6 +6416,13 @@
   "r": "doublon",
   "t": "Dictature, Paranoïa, Famine : bienvenue en Corée du Nord !",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "DK-ktyqwHhU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 88 : Faut-il punir les enfants ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "dkceAmV0ruo": {
@@ -6082,6 +6740,13 @@
   "c": "UCSaoNyDFNDcnGkcJhXyGZ1A",
   "d": "2026-12-08"
  },
+ "DvWgUWVToG8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Reconversion, saisir sa deuxième chance",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Dw1hu36W_GQ": {
   "s": "attente",
   "r": "extrait (~45 min) d'une enquête Cash plus longue — décision sur les extraits",
@@ -6101,6 +6766,13 @@
   "r": "faux documentaire (documenteur) : mêle faits réels et inventés",
   "t": "Homo Orcus: traque au-delà du réel ? | SLICE Docus",
   "c": "UCKUzH7k6ImUjNStZJfz72Ng",
+  "d": "2026-12-08"
+ },
+ "dXpNlWBvy3w": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Législatives 2024 : soirée électorale 7 juillet 22h10",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "DxvV0J9gFlw": {
@@ -6271,6 +6943,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "e4Ifr91VMDM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Toki Woki N°7 avec Redouane Bougheraba",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "E5qG11ioOZw": {
   "s": "hors-sujet",
   "r": "doublon : même film déjà en ligne sur la même chaîne (même durée, même résumé)",
@@ -6304,6 +6983,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Rétrospective 2024 : les Moments Forts de \"Ça Vous Regarde\" - Partie 1",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "e7vxNO7QhyM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Restaurateurs : comment survivre à la crise ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "e8-yMThErZE": {
@@ -6397,6 +7083,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "Ec8CMfEFUpE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 81 : La pension de réversion",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "ECgvNYX_s00": {
   "s": "doute",
   "r": "compilation ou durée longue : probablement plusieurs reportages assemblés",
@@ -6472,6 +7165,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Immigration : la commission des Lois poursuit l’examen du projet de loi - 1/12/2023",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "ehqAvjXL9ws": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°41 :  L' ostéopathie animale",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "eielZADGOhQ": {
@@ -6642,6 +7342,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "eQXQ3UFzMVA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 94 : Electricité verte, choisir son fournisseur",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "ERL-r__SinE": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -6668,6 +7375,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "RELAIS ROUTIERS : le dernier REFUGE des camionneurs MENACÉ | 66 MINUTES | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "ESKJ-Y2IpqI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°29 : Les jeunes et les contenus pornographiques",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "EssEHqOdFQo": {
@@ -6901,11 +7615,25 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "f142lYoW08A": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Physique au travail, le fond plutôt que la forme",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "F1E1i3ClwHc": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Pompiers de Carcassonne : un été INFERNAL au cœur des FLAMMES - ENQUÊTE D'ACTION - M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "F1M8fhhGZc4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Grand oral : quel défi à venir pour Paris face à l’urgence climatique ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "f24434jcuRw": {
@@ -7244,6 +7972,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "Fkh0MFWrzEc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf #1 avec Marc Namblard",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "FLah_U1Ca7s": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -7335,6 +8070,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "FOfrfHbPehQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Marché de l'occasion, la bonne affaire ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "fOhW5ipzNpo": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -7368,6 +8110,20 @@
   "r": "même format qu'un doute en cours (Grande Galerie / ovnis)",
   "t": "L’art peut-il nous rendre plus libres ? Avec Sophie Marceau | LA GRANDE GALERIE",
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
+  "d": "2026-12-08"
+ },
+ "fQa3cNoWO-A": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°25 : Le vélo électrique",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "fqf2QjmoAZU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Prendre en charge la dépendance",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "fqioyjOkf1c": {
@@ -7636,6 +8392,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "g-c36rcu-oA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Voitures vertes, vraiment écologiques ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "G0LcL0x4VrM": {
   "s": "doute",
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
@@ -7690,6 +8453,20 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "France-Algérie, rien ne va plus ? | Ces idées qui gouvernent le monde",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "G7zwf-rtpoo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 90 : Se préparer aux Sports d'Hiver",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "G8FakclVStE": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Régionales et Départementales : la soirée du 1er tour sur France 3 Rhône-Alpes (Partie 2)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "G8qV4InhebQ": {
@@ -7776,6 +8553,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "Gcx0wubnsbs": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : le débat du 2nd tour à Clermont-Ferrand",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "gD0FPFkKleI": {
   "s": "doute",
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
@@ -7816,6 +8600,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "DIY : la méthode ULTIME des Français pour faire des ÉCONOMIES | 66 MINUTES | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "GGH1cfl2hoI": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Régionales et Départementales : la soirée du 1er tour sur France 3 Rhône-Alpes (Partie 1)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "gGHQnEydt6Y": {
@@ -7928,6 +8719,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "BIODIVERSITÉ : LA PLUS GRAVE ET LA PLUS IGNORÉE DES CRISES",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "gmoIqQlIKMY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Cuisine zéro déchet: rien ne se perd !",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "gmSluJoU2Yc": {
@@ -8077,6 +8875,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "gwGFj3lhMbE": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Législatives 2024 : le débat de la 10e circonscription de l’Isère",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "gWL0mg6Aozc": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -8154,6 +8959,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "h-quPkG2iCs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Vivre dans une société sans contact",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "H-znJ0cGSRE": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -8194,6 +9006,13 @@
   "r": "même reportage possible qu'une autre mise en ligne de la chaîne (autre montage)",
   "t": "Internat : ces enfants grandissent séparés de leurs parents",
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
+  "d": "2026-12-08"
+ },
+ "H2-xxhttELY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Bien vieillir à domicile",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "H25BXwINZzc": {
@@ -8280,6 +9099,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "H6wVf2ybNhQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "TOKI WOKI N°10 avec L.E.J.",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "H7AOdR5XDbM": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -8343,6 +9169,13 @@
   "c": "UCKUzH7k6ImUjNStZJfz72Ng",
   "d": "2026-12-08"
  },
+ "HaoXqJP_mko": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°27 : Diagnostics immobiliers",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "hBKlJIvfd9o": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -8376,6 +9209,13 @@
   "r": "doublon",
   "t": "La Grande Histoire des châteaux forts",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "HdUOrZDIjKw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 65 : BestOf",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "HE_406e64Bk": {
@@ -8413,6 +9253,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "HFruslHS1XQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : A quoi ressemblera l'école de demain ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "HfS_SOST02M": {
   "s": "hors-sujet",
   "r": "fiction",
@@ -8425,6 +9272,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Drogue, violence, cartels : la guerre du narcotrafic en France | Ces idées qui gouvernent le monde",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "HgEBl6k1v7Y": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Municipales 2020 : Le débat de Levallois-Perret, 1er tour",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "HgFY3Xg1r-o": {
@@ -8446,6 +9300,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Reunion Island: a Dangerous Paradise Under GANG Rule",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "hgQo4KufgFc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Municipales 2026 - Saint-Denis Pierrefitte : le débat",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "HhI86GNR9po": {
@@ -8474,6 +9335,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "UN MINISTÈRE DU FUTUR FACE À L’URGENCE CLIMATIQUE - ENTRETIEN AVEC KIM STANLEY ROBINSON",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "HiV6la4sJfY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Bien-être animal, la prise de conscience",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "hIZCFBHr4oc": {
@@ -8523,6 +9391,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "\"J'AI CONFIANCE EN MON ÉQUIPE\" : JORDAN LOYD DANS ROCA SPHÈRE 🏀 ÉPISODE 14",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "hlSXUuS9n0Y": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Présidentielle 2017. David Kimelfeld (En Marche) et Christophe Boudot (FN) débattent sur France 3",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "hM5CdrBiVNg": {
@@ -8623,6 +9498,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "htnjsTIaCs8": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : voir ou revoir le débat de Clermont-Ferrand diffusé sur France 3",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "HTNzY9tPGtQ": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -8649,6 +9531,13 @@
   "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
   "t": "Le traité de Rome - Quand le monde bascule (Documentaire en Français)",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "hv0w280J2T8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 49 :  Mobilisation contre les violences faites aux femmes",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "hvBnY1S2a40": {
@@ -8712,6 +9601,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Événement : cérémonie des voeux de la Présidence de l'Assemblée nationale à la presse",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "hXyzYASF4YA": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020. Revoir le débat entre les candidats à Lyon",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "hY18pIQCZSM": {
@@ -8798,6 +9694,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "i-3f9DiPzq8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Paris (75) Débat du 17 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "I1rGX5ci80A": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -8831,6 +9734,13 @@
   "r": "version anglaise sans audio ni sous-titres français",
   "t": "Extreme survival in Mozambique",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "I4Or6NIDiLg": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : Débat du 2nd tour à Thonon-les-Bains (Haute-Savoie)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "i5epnxJ6jDk": {
@@ -8943,6 +9853,13 @@
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
   "t": "Enfants de tueurs (VOST) | Documentaire | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "IDIM0lYyrdQ": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "ISERE. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "IDliumiO_QQ": {
@@ -9064,6 +9981,13 @@
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
   "d": "2026-12-08"
  },
+ "IjAHljWF8Cg": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Trappes (78) débat du 23 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Ije6Mf9Nkh8": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -9134,6 +10058,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "inOs_H40944": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Grenoble / Annecy : 100 jours, pour quoi faire ?",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "INrOLmoGOWs": {
   "s": "hors-sujet",
   "r": "doublon VIDOC (autre mise en ligne du même épisode de Quand le monde bascule)",
@@ -9181,6 +10112,13 @@
   "r": "compilation ou durée longue : probablement plusieurs reportages assemblés",
   "t": "Plongée dans le quotidien choc des sans-abris",
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
+  "d": "2026-12-08"
+ },
+ "IqtI6725Tz4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Midi en France du 24/02/2015",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "iRL_rl8JLAw": {
@@ -9253,6 +10191,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "iUTPY9NyypE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 63 : Superstitions, pourquoi on y est attaché ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Iuy-nwC9Q7Q": {
   "s": "doute",
   "r": "aucune description : contenu non vérifiable",
@@ -9265,6 +10210,13 @@
   "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
   "t": "La face cachée du recyclage (Intégrale) - Sur le front avec Hugo Clément",
   "c": "UClGvEUx13urexHOyrGpAqMA",
+  "d": "2026-12-08"
+ },
+ "ivbDQZR6lIw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Les bonnes raisons d'être optimistes",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "IVF8RegoMDY": {
@@ -9400,6 +10352,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "J2svctHC7QM": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "HAUTE-SAVOIE. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "J2xGzJfaZDI": {
   "s": "doute",
   "r": "compilation ou durée longue : probablement plusieurs reportages assemblés",
@@ -9454,6 +10413,13 @@
   "r": "débat, table ronde, entretien ou balado",
   "t": "Faut-il parfois désobéir dans une démocratie? - [Re]penser le monde - [BALADO]",
   "c": "UCCJhranLjsKVzHdYJsgWB7g",
+  "d": "2026-12-08"
+ },
+ "J6w1oUuOG1w": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2026 - Débat 1er tour : Moulins (Allier)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "J99oFBtEsAE": {
@@ -9533,6 +10499,20 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "jd76_t_nVGw": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Régionales 2021 : la soirée du 2nd tour diffusée sur France 3 Auvergne-Rhône-Alpes (Partie 1)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
+ "jDem4TjA7lo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°26 : Fête de la science",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "JdVMeio5dhk": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -9596,6 +10576,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "jgqS33TLPT8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Débats du 1er tour - Élections législatives 2024 en Île-de-France",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "jguNLaTq1IE": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -9608,6 +10595,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Immersion au cœur de la GUERRE des GANGS au Salvador | ENQUÊTE EXCLUSIVE | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "jHHAwvpwQYY": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Clermont-Ferrand - Puy-de-Dôme - Débat 2nd tour des élections municipales 2026",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "jHlnsGTBVYM": {
@@ -9659,11 +10653,25 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "JJDgP9pRAWI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Covid 19, mauvais scénario pour les cinémas",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "JJlYcsEnels": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Le Parlement approuve la nomination d'Emmanuel Moulin en tant que gouverneur de la Banque de France",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "Jjt7j72yoiY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Lyes Louffok : enfant placé, il se bat pour les 400 000 jeunes de l'Aide sociale à l'enfance 🧒🏽",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "Jk7mJ5V1uhY": {
@@ -9678,6 +10686,13 @@
   "r": "même durée à la seconde qu'une autre vidéo de la même chaîne sur le même sujet : probablement le même film (gardé : Z6LdCjhhN5k / blhvPsX_QdY / 68LFgvnQ03s)",
   "t": "Crack, héroïne, alcool : ils racontent leur addiction",
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
+  "d": "2026-12-08"
+ },
+ "jkx8zltjLH0": {
+  "s": "doute",
+  "r": "magazine régional mêlant plateau et reportages (Enquêtes de Région)",
+  "t": "Enquêtes de Région : la vie entre les mains",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "jlTHwgY-Mwg": {
@@ -9743,6 +10758,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "jom-P3yQ0GE": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : débat du second tour à Fontaine (Isère)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "jOUgXdsHPrI": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -9762,6 +10784,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Arthur Delaporte, député Socialiste du Calvados | Politiques, à table !",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "jpUoowYBP3E": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Revoir l'Icarnaval 2017, le concours de déguisements de la Coupe Icare",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "JQp5j1rh6sg": {
@@ -9813,11 +10842,25 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "jsMdk-fcHHU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Votre Télé et Vous, Médias et Agriculture : comment sortir des clichés ? Bonus Internet",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "jT4VhnaF6y4": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Audition du SG de la défense et de la sécurité nationale sur les enjeux de l’économie de guerre",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "Jt856puju4Q": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Auvergne-Rhône-Alpes : Ma région en jaune ?",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "ju7yeZy8G5k": {
@@ -9916,6 +10959,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "L'INQUIÉTANT AVÈNEMENT DES ÉCOFASCISMES",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "k_MZqrbLmPo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 69 :  Femmes Entrepreneures",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "k-i-jsnmnao": {
@@ -10478,6 +11528,13 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "KsHwTfSNSTI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 42 : Les troubles de l'appetit",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "KsUSeMSq0H4": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -10590,6 +11647,13 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "kYM7EV9962A": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°37 : Vélo en ville",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "KYrVXMxlGPQ": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -10637,6 +11701,13 @@
   "r": "moitié du film Dans l'ombre du tyrannosaure, déjà retenu en version complète",
   "t": "LA VIE DES DINOSAURES, Partie 2/2 🦖 | Documentaire complet en Français 🇫🇷 | Le Tarbosaure",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "L_-FdWW8C-Q": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Evénements sportifs, comment s'adapter ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "L_6vZtvk_iI": {
@@ -10912,6 +11983,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "Lf9M-nM3e0k": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : débat du second tour à Chambéry (Savoie)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "lFCX9Knhezg": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -10952,6 +12030,13 @@
   "r": "même film qu'un épisode de série SLICE Docus",
   "t": "À la Conquête de la Cité Interdite :  Mission Jésuite en Chine Impériale | PARTIE 1 | SLICE HISTOIRE",
   "c": "UC85YiwWx6BC6SYR7wuMyG8A",
+  "d": "2026-12-08"
+ },
+ "LhbWvFcjzbg": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2026 - débat 1er tour : Annecy (Haute-Savoie)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "LHxBmO8A6YY": {
@@ -11101,6 +12186,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "Lp69B2t5cRo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°16 :  La garde alternée",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "LPEWjYZDBCM": {
   "s": "hors-sujet",
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
@@ -11127,6 +12219,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Manuel Valls sur les sur les projets de loi de programmation pour la refondation de Mayotte",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "lQGNXZXoSn0": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "L'ASM rapporte le Brennus à Clermont-Ferrand : voir ou revoir l'émission spéciale",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "lQNWmmNnqUs": {
@@ -11162,6 +12261,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "NAOMI KLEIN : « SEULE LA GAUCHE PEUT LUTTER CONTRE LE FASCISME »",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "lrFs54anue8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Anosmie et agueusie, on vous dit tout",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "LRm91Z3qn9E": {
@@ -11332,6 +12438,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "lZLtq5wkWuY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°10 :  La chasse",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "lzN7YJ8sF10": {
   "s": "hors-sujet",
   "r": "entretien filmé (format interview ou podcast), pas un documentaire",
@@ -11379,6 +12492,13 @@
   "r": "émission spéciale, format à vérifier (débat possible)",
   "t": "Envoyé spécial. Glyphosate : comment s'en sortir ? - 17 janvier 2019 (France 2)",
   "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
+ "M0W5luWQXyw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 68 : 2020, les bonnes résolutions",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "m2SGjZqcA0o": {
@@ -11619,6 +12739,13 @@
   "c": "UCUo1RqYV8tGjV38sQ8S5p9A",
   "d": "2026-12-08"
  },
+ "MGsjuMReGKs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Confinement, l'appel de la lecture ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "mgxOL5F1Wb0": {
   "s": "hors-sujet",
   "r": "émission de plateau / entretien / débat",
@@ -11640,6 +12767,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "mi3j4sUSgEk": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "HAUTE-LOIRE. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "MI6EocI3VVc": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -11652,6 +12786,13 @@
   "r": "entretien filmé (format interview ou podcast), pas un documentaire",
   "t": "J'aurais pu parler 5h de plus avec Alexandre Astier",
   "c": "UCUo1RqYV8tGjV38sQ8S5p9A",
+  "d": "2026-12-08"
+ },
+ "miDadrmrIAI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 62 : La tutelle",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "mIdSpmQ6Z7g": {
@@ -11689,6 +12830,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "mj3z6ZvWfh8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 50 : Environnement, se chauffer au bois",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "mKhf0Cl1H40": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -11701,6 +12849,13 @@
   "r": "TVMonaco : émission de plateau, podcast, best-of, retransmission ou cérémonie, pas un documentaire",
   "t": "ROCA SPHÈRE – Saison 2 Épisode 37 |",
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
+  "d": "2026-12-08"
+ },
+ "Ml7bqhHBklM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°24 : Les influenceurs",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "mlhzBMfwGUY": {
@@ -11722,6 +12877,13 @@
   "r": "même reportage possible qu'une autre mise en ligne de la chaîne (autre montage)",
   "t": "Juges aux affaires familiales : ils décident de la vie de vos enfants",
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
+  "d": "2026-12-08"
+ },
+ "MN9J-2EXQL4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #9",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "mNaxP6OI4mg": {
@@ -11750,6 +12912,13 @@
   "r": "en anglais ou en catalan, sans sous-titres français",
   "t": "Wildest beasts on Earth: Killer Whale | Documentary",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "Moqhsi1SeCM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°36 : La retraite",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "morhzeKg24k": {
@@ -11785,6 +12954,13 @@
   "r": "podcast filmé probable sur le paranormal ou la cryptozoologie",
   "t": "Spiritisme : aux origines du phénomène 👻 - Maisons hantées et fantômes (7/9)",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "mpp2pA_Idj8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Le vin en Ile-de-France",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "mPYzIQ6XTzk": {
@@ -11969,6 +13145,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "MyD-tVDKPXw": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "RHÔNE. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "MyUs0PbmOoY": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -12095,6 +13278,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "n83SlEEpu6k": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 87 :  Spéciale Festival de la BD à Angoulême",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "N9bBh4HfC0E": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -12170,6 +13360,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Le tabac en Suisse: de l’omniprésence aux restrictions",
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
+  "d": "2026-12-08"
+ },
+ "ND0T5pqvURs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #3",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "ndbEjkxhNZk": {
@@ -12326,6 +13523,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "NJwxCeRen3Q": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Vaccin anti-Covid, à vous de choisir",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Njz9NDUhqjo": {
   "s": "attente",
   "r": "série de portraits de routiers : titre de la série et ordre des épisodes à identifier (titres de vidéos sans rapport avec les résumés)",
@@ -12422,6 +13626,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "DR*GUE, DÉLITS ET INTERVENTIONS pour les GENDARMES de la Creuse - ENQUÊTE D'ACTION - M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "nPJNsWryrhs": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Législatives 2024 : le débat de la 1ere circonscription du Puy-de-Dôme",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "NPkDcpCwoq8": {
@@ -12627,6 +13838,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "NZxNP5d8RLA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Jeudi 20 mars 2014 : débat entre les candidats a la mairie de montreuil news",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "o_5qSBs1brw": {
   "s": "hors-sujet",
   "r": "émission de plateau / entretien / débat",
@@ -12641,11 +13859,32 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "o-mEkppkI2A": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : Débat du 2nd tour à Bourgoin-Jallieu (Isère)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "o-O-Ek_G_2A": {
   "s": "hors-sujet",
   "r": "débat, table ronde, entretien ou balado",
   "t": "Coeur d'encre | Kanatuut : La Chasseresse | Natasha Kanapé Fontaine",
   "c": "UC0r8F1TWVFI_Fum1P-4SIQw",
+  "d": "2026-12-08"
+ },
+ "o-Zgsf7IfKI": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Grand débat du doc «Homophobie ? pas mon genre !»",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
+ "O0t3hE5MkbI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Covid, Mauvais pour l'homme, bon pour la planète ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "o1wOapIYnE0": {
@@ -12662,6 +13901,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "O2jj7ze327k": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 74 : Seniors et crédit immobilier",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "o3eRGfXk7tk": {
   "s": "doute",
   "r": "compilation ou durée longue : probablement plusieurs reportages assemblés",
@@ -12674,6 +13920,13 @@
   "r": "partie seule d'un film en deux parties ; le film complet semble publié ailleurs",
   "t": "Mousson, la saison des pluies - (2/2)",
   "c": "UCKUzH7k6ImUjNStZJfz72Ng",
+  "d": "2026-12-08"
+ },
+ "O3skXEpOkig": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°34 : Les féculents",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "O4MDvBdSYHA": {
@@ -12753,6 +14006,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "o7UsBBGC7fs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Egalité homme femme au travail",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "O87stLbmJwU": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -12823,6 +14083,13 @@
   "c": "UCCauEjHzPXxGer8af3u4x5g",
   "d": "2026-12-08"
  },
+ "ODdj8SxHpXA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Fin du plastique, un horizon lointain ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "OdLgUzNPD-k": {
   "s": "doute",
   "r": "compilation ou durée longue : probablement plusieurs reportages assemblés",
@@ -12863,6 +14130,13 @@
   "r": "entretien ou émission de plateau",
   "t": "Entretien avec Jean Tinguely (1980)",
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
+  "d": "2026-12-08"
+ },
+ "ofYRTgLA2y0": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2026 : Débat 2nd tour : Saint-Etienne (Loire)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "ohy-Kr0Knww": {
@@ -13166,6 +14440,13 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "ox_jKi4tvfs": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Emission spéciale : 60 ans du circuit de Charade",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "OYIEOmd7Yqg": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -13250,6 +14531,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "p3TtinsKpjU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°40 : Vegan",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "p56EE0N1NGE": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -13320,6 +14608,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "P8wEmabmNoE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Le boom du sport sur mesure",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "P9Pq6bq4VmM": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -13369,6 +14664,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "paweiiON8Is": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "REPLAY. ICARNAVAL 2025 : revivez le concours des déguisements aériens insolites de la Coupe Icare",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "Pb2FGyt2m2M": {
   "s": "hors-sujet",
   "r": "en anglais ou en catalan, sans sous-titres français",
@@ -13395,6 +14697,13 @@
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
   "t": "Eau et huile de coco, au-delà du marketing ! ABE-RTS",
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
+  "d": "2026-12-08"
+ },
+ "pbYJDha79BM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Procrastination : quels remèdes ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "pc23PA7mJcQ": {
@@ -13472,6 +14781,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "RELATIONS AMOUREUSES : QUE FAIRE AVEC LES “CONNARDS” ?",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "PeGT-pPSrcM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2015 en Ile-de-France 2nd tour Soirée spéciale 2ème partie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "PEHh5EuTjYs": {
@@ -13565,6 +14881,13 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "PgXLz15WK3U": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Confinement, le sport comme échappatoire ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "pH0vIOktCxw": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -13654,6 +14977,13 @@
   "r": "format explicatif face caméra ou témoignages en plateau, entre entretien et documentaire",
   "t": "Nicolas Sarkozy est en prison : le « pacte de corruption » Sarkozy/Kadhafi expliqué (Fabrice Arfi) ",
   "c": "UCUo1RqYV8tGjV38sQ8S5p9A",
+  "d": "2026-12-08"
+ },
+ "pko5CDLW9hM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Soignants applaudis et après ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "pLKUVCaRFNw": {
@@ -13752,6 +15082,20 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "La secte du temple solaire qui a secoué les années 90 - L'Histoire continue",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "pQ0bHubP5zo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°22 : La mémoire",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "pQqLd6O68Tk": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 64 : Se déplacer sans se ruiner",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "pQwMUW4wLac": {
@@ -13901,6 +15245,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "Px8nkrvf-U8": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Pollution de l'air : Nicolas Hulot à Chamonix pour débattre avec les associations",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "pYhcIj66CfA": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -13920,6 +15271,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "The dangerous road to Suriname’s Gold Mines",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "pZhX67nWAl8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Méditation, le remède anti-stress",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "PZO6iHYYViQ": {
@@ -14027,6 +15385,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "Q2fTKOMTNf4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 98 : Acheter en vrac",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Q2Oc7aM6hrM": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -14041,11 +15406,32 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "Q3gGMeF4VIo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2021 en Essonne : le Grand Débat des candidats avant le 1er tour",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Q4p-m4cJ7Wk": {
   "s": "hors-sujet",
   "r": "concours télévisé",
   "t": "La finale des étoiles du chocolat belge E03",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "Q5aAvDD16UQ": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : le débat du 2nd tour à Aurillac (Cantal)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
+ "q5law1i_Inw": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "LOIRE. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "q5qybXmlgns": {
@@ -14090,6 +15476,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "q84DPt7P1QU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Comment bien préparer sa succession",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "q86IScbLcOY": {
   "s": "doute",
   "r": "même film possible qu'une autre mise en ligne de la chaîne (autre montage ou autre titre)",
@@ -14102,6 +15495,13 @@
   "r": "entretien ou émission de plateau",
   "t": "Gros plan sur Simone Signoret (1980)",
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
+  "d": "2026-12-08"
+ },
+ "q8KWA71T4nY": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : voir ou revoir le débat de Montluçon (Allier)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "q901MEnqRJU": {
@@ -14153,6 +15553,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "qCht2-cZes8": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2026 - débat 1er tour : Grenoble (Isère)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "QCROLwg0nJg": {
   "s": "doute",
   "r": "partie 2 seule, partie 1 introuvable",
@@ -14179,6 +15586,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Walibi fête ses 50 ans : histoire d'un parc d'attractions belge - L'Histoire continue",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "qDEZpU7llLo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux BEST OF N°1 du 11-01-2019",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "qDJh9YyM3nc": {
@@ -14256,6 +15670,13 @@
   "r": "version anglaise sans sous-titres FR manuels (vérifié par l'API captions)",
   "t": "Syria: What Happened to the Leaders of the Revolutionaries (UNCENSORED CUT)",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "QgCQdXAeY0E": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Silence Brisé, le débat",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "QGK08sHwW0g": {
@@ -14426,11 +15847,25 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "qP83eUgM3n4": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Législatives 2024 : le débat de la 1ère circonscription de Haute-Loire",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "qpF0gv9aCIk": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
   "t": "Les secrets de la sonde JUICE 🚀 | Scope | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "QptdFU-3gsc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°39 : Lutter contre le gaspillage alimentaire",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "QQ4I6lqXyes": {
@@ -14466,6 +15901,13 @@
   "r": "extrait d'une émission déjà au catalogue",
   "t": "Pourquoi la Toscane est inoubliable ? | Documentaire | France TV",
   "c": "UCRWhwFtif1T5mpFokTUnu6g",
+  "d": "2026-12-08"
+ },
+ "qrN9a7qSPCQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Bien préparer sa retraire",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "qrThZ6SQfJE": {
@@ -14510,11 +15952,25 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "QsY5B-VAyyg": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municpales 2026 : débat 1er tour : Saint-Etienne (Loire)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "qT7yCHbryQ0": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Audiovisuel Public : Audition des représentants d’Arte France et de TV5 Monde - 7/04/2026",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "Qt8_AhO9LwI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 97 : Spéciale ENSEMBLE CONTRE LE VIRUS",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "Qt92vZAyP1s": {
@@ -14741,6 +16197,13 @@
   "c": "UCEFGCs68E9Vr5te5qZuJsbg",
   "d": "2026-12-08"
  },
+ "r4XBaXGZIwY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Élections législatives 2024 :  débat de l'entre-deux-tours - Paris Ile-de-France",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "R5-7N-spGy8": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -14781,6 +16244,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "GARY STEVENSON : LE MILLIONNAIRE QUI VEUT TAXER LES RICHES",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "raZveWvlOIo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux Spéciale Salon de l'agriculture, jour 1",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "rbGga2ZZabs": {
@@ -14825,6 +16295,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "rd6O9swjJY0": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Rénovation énergétique, mode d'emploi",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "RDA46vjpFCQ": {
   "s": "attente",
   "r": "extrait (~45 min) d'une enquête Cash plus longue — décision sur les extraits",
@@ -14844,6 +16321,13 @@
   "r": "interview / jeu de rôle (titre)",
   "t": "Brigitte Bardot: Confessions of the Icon - Exclusive interview",
   "c": "UC38MST1QfDAypgrjjr6FPBw",
+  "d": "2026-12-08"
+ },
+ "rFj3J46Yotw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 43 : La chirurgie esthetique",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "rFL2LIQ8mdg": {
@@ -14888,6 +16372,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "RhhyS9kLgrI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°26 : Le mensonge",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "rhHYwlifePA": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -14928,6 +16419,20 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Effets psychologiques de Tiktok sur les mineurs : Audition d'Amélie Ebongué à l'Assemblée",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "rjaGfiMx2n8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2015 Soirée spéciale 1er tour 2ème partie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "rJPGYpmlkzI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 66 : BestOf",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "RjZ7Qfvqn1Y": {
@@ -14984,6 +16489,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Ils dépensent jusqu’à 6 000 € pour assister au retour de Céline Dion | UN JOUR, UN DOC | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "rmmqRlKX_H8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Vivre à coté d'un site Seveso",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "RmpnALOO3gU": {
@@ -15089,6 +16601,13 @@
   "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
   "t": "Intelligence artificielle : Elles ont été victimes de montages sexuels truqués | Envoyé spécial",
   "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
+  "d": "2026-12-08"
+ },
+ "rQYROlaFJ6w": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Assurance annulation, quels sont vos droits ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "RR3ebXnOX0g": {
@@ -15266,6 +16785,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "ry1wrUNil40": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #2",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "RYUFXJS944k": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -15350,6 +16876,13 @@
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
   "d": "2026-12-08"
  },
+ "s5gV2d-jxn4": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "CANTAL. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "s5Tvv3CT8Dc": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -15383,6 +16916,13 @@
   "r": "autre montage possible d'une œuvre du catalogue (immersion-au-coeur-de-la-droite-radicale, paradis-fiscaux-le-casse-du-siecle, justice-des-mineurs)",
   "t": "Tribunal pour enfants",
   "c": "UCYFI5PGuw_34XaA3SGDkQOQ",
+  "d": "2026-12-08"
+ },
+ "S9JpjAtOypQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°35 : Assurance vie, le meilleur placement",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "SA6i-wntMJQ": {
@@ -15455,6 +16995,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "scVXKtHMUDg": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "DRÔME. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "SCwJfkiBLqE": {
   "s": "doute",
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
@@ -15502,6 +17049,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "\"LA SEULE RELIGION QUI NOUS EMMERDE, C'EST LA RELIGION CAPITALISTE\"",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "SF2EXaH7R5k": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Législatives 2024 : le débat de la 2e circonscription de l'Allier",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "sFLwAyxkxOc": {
@@ -15616,11 +17170,32 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "SJ1vxHvoWsw": {
+  "s": "doute",
+  "r": "portrait en format entretien possible, à vérifier",
+  "t": "Sabrina Krief : Dans le secret des chimpanzés | Le parcours exceptionnel d'une primatologue 🐒",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "sk2apVlrY4Q": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : S'habiller éthique, une tendance sur mesure",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "skksECE4wVM": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
   "t": "Le scandale des déchets chimiques de Love Canal - L'Heure H",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "sLBW_ezBWlQ": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "REPLAY. Dimanche en Politique : Coup de chaud sur nos stations",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "Sm19HLEwk9Y": {
@@ -15819,6 +17394,13 @@
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
   "d": "2026-12-08"
  },
+ "sU_LotJcbSs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Education, une remise à niveau personnelle ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "SUBdUHHR77Y": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -15903,6 +17485,13 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "SwGPfORvP2Y": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°13 : La Sécurité routière",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "SWUNkxUz1Uc": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -15922,6 +17511,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "COSTA RICA : le business caché des retraites spirituelles | ENQUÊTE EXCLUSIVE | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "sY78avlTdxo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #1",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "sYAQ3JOJzZ8": {
@@ -15973,11 +17569,25 @@
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
   "d": "2026-12-08"
  },
+ "T_0cuW8I67M": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Confinement, une expérience de vie ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "t_AXn_BXMFo": {
   "s": "hors-sujet",
   "r": "fiction",
   "t": "La cabane",
   "c": "UCZjdtJqy8gQoorbHNhwQHtA",
+  "d": "2026-12-08"
+ },
+ "t_lZ-u9EXws": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Vélo, une tendance durable",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "t_YXwoEVxjw": {
@@ -16034,6 +17644,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "UN RAPPORTEUR DE L’ONU ALERTE SUR LA RÉPRESSION DES DÉFENSEURS DE L'ENVIRONNEMENT",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "T4gqgRhzVoo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Paris 14e (75) Débat du 25 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "t4QBqZgBVOw": {
@@ -16127,6 +17744,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "TbaMDAV_G6c": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2015 Soirée spéciale 1er tour en Ile-de-France 3ème partie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "TbCcTLTx94k": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -16174,6 +17798,13 @@
   "r": "essai poétique ou film d'art plutôt que documentaire",
   "t": "Ô ou l'invisible enfant",
   "c": "UCZjdtJqy8gQoorbHNhwQHtA",
+  "d": "2026-12-08"
+ },
+ "TcWNY8bb4GA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Toki Woki N°5 avec UÉLÉ LAMORE",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "tdb13b6ADvI": {
@@ -16316,6 +17947,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "tJotccUDaPE": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Législatives 2024 : le débat de la 5e circonscription de l’Isère",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "tjQh5TF088o": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -16379,6 +18017,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "Tn-gfFj9QfU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le brame du cerf : une heure en forêt #5",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "tnAU7AyoOeU": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -16391,6 +18036,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Florence Portelli | Politiques, à table !",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "TnMecHJiEEM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "La traversée de Paname 🚶🥾",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "touWQBLUSr4": {
@@ -16463,6 +18115,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "Tr_9Wc6Vg1s": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Législatives 2024 : le débat de la 4e circonscription du Puy-de-Dôme",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "tR_XEtzivW8": {
   "s": "attente",
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
@@ -16531,6 +18190,13 @@
   "r": "langue à vérifier : les métadonnées indiquent un audio anglais sans sous-titres français",
   "t": "Le destin insensé du neveu du Fürher et de sa descendance",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "Tu9ycmkwDdI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : La magie de Noël",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "tUPXnSxuAPQ": {
@@ -16659,6 +18325,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "U2ZKpxQ163E": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "SAVOIE. Élections départementales 2021 : le débat du premier tour",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "U3sXiQtp95E": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -16687,6 +18360,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "u8ZOF92ei8g": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Refaire sa vie à tout âge",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "u9FuVdepXBg": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -16699,6 +18379,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Pénurie de médecins : qui pour nous soigner demain ? | Le débat de la grande séance",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "uB6THE8tOow": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Midi en France du 25/02/2015",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "UBItChvqexI": {
@@ -16834,6 +18521,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "uHU_dpO6nig": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Régionales 2021 : la soirée du 2nd tour diffusée sur France 3 Auvergne-Rhône-Alpes (Partie 2)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "UHu6RCfZa1I": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -16888,6 +18582,13 @@
   "r": "entretien ou émission de plateau",
   "t": "Entretien avec Sergio Leone (1974)",
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
+  "d": "2026-12-08"
+ },
+ "UKB3VikKkQ8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 61 : S'habiller en seconde main un vrai geste écolo",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "ukFowftCECo": {
@@ -17035,6 +18736,13 @@
   "r": "podcast filmé probable sur le paranormal ou la cryptozoologie",
   "t": "Le grand serpent de mer : imaginaire ou créature des fonds marins ? - Créatures Mystérieuses (2/10)",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "UQe2WeqKHrI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2021 en Seine-Saint-Denis : le grand débat avant le 1er tour",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "uQuUWlqO1JA": {
@@ -17261,6 +18969,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "v-rvrhr9_T0": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°37 : Le phénomène e-sport",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "v0wOkadtjr4": {
   "s": "hors-sujet",
   "r": "débat, entretien ou émission spéciale en direct",
@@ -17280,6 +18995,13 @@
   "r": "film en version originale probable : VF ou VOSTFR incrusté ? langue à vérifier",
   "t": "Trois pères et un bébé | Documentaire | ARTE",
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
+  "d": "2026-12-08"
+ },
+ "V2q3CztCrxo": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°33 : Bientraitance des personnes âgées",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "V2yr9N2jK-0": {
@@ -17343,6 +19065,13 @@
   "r": "programme sans description, nature non identifiée (documentaire ou divertissement ?)",
   "t": "Dead By Dawn | Saison 1 Épisode 1 | La colline a des yeux (épisode complet)",
   "c": "UC6dMVNhZmJYFf7SPv1WLMuQ",
+  "d": "2026-12-08"
+ },
+ "V7PIJ0o3EKE": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Spéciale ENSEMBLE CONTRE LE VIRUS Provence-Alpes-Côte d'Azur",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "v8ECaUU5vRc": {
@@ -17436,6 +19165,13 @@
   "c": "UCKUzH7k6ImUjNStZJfz72Ng",
   "d": "2026-12-08"
  },
+ "vcgWqSYc2ao": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Masque, entre protection et accessoire de mode",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "vCj4kYVOdtk": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -17469,6 +19205,13 @@
   "r": "émission à plusieurs sujets sans lien",
   "t": "Réforme de l'éducation/Budget climat - Des idées pour le Québec",
   "c": "UCCJhranLjsKVzHdYJsgWB7g",
+  "d": "2026-12-08"
+ },
+ "vDKdkOmZ18Y": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Elections Régionales et Départementales : la soirée du 1er tour sur France 3 Rhône-Alpes (Partie 3)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "vdV-_5SWP9s": {
@@ -17730,6 +19473,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "VohtrhCeiC0": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Cocooner son intérieur",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "VOzd3RdskeY": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -17833,6 +19583,13 @@
   "r": "émission à plusieurs sujets sans lien (intégrale de magazine)",
   "t": "Envoyé spécial. L'intégrale de 9 novembre 2017 (France 2)",
   "c": "UCCauEjHzPXxGer8af3u4x5g",
+  "d": "2026-12-08"
+ },
+ "VTFXRiZg5NM": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020. Moulins : le débat des quatre candidats",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "VTFXXV_3x9Q": {
@@ -17975,6 +19732,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "VYXSA4-MM_M": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°27 :  La glottophobie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "VYxw53cQp3I": {
   "s": "hors-sujet",
   "r": "doublon VIDOC (même film déjà retenu)",
@@ -18001,6 +19765,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Annie Cordy : 70 ans de bonheur sur scène - L'Heure H",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "W_A4ojGAm_4": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2026 Débat 1er tour - Lyon",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "W-MLtGeyDgs": {
@@ -18052,11 +19823,25 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "W6f_vOwGa24": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Toki Woki N°6 avec Pedro Winter",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "w79wf179JBE": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Attaque devant les anciens locaux de Charlie Hebdo | Ça Vous Regarde – 25/9/2020",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "W7DhJQFOzas": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Une rentrée pas comme les autres",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "w7OMZ_wVm1w": {
@@ -18071,6 +19856,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "L'AVENIR DE L'HUMANITÉ SE JOUE EN AFRIQUE",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "W9-a4Qif9eM": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : le débat du 2nd tour à Chamalières (Puy-de-Dôme)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "w9DHT06yQqs": {
@@ -18106,6 +19898,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "LA FRANCE EST-ELLE STRUCTURELLEMENT RACISTE ? (OUI)",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "WAv9v0AL91c": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Législatives 2024 : soirée électorale 30 juin 21h10",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "Wb_OR4IvVyI": {
@@ -18190,6 +19989,13 @@
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
   "t": "Crevettes : tout n'est pas rose ...ABE-RTS",
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
+  "d": "2026-12-08"
+ },
+ "wDkbJiFifPA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Fontainebleau (77) Débat du 22 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "WDSitvFTcSA": {
@@ -18325,6 +20131,13 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "WjE_qJ3jaQs": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Législatives. Les enjeux dans la première circonscription de la Loire dans “Dimanche en politique”",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "WJhfPW96vJc": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -18400,6 +20213,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "SURRÉALISME : LA RÉVOLUTION TOTALE QUI A ÉCHOUÉ (OU PAS) - ÉPISODE 17 ",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "wlvr6od8k40": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : le débat du 2nd tour à Montluçon (Allier)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "WmLcDwiJZ4E": {
@@ -18479,6 +20299,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "wOKkm4_pKlQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "SIA 2015 : Le Calvados aux petits soins pour ses chevaux",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "WOMv_WufPqQ": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -18491,6 +20318,13 @@
   "r": "méga-épisode : compilation de plusieurs films",
   "t": "Irlande : Un Siècle de Lutte pour la Liberté et la Reconnaissance | MEGA EPISODE | SLICE HISTOIRE",
   "c": "UC85YiwWx6BC6SYR7wuMyG8A",
+  "d": "2026-12-08"
+ },
+ "woWIHmlYAXY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : L'accès à l'IVG pendant le confinement",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "wp_B-vZ9zJo": {
@@ -18556,6 +20390,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "WqWku8XUfa0": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Spectacles, vivement la reprise !",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "wR1bDQPd9uU": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -18603,6 +20444,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Vacances d'été : ces destinations qui coûtent VRAIMENT moins cher - CAPITAL - M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "wTnFxyXM8W4": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Le tatouage, un marqueur identitaire",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "wTO9qyYUo20": {
@@ -18822,6 +20670,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "X-eAxPXcJKQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°02 : La méditation",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "x-HBo_jozw8": {
   "s": "attente",
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
@@ -18850,11 +20705,32 @@
   "c": "UCQv64BhRo8Rit_3mz66-Fcg",
   "d": "2026-12-08"
  },
+ "x1d4SSj5U1E": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Immobilier, la nouvelle donne",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "x1UeRv3-I3g": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "DEVENIR FASCISTE : MODE D’EMPLOI",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "x2CCsHM_aNM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 93 : Refaire sa vie quand on est senior",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "x34CyF6vgWw": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Covid-19, l'innovation en temps de crise",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "X3IWnFxCoCI": {
@@ -18885,6 +20761,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "X766R0a1qDA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 53 :  L' art de recevoir",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "x7EmrIyylSA": {
   "s": "doute",
   "r": "émission de plateau avec reportages, format à vérifier",
@@ -18911,6 +20794,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Commission de la Défense : les premiers enseignements stratégiques de la crise iranienne - 2/07/2025",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "X9TMv730FAI": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 67 :  Revendre ses cadeaux de Noël sur le web",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "XA0bk6twHzc": {
@@ -18990,6 +20880,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "xel_gzK9y8A": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°28 : Les engrais",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "xEmZQvlPkWc": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -19044,6 +20941,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Romain Meder, chef cuisinier | Politiques, à table !",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "xGJi6x6u0EM": {
+  "s": "doute",
+  "r": "magazine régional mêlant plateau et reportages (Enquêtes de Région)",
+  "t": "Enquêtes de région : street art et cinéma d'animation",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "xGSqKFBuW74": {
@@ -19193,6 +21097,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "XNd2dtRZi_s": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2021 dans le Val-d'Oise : le grand débat des candidats",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "xNo-Nby_RUw": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -19310,6 +21221,13 @@
   "r": "divertissement automobile avec un influenceur (POG) : nature documentaire à vérifier",
   "t": "Gumball 3000 : dans les coulisses de la course la plus folle du monde | POG | Épisode 1",
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
+  "d": "2026-12-08"
+ },
+ "XVb8tohbp0c": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Christophe Alévêque : “Le trou noir, l'épilogue\"",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "XvM20KSFYo0": {
@@ -19501,6 +21419,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "y0e2cpvJCa0": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Télémédecine : la nouvelle norme ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "y0kNXL58exo": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -19613,6 +21538,13 @@
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
   "d": "2026-12-08"
  },
+ "yBptOo6zml8": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Confinement, l'appel de la nature",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "YBwXmNjvDNQ": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -19634,11 +21566,25 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "ycOo-LVFLSQ": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Le débat des représentants des partis",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "YDdieA1nISw": {
   "s": "doute",
   "r": "compilation ou durée longue : probablement plusieurs reportages assemblés",
   "t": "Au cœur des villes les plus DANGEREUSES au MONDE",
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
+  "d": "2026-12-08"
+ },
+ "yDLCPC40rBA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Législatives 2024 : soirée électorale 30 juin 19h50",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "ye9B4PKL0fs": {
@@ -19704,6 +21650,13 @@
   "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
   "d": "2026-12-08"
  },
+ "YhtEtHBgBpA": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "9H50 Le matin en Ile-De-France du 15 novembre 2018 N°41",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "YhVH9_PYITQ": {
   "s": "hors-sujet",
   "r": "FRANCE 24 : débat / replay / magazine (titre)",
@@ -19737,6 +21690,13 @@
   "r": "langue à vérifier (titre français, métadonnées non françaises)",
   "t": "Iran : comment Cécile Kohler et Jacques Paris ont survécu à 1 277 jours de détention |Envoyé spécial",
   "c": "UCCW8LiIHzE2y-eBF8y8H8Vw",
+  "d": "2026-12-08"
+ },
+ "yk22qXZ6-Qs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux :  Le symbole du baccalauréat",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "YKPIX9vZyY0": {
@@ -19816,6 +21776,13 @@
   "c": "UCRWhwFtif1T5mpFokTUnu6g",
   "d": "2026-12-08"
  },
+ "Yp2CMl4caEg": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Elections Municipales 2020 : Saint-Denis (93) Débat du 18 juin 2020",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "YPbnPaZFh0k": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -19828,6 +21795,13 @@
   "r": "autre montage possible d'un film déjà retenu sur la même chaîne (durée et résumé proches) : à vérifier",
   "t": "Les réseaux de trafic d'animaux - Documentaire",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "Yps6VpZwLk8": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : débat sur les enjeux à Firminy (Loire)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "YQayX26U_oU": {
@@ -19949,6 +21923,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "YuRESVFcjxY": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Édition spéciale - La Grande Odyssée Savoie Mont Blanc",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "Yv-NJch9Jfw": {
   "s": "attente",
   "r": "extrait (~45 min) d'une enquête Cash plus longue — décision sur les extraits",
@@ -20019,6 +22000,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "yzANalwapL0": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°exceptionnel au SIA 2019",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "YZdhHXZ1Ctw": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -20054,6 +22042,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "yzZc0lBLEpU": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N°14 : Les tatouages",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "z-_vCMrsMKU": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -20066,6 +22061,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "85 salariés et 1 000 couverts : au cœur d'une brasserie mythique à Nancy | 66 MINUTES | M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "Z0JWFSgZGsk": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Départementales 2015 en Ile de France 2nd tour Soirée spéciale 3ème partie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "z162JbBICo0": {
@@ -20159,6 +22161,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "z7NYRyDUibM": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Législatives 2024 : soirée électorale 7 juillet 21h10",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "Z7znQbkZXtI": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -20201,6 +22210,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "zagk-pskHqQ": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : Débat du 2nd tour à Ambert (Puy-de-Dôme)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "zaqE8eQ_LdA": {
   "s": "attente",
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
@@ -20241,6 +22257,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "DONALD TRUMP : HYPER CAPITALISME, RACISME ET EXTRÊME DROITE",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "zCl6CIAVgqs": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Comprendre et bien traiter l'épilepsie",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "zCSqVBQne1E": {
@@ -20341,11 +22364,25 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "ZH1AMXz0xcg": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Paris : le grand débat",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
  "zh1rhLccVAw": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Jean-François Rousset, député \"Ensemble pour la République\" de l'Aveyron | Politiques, à table !",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "ZhAUSUFMfwk": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux : Télétravail, stop ou encore ?",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "zhMxn4NMrdQ": {
@@ -20360,6 +22397,13 @@
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
   "t": "Terreur au Lake Club",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "zHUOEizRxhc": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Législatives 2024 : soirée électorale 30 juin 22h10",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
  "Zi4PxcmI3GI": {
@@ -20614,6 +22658,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "zsNdm2g1yFA": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Débat 1er tour : Clermont-Ferrand (Puy-de-Dôme)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
  "zsUeRRg4ap8": {
   "s": "doute",
   "r": "compilation ou durée longue : probablement plusieurs reportages assemblés",
@@ -20626,6 +22677,20 @@
   "r": "entretien filmé (format interview ou podcast), pas un documentaire",
   "t": "Le scénario catastrophe qui arrive avec l'IA. (feat. Yoshua Bengio, l'un des \"parrains\" de l'IA)",
   "c": "UCUo1RqYV8tGjV38sQ8S5p9A",
+  "d": "2026-12-08"
+ },
+ "Zt4y7nU1gLY": {
+  "s": "hors-sujet",
+  "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
+  "t": "Ensemble c'est mieux N° 44 : Les toits végétalisés",
+  "c": "UCJgNMdfAExlU7MwHlET6XCw",
+  "d": "2026-12-08"
+ },
+ "ZTgKyYwRoEw": {
+  "s": "hors-sujet",
+  "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
+  "t": "Municipales 2020 : débat sur les enjeux à Villeurbanne (Métropole de Lyon)",
+  "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
  "ZtjihhTnYHk": {

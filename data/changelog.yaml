@@ -1,5 +1,21 @@
 - date: 2026-12-08
   type: scan
+  text: "France 3 Paris Île-de-France : 6 documentaires (talk-shows, débats et directs écartés)"
+  works:
+    - attentats-de-janvier-2015-un-proces-hors-norme-2021
+    - banggi-et-les-nenettes-2018
+    - draguer-en-haute-societe-2026
+    - le-maitre-et-la-mitre-2021
+    - mirapolis-l-incroyable-crash-du-disneyland-francais-2026
+    - putain-de-travail-2026
+- date: 2026-12-08
+  type: scan
+  text: "France 3 Auvergne-Rhône-Alpes : 2 documentaires (débats et émissions politiques écartés)"
+  works:
+    - silence-brise-2018
+    - legende-verte-et-gueules-noires-2026
+- date: 2026-12-08
+  type: scan
   text: "Immersion (agrégateur) : 283 reportages de société (précarité, justice, santé, international) ; compilations et doublons écartés"
   works:
     - je-n-ai-jamais-entendu-ma-voix-le-combat-2026
