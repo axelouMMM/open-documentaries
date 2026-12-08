@@ -503,6 +503,33 @@
       label: { fr: Services publics }
     - slug: loisirs-tourisme
       label: { fr: Loisirs & tourisme }
+      children:
+        - slug: parcs-d-attractions
+          label: { fr: Parcs d'attractions & de loisirs }
+        - slug: campings-camping-cars
+          label: { fr: Campings & camping-cars }
+        - slug: croisieres-yachts
+          label: { fr: Croisières & yachts }
+        - slug: hotels-palaces
+          label: { fr: Hôtels & palaces }
+        - slug: clubs-de-vacances-colonies
+          label: { fr: Clubs de vacances & colonies }
+        - slug: stations-balneaires-et-de-ski
+          label: { fr: Stations balnéaires & de ski }
+        - slug: tourisme-de-luxe-jet-set
+          label: { fr: Tourisme de luxe & jet-set }
+        - slug: vacances-petit-budget
+          label: { fr: Vacances à petit budget }
+        - slug: arnaques-de-vacances
+          label: { fr: Arnaques & pièges des vacances }
+        - slug: fetes-festivals-foires
+          label: { fr: "Fêtes, festivals, foires & guinguettes" }
+        - slug: surtourisme
+          label: { fr: Surtourisme & tourisme de masse }
+        - slug: tourisme-alternatif
+          label: { fr: Tourisme solidaire & alternatif }
+        - slug: saisonniers-metiers-du-tourisme
+          label: { fr: Saisonniers & métiers du tourisme }
     - slug: droits-humains
       label: { fr: Droits humains & dissidence }
       children:
