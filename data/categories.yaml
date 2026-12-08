@@ -792,6 +792,14 @@
               label: { fr: "Charité, solidarité & associations" }
             - slug: pauvrete-dans-le-monde
               label: { fr: Pauvreté dans le monde }
+        - slug: ultra-riches
+          label: { fr: Ultra-riches & grandes fortunes }
+        - slug: classes-moyennes-declassement
+          label: { fr: Classes moyennes & déclassement }
+        - slug: inegalites-dans-le-monde
+          label: { fr: Inégalités dans le monde }
+        - slug: penser-les-inegalites
+          label: { fr: "Penser les inégalités : idées & solutions" }
     - slug: vieillesse
       label: { fr: Vieillesse & dépendance }
     - slug: services-publics
