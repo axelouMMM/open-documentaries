@@ -1,0 +1,19 @@
+title: Immersion sur le Charles-de-Gaulle, le géant nucléaire
+description: "Les secrets du seul porte-avions nucléaire d'Europe, de sa propulsion atomique aux missions de combat en Afghanistan : retour de mission, pont d'envol et catapultes."
+format: unitaire
+approaches: [ immersion ]
+categories: [ armees-defense, maritime ]
+tags: [ porte-avions, charles de gaulle, propulsion nucleaire ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 9CzYcCGYcs8, durationSec: 3159 }
+    uploadedAt: 2026-07-05
+    views: 28068
+    likes: 317
+    status: disponible
+    checkedAt: 2026-12-08

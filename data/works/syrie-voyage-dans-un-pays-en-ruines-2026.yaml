@@ -1,0 +1,22 @@
+title: La Syrie de Bachar el-Assad, voyage dans un pays en ruines
+description: Après douze ans de guerre civile, la Syrie est ravagée et Bachar el-Assad toujours au pouvoir. En février, un tremblement de terre aggrave encore la situation humanitaire.
+format: unitaire
+approaches: [ immersion ]
+categories: [ guerre-en-syrie ]
+tags: [ syrie, seisme 2023, crise humanitaire ]
+countries: []
+period:
+  start: 2023
+  end: 2023
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: cPRtpodj6zs, durationSec: 3146 }
+    uploadedAt: 2026-09-17
+    views: 199538
+    likes: 803
+    status: disponible
+    checkedAt: 2026-12-08

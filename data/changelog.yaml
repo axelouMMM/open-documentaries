@@ -1,5 +1,47 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — agrégateurs (Investigation)
+  works:
+    - mali-un-convoi-de-116-vehicules-2026
+    - 13-novembre-comment-la-cellule-s-est-organisee-2026
+    - 13-novembre-la-nuit-qui-a-bouleverse-la-france-2026
+    - afghanistan-le-combat-des-forces-francaises-2026
+    - afghanistan-le-retour-des-talibans-2026
+    - ile-maurice-les-bidonvilles-2026
+    - bielorussie-une-dictature-ordinaire-2026
+    - caracas-l-industrie-du-kidnapping-2026
+    - le-charles-de-gaulle-entre-en-guerre-2026
+    - immersion-sur-le-charles-de-gaulle-2026
+    - chaos-en-syrie-djihadistes-et-rebelles-2026
+    - djihadisme-enquete-au-coeur-du-systeme-carceral-2026
+    - enquete-en-siberie-2026
+    - immersion-au-coeur-de-la-droite-radicale-2026
+    - etats-unis-quand-les-femmes-tirent-2026
+    - femmes-de-guerre-2026
+    - gangs-de-guyane-le-narcotrafic-2026
+    - grand-banditisme-les-nouvelles-armes-des-caids-2026
+    - le-stage-jaguar-de-la-legion-etrangere-2026
+    - l-armee-francaise-dans-l-enfer-de-la-jungle-2026
+    - immigration-l-europe-face-a-un-afflux-historique-2026
+    - infiltration-chez-les-black-blocs-2026
+    - iran-contre-occident-2026
+    - femmes-et-enfants-de-djihadistes-dans-les-camps-syriens-2026
+    - le-piege-de-menaka-2026
+    - les-ch-tis-d-allah-le-gang-de-roubaix-2026
+    - les-guerres-cachees-contre-daesh-2026
+    - les-revenants-de-daesh-2026
+    - marbella-chaos-dans-la-ville-du-luxe-2026
+    - miami-la-capitale-des-trafics-2026
+    - la-formation-des-commissaires-de-police-2026
+    - rwanda-le-pays-le-plus-autoritaire-2026
+    - syrie-voyage-dans-un-pays-en-ruines-2026
+    - tensions-raciales-aux-usa-2026
+    - terminus-palestine-2026
+    - tony-comiti-face-a-pablo-escobar-2026
+    - trafic-d-armes-les-gangs-qui-defient-l-europe-2026
+    - le-blanchiment-d-or-sale-en-suisse-2026
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — agrégateurs (Un Max de documentaires)
   works:
     - dans-les-coulisses-de-l-ecole-de-guerre-2026
@@ -113,7 +155,6 @@
   text: Scan par l'API officielle — agrégateurs (Documentaire Société)
   works:
     - 11-septembre-comment-sont-nees-les-theories-du-complot-2026
-    - les-pionniers-de-l-agroecologie-2026
     - accro-a-13-ans-2026
     - dieselgate-2026
     - affaire-jubillar-2026
@@ -139,7 +180,6 @@
     - justice-des-mineurs-dans-les-coulisses-du-tribunal-2026
     - corse-les-secrets-de-l-ile-de-beaute-2026
     - cote-d-azur-quand-les-vacances-virent-au-drame-2026
-    - crack-heroine-alcool-ils-racontent-leur-addiction-2026
     - cremes-minceur-des-promesses-verifiees-2026
     - croisieres-geantes-2026
     - dans-la-tete-des-electeurs-du-rn-2026
@@ -204,11 +244,9 @@
     - quitter-la-france-pour-la-georgie-2026
     - recyclage-la-grande-arnaque-2026
     - rome-arnaques-mafia-et-chaos-touristique-2026
-    - saint-martin-apres-l-ouragan-irma-2026
     - saint-tropez-un-ete-chez-les-riches-2026
     - saisies-et-liquidations-les-coulisses-des-encheres-2026
     - samu-de-paris-2026
-    - se-baigner-dans-la-seine-2026
     - sectes-18-ans-dans-une-communaute-2026
     - supermarches-l-arnaque-aux-labels-2026
     - supermarches-les-techniques-de-la-grande-distribution-2026
@@ -216,7 +254,6 @@
     - villages-nature-paris-2026
     - vive-la-retraite-2026
     - wikileaks-les-revelations-qui-ont-change-le-monde-2026
-    - zika-le-virus-qui-menace-le-monde-2026
     - zoo-de-paris-100-jours-avec-les-animaux-2026
     - zoo-du-pal-2026
 - date: 2026-12-08

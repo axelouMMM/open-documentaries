@@ -1,0 +1,19 @@
+title: "Mali : un convoi militaire de 116 véhicules en zone djihadiste"
+description: Dans le nord du Mali, un convoi de 116 véhicules chargé de carburant, d'eau, de vivres et d'équipements traverse le désert pour ravitailler les soldats de l'opération Barkhane, entre tempêtes de sable, pannes, engins explosifs et risque d'embuscade.
+format: unitaire
+approaches: [ immersion ]
+categories: [ operations-exterieures, djihadisme ]
+tags: [ mali, barkhane, sahel, convoi logistique ]
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: koUKxAAprGc, durationSec: 3553 }
+    uploadedAt: 2026-03-22
+    views: 2412975
+    likes: 12851
+    status: disponible
+    checkedAt: 2026-12-08

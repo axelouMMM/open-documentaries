@@ -1,0 +1,19 @@
+title: "Caracas : au cœur de l'industrie du kidnapping"
+description: Le Venezuela affiche l'un des taux d'enlèvements les plus élevés au monde. Pour comprendre ce business de l'intérieur, l'enquête pénètre dans l'une des prisons les plus dangereuses du pays.
+format: unitaire
+approaches: [ enquete ]
+categories: [ crime-organise, prisons ]
+tags: [ venezuela, caracas, enlevements ]
+countries: []
+zones: [ amerique-latine ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: PA6rUR0TEug, durationSec: 3187 }
+    uploadedAt: 2026-11-10
+    views: 222234
+    likes: 2187
+    status: disponible
+    checkedAt: 2026-12-08

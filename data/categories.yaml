@@ -239,6 +239,8 @@
       label: { fr: Armes nucléaires }
     - slug: printemps-arabes
       label: { fr: Printemps arabes }
+    - slug: regimes-autoritaires
+      label: { fr: Régimes autoritaires }
 
 - slug: societe
   label: { fr: Société }
@@ -302,6 +304,8 @@
       children:
         - slug: armement
           label: { fr: Armement }
+        - slug: operations-exterieures
+          label: { fr: Opérations extérieures }
     - slug: sport
       label: { fr: Sport }
       children:
@@ -331,6 +335,9 @@
           label: { fr: Rugby }
     - slug: terrorisme
       label: { fr: Terrorisme & radicalisation }
+      children:
+        - slug: djihadisme
+          label: { fr: Djihadisme }
     - slug: femmes
       label: { fr: Femmes & féminisme }
       children:

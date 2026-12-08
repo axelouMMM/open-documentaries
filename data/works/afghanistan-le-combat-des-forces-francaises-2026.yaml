@@ -1,0 +1,22 @@
+title: "Afghanistan : le combat des forces françaises"
+description: La présence française en Afghanistan à partir de 2001, jusqu'au retour des talibans en août 2021, racontée au cœur du 27e bataillon de chasseurs alpins par des soldats, d'anciens combattants et leurs familles.
+format: unitaire
+approaches: [ archives, portrait ]
+categories: [ guerre-en-afghanistan, operations-exterieures ]
+tags: [ afghanistan, 27e bca, chasseurs alpins, talibans ]
+countries: []
+period:
+  start: 2001
+  end: 2021
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: 0a2QwFnFBX4, durationSec: 3142 }
+    uploadedAt: 2026-04-07
+    views: 207932
+    likes: 3721
+    status: disponible
+    checkedAt: 2026-12-08

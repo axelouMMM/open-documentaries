@@ -1,0 +1,19 @@
+title: Terminus Palestine
+description: "Des vidéos circulent sur internet : en Cisjordanie, des colons israéliens harcèlent leurs voisins palestiniens, dispersent leur bétail, détruisent leurs oliviers et attaquent leurs maisons. Le réalisateur part voir ce qui se passe."
+format: unitaire
+approaches: [ immersion, enquete ]
+categories: [ conflit-israelo-palestinien ]
+tags: [ cisjordanie, colons, palestiniens, oliviers ]
+countries: []
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC50uCdUubc04xXZz7bqv5ng
+    language: VF
+    videos:
+      - { id: bLqSuzsMvaA, durationSec: 5055 }
+    uploadedAt: 2026-08-30
+    views: 1074912
+    likes: 9172
+    status: disponible
+    checkedAt: 2026-12-08
