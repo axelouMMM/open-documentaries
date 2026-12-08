@@ -6,3 +6,4 @@ test-results/
 playwright-report/
 .env*
 scanner/out/
+!.env.example
