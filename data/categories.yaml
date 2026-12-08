@@ -1079,6 +1079,23 @@
           label: { fr: Zoos et conservation }
     - slug: climat
       label: { fr: Climat }
+      children:
+        - slug: fonte-des-glaces-poles
+          label: { fr: Fonte des glaces & pôles }
+        - slug: changement-climatique-en-france
+          label: { fr: Le changement climatique en France }
+        - slug: impacts-climatiques-dans-le-monde
+          label: { fr: Impacts climatiques dans le monde }
+        - slug: climatoscepticisme-lobbies
+          label: { fr: "Climatoscepticisme, lobbies & fausses solutions" }
+        - slug: refugies-climatiques
+          label: { fr: Réfugiés climatiques & exil }
+        - slug: eco-anxiete-psychologie-du-climat
+          label: { fr: Éco-anxiété & psychologie face au climat }
+        - slug: solutions-adaptation-climat
+          label: { fr: Solutions & adaptation au changement climatique }
+        - slug: climat-et-histoire
+          label: { fr: Climat & histoire }
     - slug: ecologie
       label: { fr: Écologie & biodiversité }
       children:
@@ -1200,6 +1217,21 @@
       children:
         - slug: aviation
           label: { fr: Aviation }
+          children:
+            - slug: crashs-catastrophes-aeriennes
+              label: { fr: Crashs & catastrophes aériennes }
+            - slug: aviation-militaire
+              label: { fr: Aviation militaire & avions de chasse }
+            - slug: aeroports
+              label: { fr: Aéroports }
+            - slug: constructeurs-aeronautiques
+              label: { fr: "Airbus, Boeing & constructeurs" }
+            - slug: pionniers-histoire-aviation
+              label: { fr: Pionniers & histoire de l'aviation }
+            - slug: avions-solaires-du-futur
+              label: { fr: Avions solaires & du futur }
+            - slug: pilotes-metiers-du-ciel
+              label: { fr: Pilotes & métiers du ciel }
         - slug: automobile
           label: { fr: Automobile }
         - slug: ferroviaire
@@ -1219,6 +1251,19 @@
               label: { fr: Histoire du chemin de fer }
         - slug: maritime
           label: { fr: Transport maritime }
+          children:
+            - slug: naufrages-celebres
+              label: { fr: Naufrages célèbres }
+            - slug: cargos-ports-commerce-maritime
+              label: { fr: "Cargos, ports & commerce maritime" }
+            - slug: construction-navale
+              label: { fr: Construction navale & paquebots géants }
+            - slug: sauvetage-en-mer
+              label: { fr: Sauvetage en mer }
+            - slug: histoire-maritime-batailles-navales
+              label: { fr: Histoire maritime & batailles navales }
+            - slug: marins-voile-aventure
+              label: { fr: "Marins, voile & aventuriers des mers" }
         - slug: routes-autoroutes
           label: { fr: Routes et autoroutes }
           children:
