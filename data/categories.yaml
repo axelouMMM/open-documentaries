@@ -473,6 +473,24 @@
           label: { fr: Partis politiques }
         - slug: politique-locale
           label: { fr: Politique locale }
+        - slug: emmanuel-macron
+          label: { fr: Emmanuel Macron }
+        - slug: presidence-elysee
+          label: { fr: Présidence de la République & Élysée }
+        - slug: institutions-parlement
+          label: { fr: "Parlement, gouvernement & institutions" }
+        - slug: grandes-figures-politiques
+          label: { fr: Grandes figures politiques }
+        - slug: communication-politique-medias
+          label: { fr: Communication politique & médias }
+        - slug: mouvements-sociaux-contestation
+          label: { fr: Mouvements sociaux & contestation }
+        - slug: politique-suisse
+          label: { fr: Politique suisse }
+        - slug: politique-quebecoise-canadienne
+          label: { fr: Politique québécoise & canadienne }
+        - slug: corse-kanaky-autonomismes
+          label: { fr: "Corse, Kanaky & autonomismes" }
     - slug: medias-information
       label: { fr: Médias & information }
       children:
@@ -1201,6 +1219,24 @@
       children:
         - slug: pesticides
           label: { fr: Pesticides }
+        - slug: plastique
+          label: { fr: Plastique & microplastiques }
+        - slug: pfas-produits-chimiques
+          label: { fr: "PFAS, chlordécone & produits chimiques" }
+        - slug: pollution-de-l-air
+          label: { fr: Pollution de l'air & diesel }
+        - slug: dechets-decharges-recyclage
+          label: { fr: "Déchets, décharges & recyclage" }
+        - slug: pollution-des-mers-marees-noires
+          label: { fr: Marées noires & pollution des mers }
+        - slug: pollution-de-l-eau
+          label: { fr: Pollution de l'eau }
+        - slug: pollution-industrielle-scandales-sanitaires
+          label: { fr: Pollution industrielle & scandales sanitaires }
+        - slug: nuisances-sonores
+          label: { fr: Nuisances sonores }
+        - slug: pollution-textile
+          label: { fr: Mode & pollution textile }
     - slug: greenwashing
       label: { fr: Greenwashing }
     - slug: eau
@@ -1371,6 +1407,22 @@
           children:
             - slug: papaute
               label: { fr: Papauté & Vatican }
+            - slug: scandales-abus-dans-l-eglise
+              label: { fr: Scandales & abus dans l'Église }
+            - slug: jesus-bible-origines-du-christianisme
+              label: { fr: "Jésus, la Bible & les origines du christianisme" }
+            - slug: saints-figures-chretiennes
+              label: { fr: Saints & grandes figures chrétiennes }
+            - slug: pelerinages
+              label: { fr: "Pèlerinages : Compostelle, Lourdes…" }
+            - slug: monasteres-vie-religieuse
+              label: { fr: "Monastères, couvents & vie religieuse" }
+            - slug: evangeliques-mormons-nouvelles-eglises
+              label: { fr: "Évangéliques, mormons & nouvelles Églises" }
+            - slug: l-eglise-dans-l-histoire
+              label: { fr: L'Église dans l'histoire }
+            - slug: l-eglise-aujourd-hui
+              label: { fr: L'Église & la société aujourd'hui }
         - slug: judaisme
           label: { fr: Judaïsme }
         - slug: islam
