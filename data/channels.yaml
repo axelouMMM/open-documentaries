@@ -122,6 +122,51 @@
   country: FR
   language: fr
   notes: officielle
+- id: UCinR2u6FaxYr-acnjUfT_nw
+  name: INA Reportages
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCFdEMYmiimq2uKmOMaBfPLg
+  name: INA Histoire
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCCTuFofVWD9uORhQqgn-d7Q
+  name: INA Société
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCCJhranLjsKVzHdYJsgWB7g
+  name: Savoir média
+  country: CA
+  language: fr
+  notes: officielle
+- id: UCVrUO-6pGbb03EJkYnOL3VQ
+  name: Télé-Québec
+  country: CA
+  language: fr
+  notes: officielle
+- id: UC3BgSE4xb4NchQw1gngi63A
+  name: Historia Québec
+  country: CA
+  language: fr
+  notes: officielle
+- id: UC0r8F1TWVFI_Fum1P-4SIQw
+  name: TFO
+  country: CA
+  language: fr
+  notes: officielle
+- id: UCeRqDj5FRobim2PPBASIB2A
+  name: ICI Tou.tv
+  country: CA
+  language: fr
+  notes: officielle
+- id: UCTa1bPArjpvNMgSHAb_pflA
+  name: Public Sénat
+  country: FR
+  language: fr
+  notes: officielle
 - id: UC6dMVNhZmJYFf7SPv1WLMuQ
   name: Nat Geo France
   country: FR

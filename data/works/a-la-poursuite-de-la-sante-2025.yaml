@@ -1,0 +1,21 @@
+title: À la poursuite de la santé
+description: "Série documentaire de Savoir média sur la santé au Québec, vue à travers différents groupes de population : communautés autochtones, familles, personnes âgées."
+format: serie
+approaches: [ enquete ]
+categories: [ systeme-de-sante ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCCJhranLjsKVzHdYJsgWB7g
+    language: VF
+    videos:
+      - { id: GiyjUR5IuhI, title: À la poursuite de la santé - Des communautés autochtones, durationSec: 3034 }
+      - { id: s3f8heNxzZM, title: À la poursuite de la santé - Des familles, durationSec: 3064 }
+      - { id: n5mZ4QVog84, title: À la poursuite de la santé - Des personnes âgées, durationSec: 3064 }
+    uploadedAt: 2025-03-10
+    views: 4868
+    likes: 60
+    status: disponible
+    checkedAt: 2026-12-08
