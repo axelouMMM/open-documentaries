@@ -1,0 +1,19 @@
+title: Enquête sur la maladie de la vache folle
+description: Ce reportage est une longue enquête sur la maladie de la vache folle menée à travers la France qui dénonce l'omerta sur cette affaire, met le doigt sur les paradoxes et informe en traitant le phénomène sous tous les angles.
+format: unitaire
+approaches: [ enquete ]
+categories: [ elevage, epidemies ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: uGgcImq9ZJw, durationSec: 3856 }
+    uploadedAt: 2018-12-27
+    views: 148495
+    likes: 2067
+    status: disponible
+    checkedAt: 2026-12-08

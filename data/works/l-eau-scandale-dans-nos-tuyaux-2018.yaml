@@ -18,3 +18,12 @@ versions:
     likes: 2665
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: kmLkvMN7FSQ, durationSec: 7216 }
+    uploadedAt: 2025-03-09
+    views: 7101
+    likes: 108
+    status: disponible
+    checkedAt: 2026-12-08

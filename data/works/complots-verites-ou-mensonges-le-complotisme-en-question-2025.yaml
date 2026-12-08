@@ -1,0 +1,19 @@
+title: "Complots, vérités ou mensonges : le complotisme en question"
+description: "Le documentaire explore la montée du complotisme en France et dans le monde. Selon un sondage IFOP, 79 % des personnes croient au moins une théorie complotiste : 58 % pensent que la vérité sur le 11 septembre a été cachée et 34 % voient dans la mort de Lady Diana un assassinat déguisé."
+format: unitaire
+approaches: [ enquete ]
+categories: [ desinformation ]
+tags: []
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: EmuK4iR9tlU, durationSec: 10066 }
+    uploadedAt: 2025-11-10
+    views: 167292
+    likes: 1465
+    status: disponible
+    checkedAt: 2026-12-08
