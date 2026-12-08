@@ -1,0 +1,19 @@
+title: Chauves-souris carnivores
+description: Documentaire National Geographic consacré aux chauves-souris carnivores, prédatrices méconnues.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ mammiferes ]
+tags: [ chauves-souris, prédateurs, national geographic ]
+countries: []
+zones: []
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: qmbFKw0XFsA, durationSec: 2674 }
+    uploadedAt: 2026-10-10
+    views: 22081
+    likes: 228
+    status: disponible
+    checkedAt: 2026-12-08

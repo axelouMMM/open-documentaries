@@ -1,0 +1,20 @@
+title: Les trésors perdus de la Vallée des Rois
+description: "Archéologues et nouvelles technologies percent les mystères de l'Égypte ancienne : l'héritage d'Alexandre le Grand, puis les méthodes des maîtres artisans à l'origine des trésors de Toutânkhamon."
+format: serie
+approaches: [ vulgarisation ]
+categories: [ egypte-antique, archeologie ]
+tags: [ vallée des rois, toutânkhamon, alexandre le grand ]
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: TEcuIZ6LSSA, title: Alexandre le Grand, durationSec: 2675 }
+      - { id: 4k0sEtXh11M, title: "Toutânkhamon : les dernières révélations", durationSec: 2670 }
+    uploadedAt: 2026-10-28
+    views: 74975
+    likes: 474
+    status: disponible
+    checkedAt: 2026-12-08

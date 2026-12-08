@@ -1,0 +1,21 @@
+title: Trésors sous les mers
+description: "Archéologie sous-marine : l'ascension et la chute de la flotte du IIIe Reich, des fossiles de dinosaures sous les mers et le mystère de la chambre d'Ambre, disparue pendant la Seconde Guerre mondiale."
+format: serie
+approaches: [ enquete ]
+categories: [ archeologie, seconde-guerre-mondiale ]
+tags: [ épaves, chambre d'ambre, kriegsmarine ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: -zc-datoqEQ, title: Les cuirassés d'Hitler, durationSec: 2854 }
+      - { id: 2FXVsC7W14w, title: Les secrets des dinosaures, durationSec: 2670 }
+      - { id: R1pL-5QNTS8, title: La chambre d'Ambre, durationSec: 2670 }
+    uploadedAt: 2026-10-21
+    views: 196782
+    likes: 1253
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Le roi Arthur : la vérité derrière la légende"
+description: De « Merlin l'Enchanteur » à « Kaamelott », le roi Arthur fascine depuis près de mille ans. Que reste-t-il de l'histoire derrière la légende de l'épée dans la pierre ?
+format: unitaire
+approaches: [ enquete ]
+categories: [ legendes-arthuriennes ]
+tags: [ roi arthur, merlin, excalibur ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: jWYOpWkoGEA, durationSec: 3156 }
+    uploadedAt: 2026-11-20
+    views: 42205
+    likes: 167
+    status: disponible
+    checkedAt: 2026-12-08

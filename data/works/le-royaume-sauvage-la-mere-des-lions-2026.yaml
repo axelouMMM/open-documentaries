@@ -1,0 +1,19 @@
+title: "Le royaume sauvage : la mère des lions"
+description: Au sein du royaume animal, des clans s'affrontent pour la survie de leur espèce. Le destin d'une lionne et de sa troupe.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ felins ]
+tags: [ lions, savane, national geographic ]
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: cmpViN-IaU8, durationSec: 3037 }
+    uploadedAt: 2026-08-06
+    views: 378640
+    likes: 2086
+    status: disponible
+    checkedAt: 2026-12-08

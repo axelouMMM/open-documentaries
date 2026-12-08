@@ -1,0 +1,21 @@
+title: La véritable histoire des Templiers
+description: De l'ascension fulgurante de l'ordre du Temple, enrichi par les donations des rois et du peuple, à sa chute au début des années 1300 sous les accusations du roi de France. Le premier épisode n'est pas disponible.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ templiers ]
+tags: [ templiers, philippe le bel, trésor des templiers ]
+countries: []
+zones: [ europe, moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: EYcbSvLXsIo, title: L'incroyable trésor, durationSec: 3114 }
+      - { id: pqqOMCdmVh4, title: La chute, durationSec: 3180 }
+    uploadedAt: 2026-09-16
+    views: 85980
+    likes: 385
+    status: disponible
+    checkedAt: 2026-12-08
+    missingEpisodes: [ 1 ]

@@ -1,0 +1,23 @@
+title: "11 septembre 2001 : un jour en Amérique"
+description: "Images d'archives et témoignages de survivants et de secouristes : le récit heure par heure de la course contre la montre pour évacuer les civils du World Trade Center. Seul le premier épisode est disponible."
+format: serie
+approaches: [ archives ]
+categories: [ terrorisme, etats-unis ]
+tags: [ 11 septembre, world trade center, national geographic ]
+countries: []
+period:
+  start: 2001
+  end: 2001
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: EFwjj_fEch8, title: Premier impact, durationSec: 3947 }
+    uploadedAt: 2026-09-15
+    views: 306531
+    likes: 2417
+    status: disponible
+    checkedAt: 2026-12-08
+    missingEpisodes: [ 2, 3, 4, 5, 6 ]

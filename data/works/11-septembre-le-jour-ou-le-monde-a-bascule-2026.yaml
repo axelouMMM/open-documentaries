@@ -1,0 +1,22 @@
+title: "11 Septembre : le jour où le monde a basculé"
+description: "Cent deux minutes ont changé le monde : entre le premier impact d'un avion dans la tour nord du World Trade Center, le 11 septembre 2001 à 8 h 46, et son effondrement à 10 h 28. Récit des attentats et de leurs conséquences, vingt-cinq ans après."
+format: unitaire
+approaches: [ archives ]
+categories: [ terrorisme, etats-unis ]
+tags: [ 11 septembre, world trade center, al-qaida ]
+countries: []
+period:
+  start: 2001
+  end: 2001
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: MBpeBkFlsEg, durationSec: 5407 }
+    uploadedAt: 2026-09-20
+    views: 270590
+    likes: 1394
+    status: disponible
+    checkedAt: 2026-12-08

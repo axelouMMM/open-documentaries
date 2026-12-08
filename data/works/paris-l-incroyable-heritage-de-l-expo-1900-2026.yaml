@@ -1,0 +1,22 @@
+title: "Paris : l'incroyable héritage de l'Expo 1900"
+description: En 1900, Paris organise la plus grande Exposition universelle jamais donnée en France. Après la tour Eiffel de 1889, elle laisse à la capitale des monuments toujours debout.
+format: unitaire
+approaches: [ archives ]
+categories: [ architecture, xixe-siecle ]
+tags: [ exposition universelle, grand palais, belle époque, paris ]
+countries: []
+period:
+  start: 1900
+  end: 1900
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: mNJ2CX2XMkM, durationSec: 3107 }
+    uploadedAt: 2026-11-11
+    views: 35845
+    likes: 159
+    status: disponible
+    checkedAt: 2026-12-08

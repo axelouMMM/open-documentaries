@@ -1,5 +1,62 @@
 - date: 2026-12-08
   type: scan
+  text: Scan par l'API officielle — RMC Découverte et National Geographic
+  works:
+    - 11-septembre-le-jour-ou-le-monde-a-bascule-2026
+    - accidents-de-telepheriques-et-de-funiculaires-2026
+    - anciens-batisseurs-l-ile-de-paques-2026
+    - apocalypse-le-jour-ou-la-guerre-nucleaire-va-debuter-2026
+    - apocalypse-le-jour-ou-un-virus-va-decimer-l-humanite-2026
+    - boeing-787-a-la-conquete-du-ciel-francais-2026
+    - chambord-les-secrets-d-un-chantier-monumental-2026
+    - colisee-les-secrets-du-symbole-de-l-empire-romain-2026
+    - futuroscope-les-secrets-des-attractions-2026
+    - iiie-reich-les-camps-secrets-d-hitler-2026
+    - inondations-monstres-les-technologies-contre-la-montee-des-eaux-2026
+    - jerusalem-la-construction-de-la-cite-de-dieu-2026
+    - la-folle-histoire-du-train-2026
+    - la-veritable-histoire-des-templiers-2026
+    - le-roi-arthur-la-verite-derriere-la-legende-2026
+    - legion-etrangere-les-secrets-d-une-selection-impitoyable-2026
+    - leonard-de-vinci-le-genie-qui-pressentait-le-futur-2026
+    - les-pires-inondations-2026
+    - les-secrets-du-chateau-de-chenonceau-2026
+    - loury-lag-dans-la-peau-d-un-legionnaire-2026
+    - mauthausen-le-camp-de-l-horreur-2026
+    - paris-l-incroyable-heritage-de-l-expo-1900-2026
+    - pharaons-2026
+    - pyramides-de-gizeh-les-secrets-de-la-derniere-merveille-du-monde-2026
+    - rafale-drones-et-canons-la-revolution-des-armes-francaises-2026
+    - sncf-les-secrets-d-une-logistique-xxl-2026
+    - tgv-paris-marseille-la-ligne-de-tous-les-defis-2026
+    - titanic-les-10-faces-cachees-du-mythe-2026
+    - vatican-les-secrets-d-une-forteresse-sacree-2026
+    - vercingetorix-le-gaulois-qui-a-defie-cesar-2026
+    - volcan-de-santorin-l-eruption-qui-menace-l-europe-2026
+    - 11-septembre-2001-un-jour-en-amerique-2026
+    - a-la-poursuite-des-tornades-tempete-inedite-2026
+    - animal-fight-club-2026
+    - au-coeur-de-l-okavango-2026
+    - au-coeur-du-desastre-2026
+    - chauves-souris-carnivores-2026
+    - inside-la-coree-du-nord-2026
+    - l-inde-terre-de-felins-les-maitres-du-camouflage-2026
+    - le-royaume-sauvage-la-mere-des-lions-2026
+    - le-vietnam-sauvage-le-nord-mysterieux-2026
+    - les-animaux-disparus-2026
+    - les-animaux-les-plus-dangereux-les-tueurs-des-abysses-2026
+    - les-cites-perdues-d-albert-lin-machu-picchu-2026
+    - les-femmes-prehistoriques-2026
+    - les-secrets-engloutis-les-sables-du-temps-2026
+    - les-tresors-perdus-d-egypte-la-mort-des-pyramides-2026
+    - les-tresors-perdus-de-la-vallee-des-rois-2026
+    - megastructures-le-stade-du-real-madrid-2026
+    - pirates-au-dela-des-legendes-barbe-noire-2026
+    - requins-cannibales-2026
+    - sorcieres-au-coeur-du-proces-salem-2026
+    - tresors-sous-les-mers-2026
+- date: 2026-12-08
+  type: scan
   text: Scan par l'API officielle — TVMonaco
   works:
     - alzheimer-comment-vivre-quand-les-souvenirs-s-effacent-2026

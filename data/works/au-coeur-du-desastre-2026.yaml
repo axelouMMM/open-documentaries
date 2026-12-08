@@ -1,0 +1,20 @@
+title: Au cœur du désastre
+description: "Série sur de grandes catastrophes : l'effondrement de la mine de San José au Chili en 2010 et le sauvetage historique des 33 mineurs, puis les 360 tornades d'avril 2011 qui ont rayé deux villes de l'Alabama de la carte."
+format: serie
+approaches: [ archives ]
+categories: [ accidents-technologiques, catastrophes-naturelles ]
+tags: [ mineurs chiliens, tornades, alabama, national geographic ]
+countries: []
+zones: [ amerique-latine, amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: 8W8N_1j8HHQ, title: Au secours des mineurs chiliens, durationSec: 2679 }
+      - { id: XdLKMiwUWHU, title: Éruption de tornades, durationSec: 2669 }
+    uploadedAt: 2026-09-12
+    views: 53867
+    likes: 482
+    status: disponible
+    checkedAt: 2026-12-08

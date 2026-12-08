@@ -47,6 +47,13 @@
       label: { fr: Chimie }
     - slug: geologie
       label: { fr: Géologie & Terre }
+      children:
+        - slug: volcans-seismes
+          label: { fr: Volcans & séismes }
+    - slug: meteorologie
+      label: { fr: Météorologie }
+    - slug: paleontologie
+      label: { fr: Paléontologie & espèces disparues }
 
 - slug: histoire
   label: { fr: Histoire }
@@ -64,11 +71,16 @@
           label: { fr: Rome antique }
         - slug: mesopotamie
           label: { fr: Mésopotamie }
+        - slug: gaule
+          label: { fr: Gaule & Celtes }
     - slug: moyen-age
       label: { fr: Moyen Âge }
       children:
         - slug: croisades
           label: { fr: Croisades }
+          children:
+            - slug: templiers
+              label: { fr: Templiers & ordres militaires }
         - slug: vikings
           label: { fr: Vikings }
         - slug: empire-carolingien
@@ -94,6 +106,10 @@
           label: { fr: Grand Siècle }
         - slug: revolution-americaine
           label: { fr: Révolution américaine }
+        - slug: piraterie
+          label: { fr: Piraterie }
+        - slug: chasses-aux-sorcieres
+          label: { fr: Chasses aux sorcières }
     - slug: xixe-siecle
       label: { fr: XIXe siècle }
       children:
@@ -134,6 +150,8 @@
               label: { fr: Shoah }
             - slug: bataille-de-l-atlantique
               label: { fr: Bataille de l'Atlantique }
+            - slug: camps-nazis
+              label: { fr: Camps nazis }
         - slug: guerre-froide
           label: { fr: Guerre froide }
           children:
@@ -189,6 +207,8 @@
       label: { fr: Europe }
     - slug: amerique-latine
       label: { fr: Amérique latine }
+    - slug: armes-nucleaires
+      label: { fr: Armes nucléaires }
 
 - slug: societe
   label: { fr: Société }
@@ -237,6 +257,9 @@
       label: { fr: Logement & villes }
     - slug: armees-defense
       label: { fr: Armées & défense }
+      children:
+        - slug: armement
+          label: { fr: Armement }
     - slug: sport
       label: { fr: Sport }
       children:
@@ -274,6 +297,8 @@
       label: { fr: Vieillesse & dépendance }
     - slug: services-publics
       label: { fr: Services publics }
+    - slug: loisirs-tourisme
+      label: { fr: Loisirs & tourisme }
 
 - slug: economie
   label: { fr: Économie }
@@ -432,8 +457,12 @@
           label: { fr: Aviation }
         - slug: automobile
           label: { fr: Automobile }
+        - slug: ferroviaire
+          label: { fr: Trains & ferroviaire }
     - slug: inventions
       label: { fr: Inventions }
+    - slug: accidents-technologiques
+      label: { fr: Accidents & catastrophes technologiques }
 
 - slug: sante
   label: { fr: Santé }

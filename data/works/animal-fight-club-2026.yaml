@@ -1,0 +1,21 @@
+title: Animal Fight Club
+description: Sur terre, dans les airs et au fond des océans, des tigres d'Asie aux ours polaires, les animaux s'affrontent sans règles pour défendre leur territoire, se nourrir ou se reproduire.
+format: serie
+approaches: [ vulgarisation ]
+categories: [ comportement-animal ]
+tags: [ prédateurs, combats, national geographic ]
+countries: []
+zones: [ monde ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC6dMVNhZmJYFf7SPv1WLMuQ
+    language: VF
+    videos:
+      - { id: CrKaaGXpa2U, title: Animal Fight Club, durationSec: 2650 }
+      - { id: epkCf3mbQJg, title: Le choc des titans, durationSec: 2715 }
+      - { id: Nwtr-_BkYVE, title: Bataille sans merci, durationSec: 2664 }
+    uploadedAt: 2026-10-31
+    views: 93186
+    likes: 858
+    status: disponible
+    checkedAt: 2026-12-08

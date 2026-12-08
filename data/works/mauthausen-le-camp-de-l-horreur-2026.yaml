@@ -1,0 +1,22 @@
+title: "Mauthausen : le camp de l'horreur"
+description: Créé en 1938 en Autriche, Mauthausen fut l'un des pires camps de concentration nazis, des carrières de pierre aux usines souterraines d'armement.
+format: unitaire
+approaches: [ archives ]
+categories: [ camps-nazis, shoah ]
+tags: [ mauthausen, autriche, travail forcé ]
+countries: []
+period:
+  start: 1938
+  end: 1945
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: gPUjualPZw4, durationSec: 3122 }
+    uploadedAt: 2026-11-13
+    views: 117299
+    likes: 620
+    status: disponible
+    checkedAt: 2026-12-08

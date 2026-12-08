@@ -1,0 +1,21 @@
+title: Pharaons
+description: "En trois millénaires, plus de 340 pharaons se sont succédé. Série consacrée à six d'entre eux : Djoser, Alexandre le Grand, Ramsès II, Khéops, Ramsès III et Cléopâtre. Que sait-on réellement de leur règne ?"
+format: serie
+approaches: [ vulgarisation ]
+categories: [ egypte-antique ]
+tags: [ pharaons, ramsès ii, khéops, cléopâtre ]
+countries: []
+zones: [ afrique ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCrLRbgaZX3LIH3q-kTkPZsQ
+    language: VF
+    videos:
+      - { id: q2rHh3BT9k0, title: Djoser et Alexandre le Grand, durationSec: 5403 }
+      - { id: vL9mBUxq7f8, title: Ramsès II et Khéops, durationSec: 5357 }
+      - { id: IEgICKX4MOQ, title: Cléopâtre et Ramsès III, durationSec: 5438 }
+    uploadedAt: 2026-09-25
+    views: 109634
+    likes: 448
+    status: disponible
+    checkedAt: 2026-12-08
