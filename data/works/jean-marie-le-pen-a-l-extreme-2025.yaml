@@ -1,0 +1,21 @@
+title: Jean-Marie Le Pen, à l'extrême
+description: Portrait en trois épisodes de Jean-Marie Le Pen, de ses débuts sous la IVe République à son installation comme figure de l'extrême droite française.
+format: serie
+approaches: [ portrait ]
+categories: [ extreme-droite, ve-republique ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCTa1bPArjpvNMgSHAb_pflA
+    language: VF
+    videos:
+      - { id: 7k-I66WOQG4, title: "Jean-Marie Le Pen, à l'extrême - L'opportuniste", durationSec: 3031 }
+      - { id: Vjzj3mhbybM, title: "Jean-Marie Le Pen, à l'extrême - Le populiste", durationSec: 3070 }
+      - { id: Ff7_pbboqDU, title: "Jean-Marie Le Pen, à l'extrême - Le jusqu'au-boutiste", durationSec: 3147 }
+    uploadedAt: 2025-08-30
+    views: 174535
+    likes: 1792
+    status: disponible
+    checkedAt: 2026-12-08

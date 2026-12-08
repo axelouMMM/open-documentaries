@@ -1,5 +1,74 @@
 - date: 2026-12-08
   type: scan
+  text: "Public Sénat : documentaires (débats, séances et émissions de plateau écartés)"
+  works:
+    - 9h59-new-york-20-ans-apres-2021
+    - bouge-cette-ville-2022
+    - ces-microbes-qui-vous-veulent-du-bien-2024
+    - cognac-et-litterature-passions-francaises-2026
+    - covid-19-les-maires-face-a-la-crise-2021
+    - darons-daronnes-dans-le-labyrinthe-scolaire-2026
+    - de-gaulle-le-monarque-et-le-parlement-2020
+    - des-films-en-campagne-2022
+    - elixir-l-histoire-du-premier-festival-rock-en-france-2022
+    - enfants-influenceurs-une-vie-sur-les-reseaux-2025
+    - et-si-on-levait-les-yeux-une-classe-face-2024
+    - femmes-en-peine-les-oubliees-de-l-amerique-2022
+    - femmes-sans-domicile-fixe-fragments-de-vies-2024
+    - forets-francaises-en-quete-d-avenir-2022
+    - francois-baroin-ou-les-hesitations-du-destin-2025
+    - grigny-la-fabrique-de-la-banlieue-2026
+    - harcelement-scolaire-nos-vies-d-apres-2026
+    - homs-syrie-la-vie-d-apres-2025
+    - inclassables-2025
+    - ivg-histoire-s-de-combattantes-2024
+    - jusqu-ici-tout-va-bien-la-banlieue-au-cinema-2025
+    - l-ecole-de-tous-les-possibles-2024
+    - l-emancipation-des-femmes-une-histoire-d-argent-2025
+    - l-ena-pourquoi-tant-de-haine-2021
+    - la-bataille-de-washington-acte-ii-2020
+    - la-cote-de-la-mer-d-iroise-avec-philippe-2026
+    - la-route-de-la-cote-d-argent-avec-julie-2026
+    - la-route-de-la-moyenne-corniche-avec-didier-van-2026
+    - la-route-des-vins-d-alsace-avec-tom-novembre-2026
+    - la-route-jacques-coeur-avec-yann-queffelec-2026
+    - la-guerre-des-moutons-2024
+    - la-reponse-de-l-autre-entendre-la-souffrance-adolescente-2020
+    - le-maire-l-ecole-et-les-ukrainiens-2026
+    - le-ministere-2021
+    - le-parcours-d-un-roi-le-maroc-de-mohammed-2024
+    - le-souffle-du-canon-2020
+    - les-enfants-de-petain-2025
+    - les-glucksmann-une-histoire-de-famille-2026
+    - macron-pecresse-coulisses-d-une-campagne-2022
+    - maires-a-vif-2025
+    - maternite-sous-ecrou-2026
+    - metal-brulant-2026
+    - mines-antipersonnel-la-guerre-des-laches-2024
+    - navalny-l-homme-qui-defie-le-tsar-2021
+    - ni-tabac-ni-cancer-le-combat-d-une-vie-2025
+    - oleron-les-sentinelles-du-climat-2022
+    - pom-pom-boys-petite-brigade-contre-le-sexisme-2021
+    - president-s-dans-l-objectif-2022
+    - rene-carmille-un-hacker-sous-l-occupation-2021
+    - reparer-la-terre-reparer-les-hommes-2022
+    - sacree-secu-2025
+    - tenoras-paroles-d-avocates-2022
+    - thiaroye-44-lettre-ouverte-2022
+    - touche-pas-a-mon-pote-2025
+    - ukraine-la-culture-en-guerre-2025
+    - un-cerveau-particulier-2026
+    - balladur-chirac-mensonges-et-trahisons-2026
+    - 1924-le-paris-des-jeux-olympiques-2024
+    - javier-milei-le-president-a-la-tronconneuse-2025
+    - le-monde-normal-2021
+    - outre-mer-100-ans-de-cliches-2021
+    - regimes-presidentiels-2026
+    - maastricht-30-ans-apres-2022
+    - michel-debre-et-la-reunion-derives-d-une-ambition-2026
+    - jean-marie-le-pen-a-l-extreme-2025
+- date: 2026-12-08
+  type: scan
   text: "Mediapart : « Un palais pour Poutine » (VOSTFR) ; émissions et entretiens écartés"
   works:
     - un-palais-pour-poutine-2021

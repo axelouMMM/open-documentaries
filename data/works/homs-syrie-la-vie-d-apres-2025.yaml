@@ -1,0 +1,28 @@
+title: Homs - Syrie, la vie d'après
+description: Autrefois sa ville d'enfance, elle est aujourd'hui le vestige d'un régime autoritaire, où les différentes communautés (sunnites, chrétiens, alaouites) tentent de revivre ensemble après de terribles années de divisions et de destructions.
+format: unitaire
+approaches: [ enquete ]
+categories: [ guerre-en-syrie ]
+tags: []
+countries: []
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCTa1bPArjpvNMgSHAb_pflA
+    language: VF
+    videos:
+      - { id: ck4oQCUcdTY, durationSec: 3340 }
+    uploadedAt: 2025-12-06
+    views: 14281
+    likes: 144
+    status: disponible
+    checkedAt: 2026-12-08
+  - channel: UCTa1bPArjpvNMgSHAb_pflA
+    language: VOSTFR
+    videos:
+      - { id: 4a7TaxbY1js, durationSec: 3340 }
+    uploadedAt: 2025-12-10
+    views: 2716
+    likes: 32
+    status: disponible
+    checkedAt: 2026-12-08

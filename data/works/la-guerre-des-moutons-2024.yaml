@@ -1,0 +1,19 @@
+title: La guerre des moutons
+description: "Dans la baie du Mont-Saint-Michel, ce film raconte une saga judiciaire opposant un berger de moutons de prés-salés apôtre du pastoralisme et une association environnementale qui prône le droit de l'environnement. L'objet du litige : une bergerie en bois construite sans permis en infraction avec la loi littoral."
+format: unitaire
+approaches: [ enquete ]
+categories: [ elevage, justice-tribunaux ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCTa1bPArjpvNMgSHAb_pflA
+    language: VF
+    videos:
+      - { id: xFlBLNdhmBw, durationSec: 3146 }
+    uploadedAt: 2024-02-24
+    views: 99073
+    likes: 1163
+    status: disponible
+    checkedAt: 2026-12-08
