@@ -1,0 +1,19 @@
+title: Les sanctuaires d'épices
+description: "Série d'ARTE Évasion sur les terres d'origine des épices : la muscade et le girofle des Moluques, convoités par les puissances coloniales, puis la cardamome cultivée en pleine jungle au Kerala."
+format: serie
+approaches: [ immersion ]
+categories: [ agriculture-alimentation, colonisation ]
+tags: [ épices, indonésie, inde, moluques, kerala ]
+zones: [ asie ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCXV7LUI7G1MaKRN18yQ5y7Q
+    language: VF
+    videos:
+      - { id: UCuQ21l9U2Q, title: "Les Moluques, la noix de muscade et le clou de girofle", durationSec: 2614 }
+      - { id: DFVrXUPcBDQ, title: La cardamome du Kerala indien, durationSec: 2613 }
+    uploadedAt: 2026-12-06
+    views: 19050
+    likes: 138
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,23 @@
+title: Vercingétorix, le premier des Gaulois
+description: Stéphane Bern raconte Vercingétorix, chef arverne qui fédéra les tribus gauloises contre Jules César, de ses premières victoires jusqu'au siège d'Alésia en 52 av. J.-C.
+format: unitaire
+approaches: [ portrait ]
+categories: [ antiquite, rome-antique ]
+tags: [ vercingétorix, gaulois, alésia, jules césar, secrets d'histoire ]
+productionYear: 2023
+countries: [ FR ]
+period:
+  start: -82
+  end: -46
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC38MST1QfDAypgrjjr6FPBw
+    language: VF
+    videos:
+      - { id: MyufF8JTLAA, durationSec: 6336 }
+    uploadedAt: 2026-11-27
+    views: 89024
+    likes: 807
+    status: disponible
+    checkedAt: 2026-12-08

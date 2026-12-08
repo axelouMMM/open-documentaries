@@ -1,5 +1,39 @@
 # Journal des nouveautés, du plus récent au plus ancien.
 # type : scan | verif | site — works : slugs des œuvres concernées (optionnel)
 - date: 2026-12-08
+  type: scan
+  text: Premier scan général — 30 documentaires ajoutés depuis 23 chaînes
+  works:
+    - 300-000-bebes-voles-espagne-2026
+    - 49-3-pleins-pouvoirs-les-secrets-de-la-constitution-de-1958-2026
+    - alerte-glaciers-2026
+    - avec-ces-jeunes-engages-qui-veulent-devenir-soldat-2026
+    - bollore-corruption-censure-et-francafrique-2026
+    - carpentras-les-secrets-d-une-enquete-2026
+    - colombie-apres-escobar-les-nouveaux-maitres-du-trafic-2026
+    - diamants-que-cachent-nos-bagues-de-fiancailles-2023
+    - enquete-sur-le-marche-secret-de-la-meteo-2026
+    - fentanyl-la-drogue-qui-menace-le-monde-2026
+    - grande-distribution-les-secrets-derriere-la-guerre-des-prix-bas-2026
+    - hve-le-label-qui-tue-le-bio-2023
+    - immobilier-pourquoi-trouver-un-logement-devient-si-complique-2026
+    - jacques-henri-lartigue-photographe-2026
+    - jesus-ce-que-revelent-les-dernieres-fouilles-archeologiques-2026
+    - l-arche-d-alliance-aux-origines-de-la-bible-2026
+    - l-univers-en-expansion-2026
+    - la-silesie-au-coeur-de-l-europe-2026
+    - le-caniche-2026
+    - le-royaume-des-momies-egyptiennes-2026
+    - les-sanctuaires-d-epices-2026
+    - machu-picchu-les-secrets-de-la-cite-perdue-des-incas-2026
+    - nefertiti-mysterieuse-reine-d-egypte-2018
+    - sinaloa-comment-le-cartel-s-arme-aux-usa-2026
+    - soldes-les-fausses-bonnes-affaires-derriere-les-prix-barres-2026
+    - sucre-comment-l-industrie-vous-rend-accros-2012
+    - toxiques-fringues-2012
+    - vendee-globe-96-97-la-course-qui-a-vire-au-cauchemar-2026
+    - vercingetorix-le-premier-des-gaulois-2023
+    - vivre-sans-savoir-ni-lire-ni-ecrire-2026
+- date: 2026-12-08
   type: site
   text: Ouverture du site

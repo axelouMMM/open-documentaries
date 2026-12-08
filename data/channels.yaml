@@ -1,1 +1,123 @@
-[]
+# Chaînes approuvées. Seules les vidéos de ces chaînes entrent dans le catalogue.
+# notes : « officielle », « indépendante » ou « agrégateur — vérifier les droits ».
+
+# --- Officielles ---
+- id: UCwI-JbGNsojunnHbFAc0M4Q
+  name: ARTE
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCXV7LUI7G1MaKRN18yQ5y7Q
+  name: ARTE Évasion
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCHGFbA0KWBgf6gMbyUCZeCQ
+  name: LCP - Assemblée nationale
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCTa1bPArjpvNMgSHAb_pflA
+  name: Public Sénat
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCJsZHPR1jqKu-soDmKNMBFg
+  name: TV5MONDE
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCCCPCZNChQdGa9EkATeye4g
+  name: FRANCE 24
+  country: FR
+  language: fr
+  notes: officielle
+- id: UC9gcw8-7IzzaosI4c0KCP0g
+  name: Cash Investigation - France Télévisions
+  country: FR
+  language: fr
+  notes: officielle
+- id: UC38MST1QfDAypgrjjr6FPBw
+  name: Secrets d'Histoire - France Télévisions
+  country: FR
+  language: fr
+  notes: officielle
+- id: UClGvEUx13urexHOyrGpAqMA
+  name: Sur le front avec Hugo Clément - France Télévisions
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCh4o9ioiqbUveUrCLP8Wv6A
+  name: France TV
+  country: FR
+  language: fr
+  notes: officielle
+- id: UC6dMVNhZmJYFf7SPv1WLMuQ
+  name: Nat Geo France
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCrLRbgaZX3LIH3q-kTkPZsQ
+  name: RMC Découverte
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCcJ3zI6dI519TecN5nnsVOA
+  name: M6+ Mag
+  country: FR
+  language: fr
+  notes: officielle
+- id: UCruc0IJTMxi0aeMLEBBMfTw
+  name: TVMonaco
+  country: MC
+  language: fr
+  notes: officielle
+
+# --- Indépendantes ---
+- id: UCEFGCs68E9Vr5te5qZuJsbg
+  name: Off Investigation
+  country: FR
+  language: fr
+  notes: indépendante
+- id: UC__xRB5L4toU9yYawt_lIKg
+  name: BLAST, Le souffle de l'info
+  country: FR
+  language: fr
+  notes: indépendante
+
+# --- Agrégateurs ---
+- id: UCJ9tHJbCa8ZoMbapfJLy0ZQ
+  name: imineo Documentaires
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits
+- id: UCYFI5PGuw_34XaA3SGDkQOQ
+  name: Documentaire Société
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits
+- id: UC51DMpUES0tF9PerWW2we8A
+  name: Reportages et investigations
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits
+- id: UC50uCdUubc04xXZz7bqv5ng
+  name: Investigation
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits
+- id: UCwN9rWRNCARylvpRAvbbjxg
+  name: Un Max de documentaires & investigations
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits
+- id: UCKJMRXzevfAXL_HpnflmBFg
+  name: VIDOC - Documentaires Complets en Français
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits
+- id: UCjcb1y2tnESxL19A2OX_APA
+  name: Science & Vie TV
+  country: FR
+  language: fr
+  notes: agrégateur — vérifier les droits

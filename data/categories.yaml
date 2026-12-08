@@ -157,6 +157,12 @@
       label: { fr: Sous-cultures & communautés }
     - slug: drogues-addictions
       label: { fr: Drogues & addictions }
+    - slug: logement
+      label: { fr: Logement & villes }
+    - slug: armees-defense
+      label: { fr: Armées & défense }
+    - slug: sport
+      label: { fr: Sport }
 
 - slug: economie
   label: { fr: Économie }
