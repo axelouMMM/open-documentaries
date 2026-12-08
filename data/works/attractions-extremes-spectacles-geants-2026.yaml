@@ -1,0 +1,19 @@
+title: Attractions extrêmes, spectacles géants
+description: "Des montagnes russes vertigineuses aux grands spectacles : coulisses du Puy du Fou, du Parc Astérix, d'Europa-Park et des fêtes foraines itinérantes, une industrie du divertissement qui attire des millions de visiteurs."
+format: unitaire
+approaches: [ immersion ]
+categories: [ loisirs-tourisme ]
+tags: [ parcs d'attractions, puy du fou, parc asterix, europa-park ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: PQMF-yYpbOI, durationSec: 5087 }
+    uploadedAt: 2026-06-14
+    views: 4629
+    likes: 59
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,22 @@
+title: "Bataclan : ils ont survécu au 13 novembre"
+description: "Épisode de la série « Victimes : leur vie a basculé » : des survivants de l'attaque du Bataclan, leurs proches, des enquêteurs et des psychologues racontent la nuit du 13 novembre 2015 et ses suites."
+format: unitaire
+approaches: [ portrait ]
+categories: [ terrorisme ]
+tags: [ bataclan, 13 novembre, survivants, victimes ]
+countries: []
+period:
+  start: 2015
+  end: 2015
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: zAu5tpZj1RU, durationSec: 3033 }
+    uploadedAt: 2026-11-12
+    views: 77684
+    likes: 460
+    status: disponible
+    checkedAt: 2026-12-08

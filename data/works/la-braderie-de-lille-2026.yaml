@@ -1,0 +1,19 @@
+title: La Braderie de Lille
+description: "Née au XIIe siècle, la Grande Braderie de Lille réunit deux millions de visiteurs pour 34 heures non-stop de chine : coulisses d'un événement démesuré."
+format: unitaire
+approaches: [ immersion ]
+categories: [ loisirs-tourisme, consommation ]
+tags: [ lille, braderie, brocante ]
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UCYFI5PGuw_34XaA3SGDkQOQ
+    language: VF
+    videos:
+      - { id: liBj7W5_lJM, durationSec: 4700 }
+    uploadedAt: 2026-09-04
+    views: 58407
+    likes: 221
+    status: disponible
+    checkedAt: 2026-12-08

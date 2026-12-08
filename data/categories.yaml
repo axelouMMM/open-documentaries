@@ -289,6 +289,8 @@
           label: { fr: Alcool }
         - slug: tabac
           label: { fr: Tabac }
+        - slug: jeux-d-argent
+          label: { fr: Jeux d'argent }
     - slug: logement
       label: { fr: Logement & villes }
     - slug: armees-defense
@@ -360,6 +362,8 @@
       label: { fr: Monde rural }
     - slug: amour-couple
       label: { fr: Amour et couple }
+    - slug: militantisme-activisme
+      label: { fr: Militantisme et activisme }
 
 - slug: economie
   label: { fr: Économie }
@@ -387,6 +391,8 @@
       label: { fr: Banques & assurances }
     - slug: consommation
       label: { fr: Consommation }
+    - slug: grande-distribution
+      label: { fr: Grande distribution }
 
 - slug: arts-culture
   label: { fr: Arts & culture }
