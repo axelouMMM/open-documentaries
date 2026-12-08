@@ -20,3 +20,12 @@ versions:
     likes: 394
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UCH-kpxfF4TUEuGqUBj6HVRg
+    language: VF
+    videos:
+      - { id: JTTeWopDLLs, durationSec: 3038 }
+    uploadedAt: 2026-10-29
+    views: 29759
+    likes: 175
+    status: disponible
+    checkedAt: 2026-12-08
