@@ -85,6 +85,17 @@
       children:
         - slug: egypte-antique
           label: { fr: Égypte antique }
+          children:
+            - slug: pyramides-et-sphinx
+              label: { fr: Pyramides & Sphinx }
+            - slug: pharaons-et-reines
+              label: { fr: Pharaons & reines d'Égypte }
+            - slug: momies-tombes-et-fouilles
+              label: { fr: "Momies, tombes & fouilles" }
+            - slug: alexandrie-et-egypte-hellenistique
+              label: { fr: Alexandrie & Égypte hellénistique }
+            - slug: egyptomanie-et-redecouverte
+              label: { fr: Égyptomanie & redécouverte }
         - slug: grece-antique
           label: { fr: Grèce antique }
         - slug: rome-antique
@@ -564,6 +575,17 @@
               label: { fr: Disparitions }
             - slug: enlevements-prises-d-otages
               label: { fr: Enlèvements & prises d'otages }
+              children:
+                - slug: otages-geopolitiques
+                  label: { fr: "Otages géopolitiques : Liban, Iran, Irak" }
+                - slug: prises-d-otages-en-france
+                  label: { fr: Prises d'otages en France }
+                - slug: enlevements-crapuleux-et-rancons
+                  label: { fr: Enlèvements contre rançon }
+                - slug: enlevements-d-enfants
+                  label: { fr: Enlèvements d'enfants }
+                - slug: enlevements-et-sequestrations-criminels
+                  label: { fr: Enlèvements & séquestrations criminels }
             - slug: affaires-non-elucidees
               label: { fr: Affaires non élucidées & cold cases }
             - slug: braquages-evasions
@@ -1809,6 +1831,13 @@
           label: { fr: Comportement animal }
         - slug: zoos-conservation
           label: { fr: Zoos et conservation }
+          children:
+            - slug: coulisses-des-zoos
+              label: { fr: Coulisses des zoos & parcs animaliers }
+            - slug: aquariums-et-marineland
+              label: { fr: Aquariums & Marineland }
+            - slug: sauvetage-et-reintroduction
+              label: { fr: Sauvetage & réintroduction des espèces }
     - slug: climat
       label: { fr: Climat }
       children:
@@ -1967,6 +1996,15 @@
               label: { fr: Îles d'Asie }
         - slug: deserts
           label: { fr: Déserts }
+          children:
+            - slug: sahara
+              label: { fr: Sahara }
+            - slug: deserts-d-afrique-australe
+              label: { fr: "Déserts d'Afrique australe : Namib, Kalahari" }
+            - slug: deserts-d-arabie-et-d-asie
+              label: { fr: Déserts d'Arabie & d'Asie }
+            - slug: deserts-des-ameriques
+              label: { fr: Déserts des Amériques }
         - slug: zones-humides
           label: { fr: Zones humides }
         - slug: regions-polaires
@@ -2169,6 +2207,19 @@
               label: { fr: Sécurité routière & accidents }
             - slug: routes-dangereuses-du-monde
               label: { fr: Routes les plus dangereuses du monde }
+              children:
+                - slug: serie-routes-mortelles
+                  label: { fr: Série « Routes mortelles » }
+                - slug: routes-d-afrique
+                  label: { fr: Routes d'Afrique }
+                - slug: routes-d-asie-et-de-l-himalaya
+                  label: { fr: Routes d'Asie & de l'Himalaya }
+                - slug: routes-des-ameriques
+                  label: { fr: Routes des Amériques }
+                - slug: routes-de-glace-et-de-siberie
+                  label: { fr: Routes de glace & de Sibérie }
+                - slug: routes-d-europe-et-du-moyen-orient
+                  label: { fr: Routes d'Europe & du Moyen-Orient }
             - slug: chantiers-et-gestion-des-routes
               label: { fr: "Construction, chantiers & gestion des routes" }
             - slug: departs-en-vacances
@@ -2250,6 +2301,17 @@
           label: { fr: "Bien manger : alimentation & santé" }
     - slug: systeme-de-sante
       label: { fr: Système de santé }
+      children:
+        - slug: urgences-et-hopital-en-crise
+          label: { fr: Urgences & hôpital en crise }
+        - slug: deserts-medicaux-et-penuries
+          label: { fr: Déserts médicaux & pénuries }
+        - slug: securite-sociale-et-fraudes
+          label: { fr: Sécurité sociale & fraudes }
+        - slug: scandales-sanitaires
+          label: { fr: Scandales sanitaires }
+        - slug: soignants-et-conditions-de-travail
+          label: { fr: Soignants & conditions de travail }
     - slug: industrie-pharmaceutique
       label: { fr: Industrie pharmaceutique & dispositifs médicaux }
     - slug: grossesse-naissance
