@@ -1,0 +1,14 @@
+title: Doc
+description: Desc
+format: unitaire
+approaches: [archives]
+categories: [histoire]
+addedAt: 2026-12-01
+versions:
+  - channel: UCinconnuInconnu00000000
+    language: VF
+    videos:
+      - { id: AAAAAAAAAA1, durationSec: 3000 }
+    uploadedAt: 2020-01-01
+    status: disponible
+    checkedAt: 2026-12-01

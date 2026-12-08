@@ -1,0 +1,11 @@
+- date: 2026-12-05
+  type: scan
+  text: "+2 docs — Histoire (2)"
+  works: [stalingrad-la-bataille-2019, archives-oubliees-troisieme-reich-2008]
+- date: 2026-11-20
+  type: verif
+  text: "1 doc retiré (vidéo supprimée)"
+  works: [doc-retire-2010]
+- date: 2026-11-01
+  type: site
+  text: "Ouverture du site"

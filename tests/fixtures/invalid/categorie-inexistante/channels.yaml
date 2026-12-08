@@ -1,0 +1,9 @@
+- id: UCdemoChaineUn000000000a
+  name: Chaîne Démo Un
+  country: FR
+  language: fr
+- id: UCdemoChaineDeux00000000
+  name: Chaîne Démo Deux
+  country: DE
+  language: de
+  notes: Chaîne de démonstration (fixtures)

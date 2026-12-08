@@ -1,0 +1,22 @@
+title: Résistants ordinaires
+description: Trois portraits d'hommes et de femmes entrés en résistance, racontés par leurs proches.
+format: serie
+approaches: [portrait]
+categories: [seconde-guerre-mondiale, front-de-l-est]
+tags: [france, maquis]
+productionYear: 2015
+countries: [FR]
+zones: [europe]
+addedAt: 2026-11-20
+versions:
+  - channel: UCdemoChaineDeux00000000
+    language: VF
+    playlistId: PLdemoResistants
+    videos:
+      - { id: AAAAAAAAAB1, title: "Épisode 1 — Lucie", durationSec: 2880 }
+      - { id: AAAAAAAAAB2, title: "Épisode 2 — Marcel", durationSec: 2880 }
+      - { id: AAAAAAAAAB3, title: "Épisode 3 — Rosa", durationSec: 2880 }
+    uploadedAt: 2016-02-01
+    status: disponible
+    checkedAt: 2026-11-20
+    missingEpisodes: [4]

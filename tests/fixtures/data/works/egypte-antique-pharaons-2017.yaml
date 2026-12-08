@@ -1,0 +1,18 @@
+title: "Égypte antique : le secret des pharaons"
+description: Comment les bâtisseurs des pyramides organisaient chantiers et équipes, d'après les dernières fouilles.
+format: unitaire
+approaches: [vulgarisation]
+categories: [egypte-antique]
+tags: [pyramides, pharaons]
+productionYear: 2017
+countries: [GB]
+period: { start: -2700, end: -30 }
+zones: [afrique]
+addedAt: 2026-11-10
+versions:
+  - channel: UCdemoChaineUn000000000a
+    language: VOSTFR
+    videos: [{ id: AAAAAAAAAC1, durationSec: 4200 }]
+    uploadedAt: 2018-07-07
+    status: disponible
+    checkedAt: 2026-11-10

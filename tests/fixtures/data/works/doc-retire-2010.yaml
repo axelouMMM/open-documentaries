@@ -1,0 +1,13 @@
+title: Un documentaire retiré
+description: Ce documentaire n'est plus disponible.
+format: unitaire
+approaches: [immersion]
+categories: [psychologie]
+addedAt: 2026-10-15
+versions:
+  - channel: UCdemoChaineUn000000000a
+    language: VF
+    videos: [{ id: AAAAAAAAAD1, durationSec: 3000 }]
+    uploadedAt: 2011-01-01
+    status: indisponible
+    checkedAt: 2026-11-20

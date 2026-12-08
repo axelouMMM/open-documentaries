@@ -1,0 +1,20 @@
+title: Stalingrad, la bataille qui a fait basculer la guerre
+description: À partir d'archives soviétiques et allemandes, le récit des six mois de siège qui ont changé le cours du conflit.
+format: unitaire
+approaches: [archives]
+categories: [front-de-l-est]
+tags: [urss, "1942", siège]
+productionYear: 2019
+countries: [DE, FR]
+period: { start: 1942, end: 1943 }
+zones: [europe]
+addedAt: 2026-12-05
+versions:
+  - channel: UCdemoChaineUn000000000a
+    language: VF
+    videos: [{ id: AAAAAAAAAA1, durationSec: 5530 }]
+    uploadedAt: 2020-03-01
+    views: 120000
+    likes: 4000
+    status: disponible
+    checkedAt: 2026-12-05

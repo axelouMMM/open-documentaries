@@ -1,0 +1,24 @@
+title: Les archives oubliées du Troisième Reich
+description: Une enquête sur des bobines retrouvées dans un grenier berlinois et ce qu'elles révèlent de la propagande.
+format: unitaire
+approaches: [enquete, archives]
+categories: [seconde-guerre-mondiale]
+tags: [allemagne, propagande]
+productionYear: 2008
+countries: [DE]
+period: { start: 1933, end: 1945 }
+zones: [europe]
+addedAt: 2026-12-01
+versions:
+  - channel: UCdemoChaineUn000000000a
+    language: VF
+    videos: [{ id: AAAAAAAAAA2, durationSec: 3124 }]
+    uploadedAt: 2019-05-10
+    status: disponible
+    checkedAt: 2026-12-01
+  - channel: UCdemoChaineDeux00000000
+    language: VOSTFR-incruste
+    videos: [{ id: AAAAAAAAAA3, durationSec: 3130 }]
+    uploadedAt: 2017-01-15
+    status: disponible
+    checkedAt: 2026-12-01

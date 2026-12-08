@@ -1,0 +1,7 @@
+- slug: histoire
+  label: { fr: Histoire }
+- slug: science
+  label: { fr: Science }
+  children:
+    - slug: histoire
+      label: { fr: Histoire bis }

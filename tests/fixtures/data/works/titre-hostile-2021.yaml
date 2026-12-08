@@ -1,0 +1,17 @@
+title: 'A <b> & "c" : l''anxiété au quotidien'
+description: Immersion dans une unité de soins spécialisée dans les troubles anxieux.
+format: unitaire
+approaches: [immersion]
+categories: [psychologie]
+tags: [anxiété, hôpital]
+productionYear: 2021
+countries: [FR]
+zones: [europe]
+addedAt: 2026-10-01
+versions:
+  - channel: UCdemoChaineDeux00000000
+    language: VF
+    videos: [{ id: AAAAAAAAAE1, durationSec: 8000 }]
+    uploadedAt: 2021-09-09
+    status: disponible
+    checkedAt: 2026-10-01

@@ -1,0 +1,21 @@
+- slug: histoire
+  label: { fr: Histoire }
+  children:
+    - slug: antiquite
+      label: { fr: Antiquité }
+      children:
+        - slug: egypte-antique
+          label: { fr: Égypte antique }
+    - slug: guerre
+      label: { fr: Guerre }
+      children:
+        - slug: seconde-guerre-mondiale
+          label: { fr: Seconde Guerre mondiale }
+          children:
+            - slug: front-de-l-est
+              label: { fr: Front de l'Est }
+- slug: science
+  label: { fr: Science }
+  children:
+    - slug: psychologie
+      label: { fr: Psychologie }
