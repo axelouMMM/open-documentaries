@@ -566,6 +566,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "_pDLb7AGrjg": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Alfredo Stranieri, le voleur de vies",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "_pFOjfQD5tI": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -1021,6 +1028,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "-cHjuz55yRQ": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Fabienne Kabou, l'infanticide de Berck - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "-cjDvI0ZSqM": {
   "s": "hors-sujet",
   "r": "doublon : remise en ligne d'un documentaire déjà au catalogue (Bernadette Chirac, même chaîne)",
@@ -1364,6 +1378,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "-ngKNOMqfns": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "La veuve noire d'Isère - Faites entrer l'accusé - Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "-NLuOCLoYkw": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -1397,6 +1418,13 @@
   "r": "version anglaise sans sous-titres FR manuels (vérifié par l'API captions)",
   "t": "THE REVOLUTIONARY ACTOR! 🇨🇺 Fidel Castro: Savior, Tyrant & Master Manipulator",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "-PADe6Lzais": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Jean-Pierre Mura, lame fatale - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "-pD9OBrnu3k": {
@@ -1952,6 +1980,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "0E4MafsbLe0": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Le Barbe Bleue de l'Essonne - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "0EBRBLqhs4k": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -2013,6 +2048,13 @@
   "r": "version anglaise (audio EN) avec sous-titres FR déposés par la chaîne parmi ~40 langues : traduction probablement automatique, à valider",
   "t": "Surviving Congo's Deadliest War Zone",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "0im-c72fWFc": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Le meurtre inavouable de Sylvain Dromard - Faites Entrer l'Accusé Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "0IRyWCLl5pM": {
@@ -2111,6 +2153,13 @@
   "r": "possible doublon de « 300 000 bébés volés » (même sujet, durée proche)",
   "t": "Les enfants volés de Franco",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "0MjmjySA5_I": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Jean-Luc Blanche et Francis Heaulme",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "0Mtd8bYaZzY": {
@@ -4304,6 +4353,13 @@
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
   "d": "2026-12-08"
  },
+ "3rOx8d9yqzM": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Le combat de Marie-Rose - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "3RPivTKrDvQ": {
   "s": "doute",
   "r": "podcast filmé probable sur le paranormal ou la cryptozoologie",
@@ -5128,6 +5184,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Allons plus loin (29/11/2019)",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "5_eGo5XjTGY": {
+  "s": "doute",
+  "r": "édition spéciale parodique ou captation, format à vérifier",
+  "t": "Faites entrer l'accusé : Faites entrer la Traviata (FELA édition spéciale)",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "5-rN-ASXacY": {
@@ -7888,6 +7951,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "8nO3fsEnvHw": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Infidélités - Mélanie Fleury, Manuela Gonzalez, Bettina Beau",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "8oVA2Q-7Y8U": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -7921,6 +7991,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Le RN peut-il avoir la majorité absolue ?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "8qcBaeibPT4": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Dutroux, Fourniret, Heaulme, Emile Louis, Thierry Paulin...",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "8QheH8fI2wI": {
@@ -8026,6 +8103,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "J. Gourault : \"C'est une marque de respect et d'écoute à l'égard des élus locaux\"",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "8ugqcBb0Os0": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Yann Piat, une femme à abattre",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "8Utf5k0BVro": {
@@ -8616,6 +8700,13 @@
   "c": "UCruc0IJTMxi0aeMLEBBMfTw",
   "d": "2026-12-08"
  },
+ "9P15CIMgGdw": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : L'énigme Alfred Petit",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "9pIEcLZqJN4": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -9008,6 +9099,13 @@
   "c": "UClGvEUx13urexHOyrGpAqMA",
   "d": "2026-12-08"
  },
+ "a1dxTJWx6Iw": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "La loi de Denis Manechez - Faites Entrer l'Accusé Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "A2H4cp7hHRA": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -9034,6 +9132,13 @@
   "r": "même format qu'un doute en cours (Grande Galerie / ovnis)",
   "t": "Comment transformer sa vie en œuvre d’art ? (Olivia Ruiz et Sophie Calle) | LA GRANDE GALERIE | TV5",
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
+  "d": "2026-12-08"
+ },
+ "a3tXKWxcAhY": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Obsession sur les Troadec - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "a3Vih2xZ2Co": {
@@ -9363,6 +9468,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Débat des municipales 2020 à Rennes (24/06/2020)",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "ACXZ7YruETI": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Paul Touvier, la traque",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "ad0KjnAM_LQ": {
@@ -10296,6 +10408,13 @@
   "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
+ "ayQVwzUL83s": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Les crimes du Nord de la France",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "Az86jorAlNY": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -10581,6 +10700,13 @@
   "r": "série paranormale (reconstitutions de témoignages de hantise ou chasse aux fantômes) : à confirmer comme documentaire ou à écarter",
   "t": "Histoire vraie - L’appartement hanté des Braddy",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "baqsXaEe9Io": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Jonathann Daval, la trahison du gendre ideal - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "bArOruTqegE": {
@@ -12088,6 +12214,13 @@
   "c": "UCZjdtJqy8gQoorbHNhwQHtA",
   "d": "2026-12-08"
  },
+ "cbDbjRjaOY4": {
+  "s": "doute",
+  "r": "version podcast d'un épisode : format à vérifier (audio seul ?)",
+  "t": "Le Gang des Souris Vertes - Faites entrer l'accusé Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "CbMhDgfzKgM": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -12898,6 +13031,13 @@
   "r": "compilation de plusieurs épisodes sans lien",
   "t": "Strip-Tease : le best of des épisodes cultes Vol. 3 - RTBF Archives",
   "c": "UCSaoNyDFNDcnGkcJhXyGZ1A",
+  "d": "2026-12-08"
+ },
+ "cpsF6wgljaw": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites Entrer l'Accusé : Liaisons fatales, l'affaire Betina",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "CPsVBWiedNc": {
@@ -13733,6 +13873,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "dCYnvSNyILI": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Pierre Chanal, l'énigme de Mourmelon",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "DdatfwYMXIc": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -13773,6 +13920,13 @@
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
   "t": "UN FASCISTE DANS LA 3E GUERRE MONDIALE - ÉPISODE 5",
   "c": "UC__xRB5L4toU9yYawt_lIKg",
+  "d": "2026-12-08"
+ },
+ "deOIMGbxh5o": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Le Gang des Postiches",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "DETxBj5R3sw": {
@@ -14447,6 +14601,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "dtew0sdMb0I": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé - Simone Weber - La Diabolique de Nancy",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "dTLzkTOgQM8": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -15049,6 +15210,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "e86oTH4dMbw": {
+  "s": "doute",
+  "r": "version podcast d'un épisode : format à vérifier (audio seul ?)",
+  "t": "Pascal Payet, le Roi de l'Évasion - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "e8ErdobA6KE": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -15376,6 +15544,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Présidentielle : la fracture territoriale",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "egq6mP6p3gU": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Les frères Jourdain",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "EGXuQ72xVv4": {
@@ -15875,6 +16050,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "et_7lKiUReI": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Mesrine, Besse",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "eTHEI3RC45c": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -16365,6 +16547,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "F7pMJII1b3Y": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Sophie Masala, la démembreuse du canal - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "f86xzaiRgeU": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -16664,6 +16853,13 @@
   "r": "magazine M6 : en attente de la décision sur les magazines",
   "t": "Nantes : les méthodes SECRÈTES de la POLICE contre le TRAFIC de DR*GUE - ENQUÊTE D'ACTION - M6+ MAG",
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
+  "d": "2026-12-08"
+ },
+ "fEuOqKKlh_g": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Touvier, Colonna, Merah",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "FeV0gsoJ7jY": {
@@ -17478,6 +17674,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "ftffXpo7WeU": {
+  "s": "doute",
+  "r": "version podcast d'un épisode : format à vérifier (audio seul ?)",
+  "t": "La grotte sanglante de Sète - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "FTH4k8z7j84": {
   "s": "hors-sujet",
   "r": "entretien filmé (format interview ou podcast), pas un documentaire",
@@ -17954,6 +18157,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "G4e5qxC2Qt0": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Cazaux, Varin, Hopfner",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "G4kVVcp82xs": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -18213,6 +18423,13 @@
   "c": "UCcJ3zI6dI519TecN5nnsVOA",
   "d": "2026-12-08"
  },
+ "GEFLbYJC5E0": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Yann Piat, Jean-Claude Poulet-Dachary et le cimetière de Carpentras",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "gej1eICDBGg": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -18379,6 +18596,13 @@
   "r": "magazine consommation (A Bon Entendeur) : format à valider",
   "t": "A Bon Entendeur | L’ultra-transformation, compatible avec l’esprit du bio ?",
   "c": "UCQyyY2Izw8hin7c8T5YY4sg",
+  "d": "2026-12-08"
+ },
+ "gj1FnNhvQB8": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Crimes non-résolus - Castellar, Viguier, Ranucci",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "GJ23booW2T4": {
@@ -18549,6 +18773,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "gMcMlmjg8Vc": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Nadine Chabert, Agnès Leroux, Florence Féderlé",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "gMHo9nlJ100": {
   "s": "hors-sujet",
   "r": "entretien, débat, chronique ou émission de plateau : pas un documentaire",
@@ -18603,6 +18834,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Rébellion de Wagner : Poutine a-t-il perdu la main ?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "gN9h6g_ybzI": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Hervé Robino, la trahison du jardinier - Faites Entrer l'Accusé podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "GN9IIu3417E": {
@@ -18962,6 +19200,13 @@
   "c": "UC_GxHrDkwwADSaAjmXxqtXA",
   "d": "2026-12-08"
  },
+ "GWibK7nwNG0": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Le crime presque parfait de Georges Pierru et Grit Bergmann - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "GWIBVsi0G6c": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -19100,6 +19345,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Faut-il protéger l'IVG dans la Constitution ?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "gyZwQPdW7qA": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Suzanne de Canson, l'héritière dépouillée - Faites entrer l'accusé - Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "gZERxHEKiFg": {
@@ -19485,6 +19737,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Contrôle aux frontières, soignants non-vaccinés: le Sénat modifie le projet de loi sanitaire (20/07)",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "h8VL98Wagzs": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Crimes en famille",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "H9J1yHVCP9Y": {
@@ -20005,6 +20264,13 @@
   "c": "UCwI-JbGNsojunnHbFAc0M4Q",
   "d": "2026-12-08"
  },
+ "hJo2p7rB1Oc": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Weber, Belkacem, Gournier, Lacote",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "HjvsCeH-ISQ": {
   "s": "hors-sujet",
   "r": "pas un documentaire : entretien, débat, concert, cérémonie, retransmission, podcast ou émission de plateau",
@@ -20376,6 +20642,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "ht01cx0kxqY": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Le tueur de la gare de Perpignan - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "ht5BRv5mSLY": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -20535,6 +20808,13 @@
   "r": "fiction",
   "t": "Les brûlés",
   "c": "UCZjdtJqy8gQoorbHNhwQHtA",
+  "d": "2026-12-08"
+ },
+ "HXcMohOlUqA": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Jean-Baptiste Rambla, un Crime pour Héritage - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "hxDHFE3qDzM": {
@@ -21811,6 +22091,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "isyVX_gXLcc": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Aurélien Pioger : la mort dans les vignes - Faites entrer l'accusé - Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "Iszbc80eIUM": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -22082,6 +22369,13 @@
   "r": "débat, table ronde, entretien ou balado",
   "t": "Sommes-nous prêts pour la prochaine catastrophe? - [Re]penser le monde - [BALADO]",
   "c": "UCCJhranLjsKVzHdYJsgWB7g",
+  "d": "2026-12-08"
+ },
+ "iYLPmQB8aBk": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Christian Van Geloven, criminel sexuel",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "IYNRJTYaoNk": {
@@ -22474,6 +22768,13 @@
   "r": "série de portraits de routiers : titre de la série et ordre des épisodes à identifier (titres de vidéos sans rapport avec les résumés)",
   "t": "Convois exceptionnels d'énormes charges pour ces deux routiers",
   "c": "UCrLRbgaZX3LIH3q-kTkPZsQ",
+  "d": "2026-12-08"
+ },
+ "JcmeITc1A3E": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Les crimes de la région PACA",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "jCQYbCDbP_E": {
@@ -23365,11 +23666,25 @@
   "c": "UCe1rxEqz65ZWXwvWLrvq0Rw",
   "d": "2026-12-08"
  },
+ "jux3GdLxDbs": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Les crimes de voisinage : Romand, Poirson, Treiber... [Compilation]",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "jUxwWvARQKo": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "Chaînes Bolloré: «L’Arcom a une responsabilité historique : arrêter la machine de la haine»",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "JV4dfmEzv4E": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé - Patrice Alègre, le sang et la rumeur",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "jv4hRkAlt3I": {
@@ -24100,6 +24415,13 @@
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
   "d": "2026-12-08"
  },
+ "KeK-T5Jqt2g": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Christian Ranucci, le pull-over rouge",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "keKy3IBohkM": {
   "s": "hors-sujet",
   "r": "pas un documentaire : live Twitch, jeu de rôle EuroPartie, émission Scope, Laser Disc ou Jour de Play, présentation de rentrée, entretien ou débat, fiction",
@@ -24119,6 +24441,13 @@
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
   "t": "Projet de loi immigration : un parcours plein de rebondissements | Les grands débats",
   "c": "UCHGFbA0KWBgf6gMbyUCZeCQ",
+  "d": "2026-12-08"
+ },
+ "KEpPsizeVDQ": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé : Jourdain, Kohnu, Gomis",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "keRIMF0NM4o": {
@@ -24856,6 +25185,13 @@
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
   "d": "2026-12-08"
  },
+ "KSvKq_QT7hk": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Juliano Verbard, Robert Lé Dinh",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "kSXuSpM8HSM": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -25057,6 +25393,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Invité : Laurent Pietraszewski - Bonjour chez vous ! (18/02/2020)",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "kvZG-r4QpOQ": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Les \"Coucous\" - Vaux-le-Pénil, Grand-Bornand, Stranieri",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "kw2bqnjicI4": {
@@ -26186,6 +26529,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "LP3xksk3hZk": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "La Voix de Laurent - Faites entrer l'accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "lP4NiLO8JOw": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -26613,6 +26963,13 @@
   "c": "UC-0wSz-p4M32k0zH4llzp8A",
   "d": "2026-12-08"
  },
+ "lYcA1Ce5oHU": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Meurtre à la \"Breaking Bad\" - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "lZbi5pvi3DQ": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -26863,6 +27220,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "7 octobre, un an après : les fractures françaises",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "m7evquegSvg": {
+  "s": "doute",
+  "r": "version podcast d'un épisode : format à vérifier (audio seul ?)",
+  "t": "Siegler - Moris, Retour à la Case Départ - Faites entrer l'accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "M7JX5jXi3MU": {
@@ -28181,6 +28545,13 @@
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
   "d": "2026-12-08"
  },
+ "N0omYpEl2SQ": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Vaudeville macabre à Chambéry - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "N0ya9Fhl0hA": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -28398,6 +28769,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "nb1TFa89BuE": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Affaires normandes",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "nb8-iogb7-U": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -28515,6 +28893,13 @@
   "r": "version anglaise sans audio ni sous-titres français",
   "t": "Assassinations, Bombings and Betrayal: Italy’s Hidden War UNCENSORED",
   "c": "UC50uCdUubc04xXZz7bqv5ng",
+  "d": "2026-12-08"
+ },
+ "NdEMpCrapxU": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Les faux aveux [COMPILATION]",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "nDiaL1fvV5Y": {
@@ -29042,6 +29427,13 @@
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
   "d": "2026-12-08"
  },
+ "NMSlb80BUTU": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Raoul Becquerel, l'homme qui enlevait les femmes - Faites entrer l'accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "NMtXlDMeUjk": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -29215,6 +29607,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "À l'air libre (51) États-Unis: vers un « Tea Party sous stéroïde » ?",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "nqIdp19iy9Y": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Poker Macabre à Corte - Faites entrer l'accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "NqiXPaTDs7U": {
@@ -30309,6 +30708,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "ohPpHHH1iP8": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Le Chevalier Noir - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "ohy-Kr0Knww": {
   "s": "hors-sujet",
   "r": "podcast filmé (pas un documentaire)",
@@ -30622,6 +31028,13 @@
   "r": "en anglais ou en catalan, sans sous-titres français",
   "t": "The secret of space conquest",
   "c": "UCJ9tHJbCa8ZoMbapfJLy0ZQ",
+  "d": "2026-12-08"
+ },
+ "oO2NTVX2DXk": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Jamila Belkacem, l'empoisonneuse",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "OoEo7U-35-c": {
@@ -31205,6 +31618,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "P2swAYXnAo4": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Arnaud Hopfner, le violeur de la RN4 - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "P34V7EztwkA": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -31609,6 +32029,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "Le dernier secret de l'affaire Greenpeace",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "pcnFbdUZprk": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Disparitions inquiétantes - Agnès Le Roux, Suzanne Viguier, Nadine Chabert",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "pCp1--DSDBs": {
@@ -32129,6 +32556,13 @@
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
   "d": "2026-12-08"
  },
+ "PmPQaqzymMs": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Marie-Elisabeth Cons-Boutboul, secrets de famille",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "pmuPolPErg0": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -32358,6 +32792,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Dissolution, 1 an après tous perdus ?",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "PRiIH3K7Crk": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Tony Meilhon, la mauvaise rencontre de Laëtitia - Faites Entrer l'Accusé Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "PrjdUNS-p4s": {
@@ -33233,6 +33674,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Et maintenant le 3ème tour !",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "QBxVU-5YhPI": {
+  "s": "doute",
+  "r": "version podcast d'un épisode : format à vérifier (audio seul ?)",
+  "t": "Rodica Negroiu, l'empoisonneuse de Maxéville - Faites Entrer l'Accusé Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "QC7wYOspsQ8": {
@@ -34292,6 +34740,13 @@
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
   "d": "2026-12-08"
  },
+ "QyOU_VtMnis": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Francois Darcy, la balle dans le dos - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "Qyr1dquv4XQ": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -34353,6 +34808,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Deux otages israéliens du Hamas ont été libérés cette nuit lors d’une opération de l’armée à Rafah",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "r_JQ5rwcJ-A": {
+  "s": "doute",
+  "r": "version podcast d'un épisode : format à vérifier (audio seul ?)",
+  "t": "Peter et Aurore, les amants diaboliques - Faites Entrer l'Accusé Podcast",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "R_SjY84AfPA": {
@@ -35979,6 +36441,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "s60KEPwC3Cs": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Ces crimes qui ont eu lieu à l'étranger",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "s6iOSwL4m4k": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -36320,6 +36789,13 @@
   "r": "débat électoral, soirée électorale, émission politique ou retransmission d'événement, pas un documentaire",
   "t": "Elections Législatives 2024 : le débat de la 2e circonscription de l'Allier",
   "c": "UC_GxHrDkwwADSaAjmXxqtXA",
+  "d": "2026-12-08"
+ },
+ "sfB6Spo4wiI": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Marcel Barbeault, le tueur de l'ombre",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "sFLwAyxkxOc": {
@@ -36999,6 +37475,13 @@
   "r": "doublon : même film déjà au catalogue (autre mise en ligne)",
   "t": "L'URSS après Staline - Quand le monde bascule | Documentaire | Histoire | URSS | 2021",
   "c": "UCKJMRXzevfAXL_HpnflmBFg",
+  "d": "2026-12-08"
+ },
+ "stjuneZIlWc": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Magali Guillemot, la mort du petit Lubin",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "sTZ8E00KAX4": {
@@ -37811,6 +38294,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Invité : Gérard Larcher - Bonjour chez vous ! (12/12/2019)",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "tE6SSic0EKU": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Edith Scaraveti et le mort du mur - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "TedGLRiWP08": {
@@ -40382,6 +40872,13 @@
   "c": "UC__xRB5L4toU9yYawt_lIKg",
   "d": "2026-12-08"
  },
+ "v3MTWUrM6wk": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Les secrets de Nordahl Lelandais - Faites entrer l'accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "V3NAZxOMN1A": {
   "s": "hors-sujet",
   "r": "séance, audition, débat ou émission de plateau : pas un documentaire",
@@ -40900,6 +41397,13 @@
   "c": "UCJsZHPR1jqKu-soDmKNMBFg",
   "d": "2026-12-08"
  },
+ "VI0LAcB4PXw": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "La Belle et le Taulard - Faites entrer l'accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "vIbMD64UnWw": {
   "s": "hors-sujet",
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
@@ -41318,6 +41822,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "Réfugiés palestiniens : l’autre guerre d’Israël",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "VqkFyavv2PM": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites Entrer l'Accusé : Bodein, Reviriego,  Moitoiret, Dupuy",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "VqmMTW_FtY8": {
@@ -42440,6 +42951,13 @@
   "c": "UC50uCdUubc04xXZz7bqv5ng",
   "d": "2026-12-08"
  },
+ "whJ_OloTkBk": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Les disparitions inexpliquées [COMPILATION]",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "whv70Y4rTgE": {
   "s": "attente",
   "r": "magazine M6 : en attente de la décision sur les magazines",
@@ -42886,6 +43404,13 @@
   "r": "débat, séance, entretien ou émission de plateau, pas un documentaire",
   "t": "Violences faites aux femmes : le témoignage glaçant de Valérie Bacot (04/11)",
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
+  "d": "2026-12-08"
+ },
+ "WPkeYCs7BVA": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Magali Guillemot, la mort du petit Lubin",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "WPM34gxvUUg": {
@@ -43404,6 +43929,13 @@
   "r": "Cash Investigation : version intégrale plus longue d'une émission déjà au catalogue sur la même chaîne (Cash Impact inclus ?)",
   "t": "Cash investigation  - Plastique : la grande intox (Intégrale)",
   "c": "UC9gcw8-7IzzaosI4c0KCP0g",
+  "d": "2026-12-08"
+ },
+ "wzuyD9ANO80": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Liaisons fatales, l'affaire Bettina",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "WzvnObuL_z8": {
@@ -44624,6 +45156,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "XUNfXTV6ulg": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Anne-Marie Le Couviour, la Mort en Héritage - Faites entrer l'accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "Xuo8NPSP9QI": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -45758,6 +46297,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "yoy8xMNn6NE": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Les crimes de Novembre [Compilation]",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "Yp2CMl4caEg": {
   "s": "hors-sujet",
   "r": "émission de plateau, entretien, débat, magazine ou retransmission en direct, pas un documentaire",
@@ -46360,6 +46906,13 @@
   "c": "UCJgNMdfAExlU7MwHlET6XCw",
   "d": "2026-12-08"
  },
+ "z0mvnYOkMnI": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Crimes Flagrants",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "Z0OWMbWxhpg": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -46400,6 +46953,13 @@
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
   "t": "Représentation et racisme dans le jeu vidéo (avec Invincible Jane)",
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
+  "d": "2026-12-08"
+ },
+ "Z3ItlrKtpLs": {
+  "s": "doute",
+  "r": "compilation de plusieurs épisodes",
+  "t": "Faites entrer l'accusé - Les veuves noires [Compilation]",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "z3p3EDTKvXA": {
@@ -47501,6 +48061,13 @@
   "c": "UCTa1bPArjpvNMgSHAb_pflA",
   "d": "2026-12-08"
  },
+ "ztCR7d1LdKc": {
+  "s": "hors-sujet",
+  "r": "version podcast d'un épisode déjà retenu (même enquête)",
+  "t": "Mohammed Merah, la traque - Faites Entrer l'Accusé PODCAST",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "ztDbwRK-Eh8": {
   "s": "hors-sujet",
   "r": "émission vidéo de Mediapart (direct, entretien, débat, plateau), pas un documentaire",
@@ -47753,6 +48320,13 @@
   "c": "UCdnaDhU-LDQrIEEmSIfq0-Q",
   "d": "2026-12-08"
  },
+ "ZYrJUPaV8Qw": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé : Le juge Renaud - L'assassinat du shérif",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
+  "d": "2026-12-08"
+ },
  "ZYV-g-ZCemQ": {
   "s": "doute",
   "r": "podcast filmé probable sur le paranormal ou la cryptozoologie",
@@ -47786,6 +48360,13 @@
   "r": "podcast filmé (pas un documentaire)",
   "t": "Les réseaux sociaux : des machines pour isoler ? - Le Bureau des Complots",
   "c": "UCNG9VVd57cl3Rcq8cSgpZlQ",
+  "d": "2026-12-08"
+ },
+ "zzTxz7nOOdo": {
+  "s": "hors-sujet",
+  "r": "doublon : même épisode remis en ligne par la chaîne (version remasterisée ou plus ancienne retenue)",
+  "t": "Faites entrer l'accusé - Jean-Claude Romand, le menteur",
+  "c": "UCrjIfq-eWK9BTUhPgQ2IFFg",
   "d": "2026-12-08"
  },
  "ZzxHeCEPerQ": {
