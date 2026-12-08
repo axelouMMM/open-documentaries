@@ -1,0 +1,19 @@
+title: "La cuisine française : c'est sacré !"
+description: Documentaire consacré à la tradition culinaire française. Alternance d'images d'archives ayant trait à l'histoire de la cuisine française avec des rencontres avec des artisans ou des familles qui perpétuent la tradition.
+format: unitaire
+approaches: [ immersion ]
+categories: [ gastronomie ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: Xu-FLmk7t5Y, durationSec: 6391 }
+    uploadedAt: 2021-07-05
+    views: 866885
+    likes: 7096
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Humain 3.0 : l'homme connecté"
+description: / Ce film raconte l’avenir que nous promet la révolution digitale. Une révolution faite d’objets qui nous mesurent, accumulent nos données et de logiciels qui comblent tous nos besoins. Où les écrans d’ordinateurs et de smartphones vont disparaître pour nous plonger dans un immense cloud, où la connexion sera permanente.
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ technologie ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: pD7R5KZ66zw, durationSec: 3090 }
+    uploadedAt: 2023-03-26
+    views: 9408
+    likes: 200
+    status: disponible
+    checkedAt: 2026-12-08

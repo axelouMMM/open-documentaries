@@ -1,0 +1,19 @@
+title: Beaune, l'accident le plus meurtrier de France
+description: "/ c'est encore aujourd'hui l'accident le plus meurtrier des routes de France. Dans la nuit du 31 juillet 1982, un carambolage impliquant notamment deux autocars fait 53 morts dont 44 enfants. De nombreux éléments expliquent cette tragédie : pluie, vitesse, visibilité, conception des véhicules et comportement des passagers."
+format: unitaire
+approaches: [ enquete ]
+categories: [ routes-autoroutes ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: KRA-ZV8dW4M, durationSec: 3109 }
+    uploadedAt: 2025-07-17
+    views: 280082
+    likes: 3137
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Histoires de train
+description: / Le train, c’est la promesse d’un voyage vers l’inconnu. Qu’il soit luxueux ou populaire, il se faufile dans les paysages les plus étonnants du monde. Grâce à lui, des milliers de passagers partent à la découverte de nouvelles contrées, loin de leur zone de confort.
+format: unitaire
+approaches: [ immersion ]
+categories: [ ferroviaire ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: I4KP5BEXrxc, durationSec: 3489 }
+    uploadedAt: 2023-07-20
+    views: 37134
+    likes: 348
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: Ma vie au noir
+description: "Reportages en immersion, images percutantes : votre dose de curiosité quotidienne. Des enquêtes immersives et percutantes en France et aux quatre coins du monde."
+format: unitaire
+approaches: [ immersion ]
+categories: [ travail ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: wQVv9VwQ7P8, durationSec: 3244 }
+    uploadedAt: 2023-08-10
+    views: 57955
+    likes: 523
+    status: disponible
+    checkedAt: 2026-12-08

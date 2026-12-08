@@ -1,0 +1,19 @@
+title: Le grand jour
+description: "/ Le film : Le grand jour, c’est l’histoire d’un pari insensé, d’une course contre la montre : faire interpréter un texte par des détenus devant 800 personnes dans un des plus prestigieux théâtres de France, le théâtre de l’odéon à Paris."
+format: unitaire
+approaches: [ immersion ]
+categories: [ prisons, theatre ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: RYblMMk_mqI, durationSec: 4178 }
+    uploadedAt: 2024-12-23
+    views: 4482
+    likes: 76
+    status: disponible
+    checkedAt: 2026-12-08

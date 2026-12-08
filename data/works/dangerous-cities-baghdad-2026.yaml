@@ -1,0 +1,19 @@
+title: "Dangerous Cities: Baghdad"
+description: "Dangerous Cities: Baghdad / Une exploration poignante du Bagdad d'aujourd'hui, une ville en proie à un danger incessant. Quelle est la difficile réalité pour ceux qui s'y sentent chez eux ? Comment osent-ils traverser des rues où la menace des bombes plane à chaque tournant ?"
+format: unitaire
+approaches: [ enquete ]
+categories: [ conflits-contemporains ]
+tags: []
+countries: []
+zones: [ moyen-orient ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: L6eyLQyDrpg, durationSec: 3108 }
+    uploadedAt: 2026-06-18
+    views: 10743
+    likes: 105
+    status: disponible
+    checkedAt: 2026-12-08

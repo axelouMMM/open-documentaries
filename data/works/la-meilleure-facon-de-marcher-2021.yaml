@@ -1,0 +1,21 @@
+title: La meilleure façon de marcher
+description: Série documentaire diffusée en 2006 sur la formation des jeunes engagés de l’armée de terre française, devenue armée de métier après la fin du service militaire en 1996. Trois épisodes sur quatre sont disponibles.
+format: serie
+approaches: [ immersion ]
+categories: [ armees-defense, jeunesse ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: m61O8Rdr0ag, title: '"MARCHE OU CRÈVE" : DEVENIR UN SOLDAT', durationSec: 3086 }
+      - { id: A6aJAmIg2VQ, title: AVOIR LE MENTAL D'UN MILITAIRE, durationSec: 3055 }
+      - { id: iFNC8_o9CzQ, title: DEVENIR MILITAIRE, durationSec: 3157 }
+    uploadedAt: 2021-11-15
+    views: 1947632
+    likes: 25713
+    status: disponible
+    checkedAt: 2026-12-08

@@ -1,0 +1,19 @@
+title: "Hors de contrôle : World Trade Center"
+description: / 11 septembre 2001, deux avions de ligne s'enfoncent dans les tours du World trade center. Tout le monde se souvient de ces images mais peu de gens savent ce qui s'est réellement passé ce jour là à l'intérieur des bâtiments et de leur structure. Techniquement et scientifiquement.
+format: unitaire
+approaches: [ enquete ]
+categories: [ terrorisme ]
+tags: []
+countries: []
+zones: [ amerique-du-nord ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: mL8dEtVNa7E, durationSec: 3170 }
+    uploadedAt: 2025-09-11
+    views: 1073785
+    likes: 7573
+    status: disponible
+    checkedAt: 2026-12-08

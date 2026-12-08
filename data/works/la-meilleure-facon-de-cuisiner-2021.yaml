@@ -1,0 +1,22 @@
+title: La meilleure façon de cuisiner
+description: Série en quatre épisodes qui suit des adolescents de banlieue des Hauts-de-Seine pendant leur BEP dans un lycée hôtelier, où ils apprennent les métiers de la cuisine et du service.
+format: serie
+approaches: [ immersion ]
+categories: [ education, gastronomie, jeunesse ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: z5pTSVv5Lyw, title: L'EXTREME RIGUEUR DE HOTELLERIE, durationSec: 3048 }
+      - { id: 9yItVFR0etM, title: FORMATION HOTELLIERE À LA DURE, durationSec: 3135 }
+      - { id: QzJfbkCPpMs, title: CAUCHEMAR EN RESTAURATION, durationSec: 3048 }
+      - { id: nmvZtuMRfY8, title: DEVENIR UN GRAND CHEF CUISINIER, durationSec: 3197 }
+    uploadedAt: 2021-10-06
+    views: 626461
+    likes: 7803
+    status: disponible
+    checkedAt: 2026-12-08

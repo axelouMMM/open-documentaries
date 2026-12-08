@@ -1,0 +1,19 @@
+title: Graine de prof
+description: "Reportages en immersion, images percutantes : votre dose de curiosité quotidienne. Des enquêtes immersives et percutantes en France et aux quatre coins du monde."
+format: unitaire
+approaches: [ vulgarisation ]
+categories: [ education ]
+tags: []
+countries: []
+zones: [ europe ]
+addedAt: 2026-12-08
+versions:
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: kXu3zMBD8hg, durationSec: 3133 }
+    uploadedAt: 2023-06-08
+    views: 108912
+    likes: 1439
+    status: disponible
+    checkedAt: 2026-12-08
