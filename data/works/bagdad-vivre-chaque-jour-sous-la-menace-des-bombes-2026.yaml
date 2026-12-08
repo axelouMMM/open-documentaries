@@ -26,3 +26,12 @@ versions:
     likes: 240
     status: disponible
     checkedAt: 2026-12-08
+  - channel: UC7DHcyYJpGiSO0NIE7w_Eug
+    language: VF
+    videos:
+      - { id: L6eyLQyDrpg, durationSec: 3108 }
+    uploadedAt: 2026-06-18
+    views: 10743
+    likes: 105
+    status: disponible
+    checkedAt: 2026-12-08
