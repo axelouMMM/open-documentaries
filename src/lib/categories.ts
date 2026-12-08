@@ -1,3 +1,4 @@
+import { isVisible } from './catalog';
 import type { CategoryNode, Work } from './schema';
 
 export type FlatNode = {
@@ -47,15 +48,11 @@ export function expandCategories(slugs: string[], flat: Map<string, FlatNode>): 
   return [...out];
 }
 
-function isAvailable(w: Work): boolean {
-  return w.versions.some((v) => v.status === 'disponible');
-}
-
 export function countByNode(works: Work[], flat: Map<string, FlatNode>): Map<string, number> {
   const counts = new Map<string, number>();
   for (const slug of flat.keys()) counts.set(slug, 0);
   for (const w of works) {
-    if (!isAvailable(w)) continue;
+    if (!isVisible(w)) continue;
     for (const s of expandCategories(w.categories, flat)) {
       if (counts.has(s)) counts.set(s, (counts.get(s) ?? 0) + 1);
     }
