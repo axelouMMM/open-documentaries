@@ -272,6 +272,19 @@
               label: { fr: Guerre d'Algérie }
         - slug: espionnage
           label: { fr: Espionnage }
+          children:
+            - slug: traque-des-nazis-par-les-services
+              label: { fr: Services secrets & traque des nazis }
+            - slug: mossad-et-israel
+              label: { fr: Mossad & services israéliens }
+            - slug: cia-kgb-guerre-froide
+              label: { fr: "CIA, KGB & guerre froide" }
+            - slug: espionnage-russe-et-guerre-hybride
+              label: { fr: Espionnage russe & guerre hybride }
+            - slug: espionnage-economique-et-cyber
+              label: { fr: Espionnage économique & cyberespionnage }
+            - slug: services-secrets-francais
+              label: { fr: "Services secrets français : DGSE & DGSI" }
     - slug: archeologie
       label: { fr: Archéologie }
       children:
@@ -1007,6 +1020,22 @@
       children:
         - slug: pompiers-secours
           label: { fr: Pompiers & secours }
+        - slug: caf-secu-fraudes
+          label: { fr: "CAF, Sécu & chasse aux fraudes" }
+        - slug: impots-et-argent-public
+          label: { fr: Impôts & argent public }
+        - slug: douanes
+          label: { fr: Douanes }
+        - slug: fonctionnaires-et-administration
+          label: { fr: Fonctionnaires & administration }
+        - slug: transports-publics-en-crise
+          label: { fr: "Transports publics : métro, RER, SNCF" }
+        - slug: hopital-public-et-urgences
+          label: { fr: Hôpital public & urgences }
+        - slug: secours-et-sauvetage
+          label: { fr: Secours & sauvetage }
+        - slug: petite-enfance-et-protection
+          label: { fr: Crèches & protection de l'enfance }
     - slug: loisirs-tourisme
       label: { fr: Loisirs & tourisme }
       children:
@@ -1055,6 +1084,21 @@
       label: { fr: Chasse }
     - slug: racisme-discriminations
       label: { fr: Racisme et discriminations }
+      children:
+        - slug: antisemitisme
+          label: { fr: Antisémitisme }
+        - slug: racisme-en-france
+          label: { fr: Racisme en France }
+        - slug: racisme-aux-etats-unis
+          label: { fr: "Racisme aux États-Unis : KKK, droits civiques" }
+        - slug: apartheid-afrique-du-sud
+          label: { fr: Apartheid & Afrique du Sud }
+        - slug: racisme-dans-le-monde
+          label: { fr: Racisme & castes dans le monde }
+        - slug: racisme-dans-la-police-et-l-armee
+          label: { fr: Racisme dans la police & l'armée }
+        - slug: autres-discriminations
+          label: { fr: "Grossophobie, âgisme & autres discriminations" }
     - slug: monde-rural
       label: { fr: Monde rural }
       children:
@@ -1093,6 +1137,19 @@
   children:
     - slug: finance
       label: { fr: Finance & crises }
+      children:
+        - slug: paradis-fiscaux-et-evasion
+          label: { fr: Paradis fiscaux & évasion fiscale }
+        - slug: krachs-et-crises-financieres
+          label: { fr: Krachs & crises financières }
+        - slug: wall-street-et-la-city
+          label: { fr: "Wall Street, la City & les traders" }
+        - slug: histoire-de-l-argent
+          label: { fr: "Histoire de l'argent, de l'or & du dollar" }
+        - slug: fortunes-et-heritages
+          label: { fr: "Fortunes, héritages & gagnants du loto" }
+        - slug: marches-alternatifs-encheres-nft
+          label: { fr: "Enchères, NFT & marchés alternatifs" }
     - slug: entreprises
       label: { fr: Entreprises & industries }
       children:
@@ -1647,6 +1704,19 @@
               label: { fr: Pilotes & métiers du ciel }
         - slug: automobile
           label: { fr: Automobile }
+          children:
+            - slug: voitures-d-occasion-et-casses
+              label: { fr: Voitures d'occasion & casses }
+            - slug: garages-et-arnaques-auto
+              label: { fr: "Garages, fourrières & arnaques" }
+            - slug: dieselgate-et-lobbys
+              label: { fr: Dieselgate & lobbys automobiles }
+            - slug: grandes-marques-automobiles
+              label: { fr: Grandes marques & voitures de légende }
+            - slug: stationnement-et-conduite
+              label: { fr: "Stationnement, permis & conduite" }
+            - slug: passion-auto-tuning-vanlife
+              label: { fr: "Passion auto : tuning, vanlife & collection" }
         - slug: ferroviaire
           label: { fr: Trains & ferroviaire }
           children:
@@ -1698,6 +1768,21 @@
       label: { fr: Inventions }
     - slug: accidents-technologiques
       label: { fr: Accidents & catastrophes technologiques }
+      children:
+        - slug: catastrophes-nucleaires
+          label: { fr: "Catastrophes nucléaires : Tchernobyl, Fukushima" }
+        - slug: titanic-et-naufrages
+          label: { fr: Titanic & naufrages }
+        - slug: explosions-industrielles
+          label: { fr: Explosions & catastrophes industrielles }
+        - slug: effondrements-ponts-barrages
+          label: { fr: "Effondrements : ponts, immeubles & barrages" }
+        - slug: incendies-meurtriers
+          label: { fr: Incendies meurtriers }
+        - slug: accidents-de-transport
+          label: { fr: "Accidents de transport : trains, cars, téléphériques" }
+        - slug: catastrophes-aeriennes-et-spatiales
+          label: { fr: Catastrophes aériennes & spatiales }
     - slug: robotique
       label: { fr: Robotique }
 
